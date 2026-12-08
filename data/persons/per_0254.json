@@ -1,0 +1,16 @@
+{
+  "id": "per_0254",
+  "name": {
+    "ar": "فاطمة واشاي",
+    "fr": "Fatima Ouachay"
+  },
+  "gender": "female",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4409",
+      "title": "Hespress – Élections 2026, Fatima Ouachay",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

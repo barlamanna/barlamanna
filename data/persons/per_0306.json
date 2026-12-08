@@ -1,0 +1,16 @@
+{
+  "id": "per_0306",
+  "name": {
+    "ar": "مريم الكانوني",
+    "fr": "Meryem El Kanouni"
+  },
+  "gender": "female",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4591",
+      "title": "Hespress – Élections 2026, Meryem El Kanouni",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

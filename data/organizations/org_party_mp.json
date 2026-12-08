@@ -1,0 +1,19 @@
+{
+  "id": "org_party_mp",
+  "classification": "party",
+  "name": {
+    "ar": "حزب الحركة الشعبية",
+    "fr": "Mouvement populaire"
+  },
+  "abbreviation": {
+    "fr": "MP"
+  },
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/partis",
+      "title": "Hespress – Élections 2026, partis",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

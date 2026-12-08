@@ -1,0 +1,16 @@
+{
+  "id": "per_0101",
+  "name": {
+    "ar": "احمد العبادي",
+    "fr": "Ahmed El Abadi"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3573",
+      "title": "Hespress – Élections 2026, Ahmed El Abadi",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

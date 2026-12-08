@@ -1,0 +1,16 @@
+{
+  "id": "per_0102",
+  "name": {
+    "ar": "خليل الصديقي",
+    "fr": "Khalil Es-sadiki"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3574",
+      "title": "Hespress – Élections 2026, Khalil Es-sadiki",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

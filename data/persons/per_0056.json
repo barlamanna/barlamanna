@@ -1,0 +1,16 @@
+{
+  "id": "per_0056",
+  "name": {
+    "ar": "حميد الشاية",
+    "fr": "Hmida Chayet"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3461",
+      "title": "Hespress – Élections 2026, Hmida Chayet",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

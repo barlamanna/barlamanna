@@ -1,0 +1,16 @@
+{
+  "id": "per_0103",
+  "name": {
+    "ar": "منير شنتير",
+    "fr": "Mounir Chantir"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3575",
+      "title": "Hespress – Élections 2026, Mounir Chantir",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

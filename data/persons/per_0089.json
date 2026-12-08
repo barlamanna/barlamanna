@@ -1,0 +1,16 @@
+{
+  "id": "per_0089",
+  "name": {
+    "ar": "ادريس الشبشالي",
+    "fr": "Driss Echchbchali"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3621",
+      "title": "Hespress – Élections 2026, Driss Echchbchali",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "per_0023",
+  "name": {
+    "ar": "احمد البواري",
+    "fr": "Ahmed Bouari"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3337",
+      "title": "Hespress – Élections 2026, Ahmed Bouari",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

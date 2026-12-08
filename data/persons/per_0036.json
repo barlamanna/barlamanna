@@ -1,0 +1,16 @@
+{
+  "id": "per_0036",
+  "name": {
+    "ar": "احلام جلد",
+    "fr": "Ahlam Jeld"
+  },
+  "gender": "female",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3358",
+      "title": "Hespress – Élections 2026, Ahlam Jeld",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

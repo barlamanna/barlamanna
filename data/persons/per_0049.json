@@ -1,0 +1,16 @@
+{
+  "id": "per_0049",
+  "name": {
+    "ar": "محمد ابراهيمي",
+    "fr": "Mohammed Ibrahimi"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3400",
+      "title": "Hespress – Élections 2026, Mohammed Ibrahimi",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

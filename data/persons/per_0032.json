@@ -1,0 +1,16 @@
+{
+  "id": "per_0032",
+  "name": {
+    "ar": "مجدولين الروزي",
+    "fr": "Majdouline Rouzi"
+  },
+  "gender": "female",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3354",
+      "title": "Hespress – Élections 2026, Majdouline Rouzi",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

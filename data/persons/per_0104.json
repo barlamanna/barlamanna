@@ -1,0 +1,16 @@
+{
+  "id": "per_0104",
+  "name": {
+    "ar": "خالد البوقرعي",
+    "fr": "Khalid El Boukarai"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3576",
+      "title": "Hespress – Élections 2026, Khalid El Boukarai",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "per_0030",
+  "name": {
+    "ar": "سلمى ابلحساين",
+    "fr": "Salma Ablahsain"
+  },
+  "gender": "female",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3352",
+      "title": "Hespress – Élections 2026, Salma Ablahsain",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

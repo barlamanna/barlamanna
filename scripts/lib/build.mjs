@@ -74,7 +74,7 @@ export function buildOutputs(dataset, { version, generatedAt, today }) {
       id: person.id,
       name: person.name,
       ...(person.other_names && { other_names: person.other_names }),
-      gender: person.gender,
+      ...(person.gender && { gender: person.gender }),
       ...(person.image && { image: person.image }),
       ...(person.identifiers && { identifiers: person.identifiers }),
       ...(person.profession && { profession: { ar: person.profession.ar, fr: person.profession.fr } }),

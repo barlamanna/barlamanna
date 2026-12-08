@@ -1,0 +1,19 @@
+{
+  "id": "org_party_fgd",
+  "classification": "party",
+  "name": {
+    "ar": "فيدرالية اليسار الديمقراطي",
+    "fr": "Fédération de la gauche démocratique"
+  },
+  "abbreviation": {
+    "fr": "FGD"
+  },
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/partis",
+      "title": "Hespress – Élections 2026, partis",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

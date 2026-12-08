@@ -1,0 +1,19 @@
+{
+  "id": "org_party_mds",
+  "classification": "party",
+  "name": {
+    "ar": "حزب الحركة الديمقراطية الاجتماعية",
+    "fr": "Mouvement démocratique et social"
+  },
+  "abbreviation": {
+    "fr": "MDS"
+  },
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/partis",
+      "title": "Hespress – Élections 2026, partis",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

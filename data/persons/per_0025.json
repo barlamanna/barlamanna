@@ -1,0 +1,16 @@
+{
+  "id": "per_0025",
+  "name": {
+    "ar": "عبد العزيز لشهب",
+    "fr": "Abdelaziz Lachehab"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3339",
+      "title": "Hespress – Élections 2026, Abdelaziz Lachehab",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

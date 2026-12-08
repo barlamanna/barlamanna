@@ -1,0 +1,16 @@
+{
+  "id": "per_0020",
+  "name": {
+    "ar": "عبد الحفيظ المكوثي",
+    "fr": "Abdelhafid Makouti"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3284",
+      "title": "Hespress – Élections 2026, Abdelhafid Makouti",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

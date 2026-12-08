@@ -1,0 +1,16 @@
+{
+  "id": "per_0060",
+  "name": {
+    "ar": "علي الجغاوي",
+    "fr": "Ali Jaghaoui"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3446",
+      "title": "Hespress – Élections 2026, Ali Jaghaoui",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

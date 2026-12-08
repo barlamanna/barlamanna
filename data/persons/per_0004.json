@@ -1,0 +1,16 @@
+{
+  "id": "per_0004",
+  "name": {
+    "ar": "محمد الحمامي",
+    "fr": "Mohamed H'mami"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3303",
+      "title": "Hespress – Élections 2026, Mohamed H'mami",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

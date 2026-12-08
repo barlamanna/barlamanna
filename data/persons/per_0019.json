@@ -1,0 +1,16 @@
+{
+  "id": "per_0019",
+  "name": {
+    "ar": "أحمد أمين المتيوي",
+    "fr": "Ahmed Amine Mtioui"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3283",
+      "title": "Hespress – Élections 2026, Ahmed Amine Mtioui",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "org_party_istiqlal",
+  "classification": "party",
+  "name": {
+    "ar": "حزب الاستقلال",
+    "fr": "Parti de l'Istiqlal"
+  },
+  "abbreviation": {
+    "fr": "PI"
+  },
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/partis",
+      "title": "Hespress – Élections 2026, partis",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "per_0302",
+  "name": {
+    "ar": "هند ارويسي",
+    "fr": "Hind Rouissi"
+  },
+  "gender": "female",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4587",
+      "title": "Hespress – Élections 2026, Hind Rouissi",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

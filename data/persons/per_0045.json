@@ -1,0 +1,16 @@
+{
+  "id": "per_0045",
+  "name": {
+    "ar": "محمد الصادقي",
+    "fr": "Mohamed Essadiqi"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3386",
+      "title": "Hespress – Élections 2026, Mohamed Essadiqi",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

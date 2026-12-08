@@ -1,0 +1,34 @@
+[
+  {
+    "person_id": "per_0370",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circreg_guelmim_oued_noun",
+    "term_id": "term_12",
+    "start_date": "2026-09-23",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/regionale-guelmim-oued-noun",
+        "title": "Hespress – Élections 2026, Circonscription régionale Guelmim-Oued Noun (résultats définitifs, Cour constitutionnelle)",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "person_id": "per_0370",
+    "organization_id": "org_party_pam",
+    "role": "member",
+    "start_date": "2026-09-23",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/regionale-guelmim-oued-noun",
+        "title": "Hespress – Élections 2026, Circonscription régionale Guelmim-Oued Noun (résultats définitifs, Cour constitutionnelle)",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

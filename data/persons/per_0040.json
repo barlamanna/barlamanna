@@ -1,0 +1,16 @@
+{
+  "id": "per_0040",
+  "name": {
+    "ar": "عمر حجيرة",
+    "fr": "Omar Hejira"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3478",
+      "title": "Hespress – Élections 2026, Omar Hejira",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

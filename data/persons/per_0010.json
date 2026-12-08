@@ -1,0 +1,16 @@
+{
+  "id": "per_0010",
+  "name": {
+    "ar": "راشيد الطالبي العلمي",
+    "fr": "Rachid Talbi El Alami"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3266",
+      "title": "Hespress – Élections 2026, Rachid Talbi El Alami",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}
