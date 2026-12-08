@@ -1,0 +1,313 @@
+[
+  {
+    "id": "area_reg_souss_massa",
+    "type": "region",
+    "name": {
+      "ar": "جهة سوس – ماسة",
+      "fr": "Souss-Massa"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_agadir_ida_outanane",
+    "type": "prefecture",
+    "name": {
+      "ar": "أكادير إداوتنان",
+      "fr": "Agadir Ida-Outanane"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_inezgane_ait_melloul",
+    "type": "prefecture",
+    "name": {
+      "ar": "إنزكان – آيت ملول",
+      "fr": "Inezgane-Aït Melloul"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_chtouka_ait_baha",
+    "type": "province",
+    "name": {
+      "ar": "اشتوكة – آيت باها",
+      "fr": "Chtouka-Aït Baha"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_taroudant",
+    "type": "province",
+    "name": {
+      "ar": "تارودانت",
+      "fr": "Taroudant"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_tiznit",
+    "type": "province",
+    "name": {
+      "ar": "تزنيت",
+      "fr": "Tiznit"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_tata",
+    "type": "province",
+    "name": {
+      "ar": "طاطا",
+      "fr": "Tata"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_agadir_ida_outanane",
+    "type": "constituency_local",
+    "name": {
+      "ar": "أكادير – إدا وتنان",
+      "fr": "Agadir Ida-Outanane"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "seats": 4,
+    "covers": [
+      "area_pref_agadir_ida_outanane"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_inezgane_ait_melloul",
+    "type": "constituency_local",
+    "name": {
+      "ar": "إنزكان – آيت ملول",
+      "fr": "Inezgane-Aït Melloul"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "seats": 3,
+    "covers": [
+      "area_pref_inezgane_ait_melloul"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_chtouka_ait_baha",
+    "type": "constituency_local",
+    "name": {
+      "ar": "اشتوكة – آيت باها",
+      "fr": "Chtouka-Aït Baha"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "seats": 3,
+    "covers": [
+      "area_prov_chtouka_ait_baha"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_taroudant_sud",
+    "type": "constituency_local",
+    "name": {
+      "ar": "تارودانت الجنوبية",
+      "fr": "Taroudant-Sud"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "seats": 4,
+    "part_of": "area_prov_taroudant",
+    "territory": {
+      "ar": "بلدية تارودانت، بلدية آيت إيعزة، بلدية أولاد تايمة، بلدية الكردان، مشرع العين، افريجة، سيدي بورجا، أحمر لكلالشة، تملوكت، إيمولاس، آيت مخلوف، تافراوتن، لمنيزلة، سيدي دحمان، آيت إكاس، تزمورت، بونرار، تيوت، سيدي أحمد أوعبد الله، سيدي أحمد أوعمر، إسن، سيدي موسى الحمري، إدا ومومن، زاوية سيدي الطاهر، الدير، أركانة، بيكودين، تالماكانت، إميلمايس، أهل الرمل، لكفيفات، سيدي بوموسى، الكدية البيضاء، لمهادي، الخنافيف، أصادص، تسي نسندالن",
+      "fr": "Municipalités de Taroudant, Aït Iaaza, Oulad Teïma et El Guerdane, et 33 communes rurales (liste en arabe)"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_taroudant_nord",
+    "type": "constituency_local",
+    "name": {
+      "ar": "تارودانت الشمالية",
+      "fr": "Taroudant-Nord"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "seats": 3,
+    "part_of": "area_prov_taroudant",
+    "territory": {
+      "ar": "بلدية أولاد برحيل، بلدية إيغرم، بلدية تالوين، بلدية أولوز، لمهارة، تنزرت، إكلي، أولاد عيسى، أرزن، توغمرت، تكوكة، تالكجونت، سيدي عبد الله أوسعيد، إدا وكيلال، إيماون، تندين، سيدي بوعل، أملو، تتاوت، أضار، أزغارنيرس، تيسفان، النحيت، والقاضي، إمي نتيارت، آيت عبد الله، سيدي مزال، تابيا، تومليلين، توفلعزت، أكادير ملول، تسوسفي، سيدي احساين، تزكزاوين، أزرار، أسايس، زاكموزن، أسكاون، تبقال، إكيدي، تاويالت، أهل تفنوت، الفيض، إدا وكماض، تيسراس، أوزيوة، تافنكولت، تيزي نتاست، سيدي واعزيز، أوناين، إيكودار امنابها، أساكي",
+      "fr": "Municipalités d'Oulad Berhil, Igherm, Taliouine et Aoulouz, et 48 communes rurales (liste en arabe)"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_tiznit",
+    "type": "constituency_local",
+    "name": {
+      "ar": "تزنيت",
+      "fr": "Tiznit"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "seats": 2,
+    "covers": [
+      "area_prov_tiznit"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_tata",
+    "type": "constituency_local",
+    "name": {
+      "ar": "طاطا",
+      "fr": "Tata"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "seats": 2,
+    "covers": [
+      "area_prov_tata"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_souss_massa",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة سوس – ماسة",
+      "fr": "Circonscription régionale Souss-Massa"
+    },
+    "parent_id": "area_reg_souss_massa",
+    "seats": 7,
+    "covers": [
+      "area_reg_souss_massa"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

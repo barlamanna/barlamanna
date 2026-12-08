@@ -1,0 +1,243 @@
+[
+  {
+    "id": "area_reg_draa_tafilalet",
+    "type": "region",
+    "name": {
+      "ar": "جهة درعة – تافيلالت",
+      "fr": "Drâa-Tafilalet"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_errachidia",
+    "type": "province",
+    "name": {
+      "ar": "الرشيدية",
+      "fr": "Errachidia"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_ouarzazate",
+    "type": "province",
+    "name": {
+      "ar": "ورزازات",
+      "fr": "Ouarzazate"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_midelt",
+    "type": "province",
+    "name": {
+      "ar": "ميدلت",
+      "fr": "Midelt"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_tinghir",
+    "type": "province",
+    "name": {
+      "ar": "تنغير",
+      "fr": "Tinghir"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_zagora",
+    "type": "province",
+    "name": {
+      "ar": "زاكورة",
+      "fr": "Zagora"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_errachidia",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الرشيدية",
+      "fr": "Errachidia"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "seats": 5,
+    "covers": [
+      "area_prov_errachidia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_ouarzazate",
+    "type": "constituency_local",
+    "name": {
+      "ar": "ورزازات",
+      "fr": "Ouarzazate"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "seats": 3,
+    "covers": [
+      "area_prov_ouarzazate"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_midelt",
+    "type": "constituency_local",
+    "name": {
+      "ar": "ميدلت",
+      "fr": "Midelt"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "seats": 3,
+    "covers": [
+      "area_prov_midelt"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_tinghir",
+    "type": "constituency_local",
+    "name": {
+      "ar": "تنغير",
+      "fr": "Tinghir"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "seats": 3,
+    "covers": [
+      "area_prov_tinghir"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_zagora",
+    "type": "constituency_local",
+    "name": {
+      "ar": "زاكورة",
+      "fr": "Zagora"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "seats": 3,
+    "covers": [
+      "area_prov_zagora"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_draa_tafilalet",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة درعة – تافيلالت",
+      "fr": "Circonscription régionale Drâa-Tafilalet"
+    },
+    "parent_id": "area_reg_draa_tafilalet",
+    "seats": 6,
+    "covers": [
+      "area_reg_draa_tafilalet"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

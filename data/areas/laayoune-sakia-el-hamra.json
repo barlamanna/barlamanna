@@ -1,0 +1,202 @@
+[
+  {
+    "id": "area_reg_laayoune_sakia_el_hamra",
+    "type": "region",
+    "name": {
+      "ar": "جهة العيون – الساقية الحمراء",
+      "fr": "Laâyoune-Sakia El Hamra"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_laayoune",
+    "type": "province",
+    "name": {
+      "ar": "العيون",
+      "fr": "Laâyoune"
+    },
+    "parent_id": "area_reg_laayoune_sakia_el_hamra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_boujdour",
+    "type": "province",
+    "name": {
+      "ar": "بوجدور",
+      "fr": "Boujdour"
+    },
+    "parent_id": "area_reg_laayoune_sakia_el_hamra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_tarfaya",
+    "type": "province",
+    "name": {
+      "ar": "طرفاية",
+      "fr": "Tarfaya"
+    },
+    "parent_id": "area_reg_laayoune_sakia_el_hamra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_es_semara",
+    "type": "province",
+    "name": {
+      "ar": "السمارة",
+      "fr": "Es-Semara"
+    },
+    "parent_id": "area_reg_laayoune_sakia_el_hamra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_laayoune",
+    "type": "constituency_local",
+    "name": {
+      "ar": "العيون",
+      "fr": "Laâyoune"
+    },
+    "parent_id": "area_reg_laayoune_sakia_el_hamra",
+    "seats": 3,
+    "covers": [
+      "area_prov_laayoune"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_boujdour",
+    "type": "constituency_local",
+    "name": {
+      "ar": "بوجدور",
+      "fr": "Boujdour"
+    },
+    "parent_id": "area_reg_laayoune_sakia_el_hamra",
+    "seats": 2,
+    "covers": [
+      "area_prov_boujdour"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_tarfaya",
+    "type": "constituency_local",
+    "name": {
+      "ar": "طرفاية",
+      "fr": "Tarfaya"
+    },
+    "parent_id": "area_reg_laayoune_sakia_el_hamra",
+    "seats": 2,
+    "covers": [
+      "area_prov_tarfaya"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_es_semara",
+    "type": "constituency_local",
+    "name": {
+      "ar": "السمارة",
+      "fr": "Es-Semara"
+    },
+    "parent_id": "area_reg_laayoune_sakia_el_hamra",
+    "seats": 2,
+    "covers": [
+      "area_prov_es_semara"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_laayoune_sakia_el_hamra",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة العيون – الساقية الحمراء",
+      "fr": "Circonscription régionale Laâyoune-Sakia El Hamra"
+    },
+    "parent_id": "area_reg_laayoune_sakia_el_hamra",
+    "seats": 5,
+    "covers": [
+      "area_reg_laayoune_sakia_el_hamra"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

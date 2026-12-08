@@ -105,10 +105,34 @@ test('un député n’a qu’un parti à la fois', () => {
   assert.ok(errorsOf(checkConsistency(toDataset(data))).some((p) => /deux partis/.test(p.message)));
 });
 
-test('une zone ne peut être couverte que par une circonscription locale', () => {
+test('une province est couverte en entier par une seule circonscription locale', () => {
   const data = fixtureDataset();
-  data.areas.find((a) => a.id === 'area_circ_city_2').covers = ['area_dist_1'];
-  assert.ok(errorsOf(checkConsistency(toDataset(data))).some((p) => /déjà couvert/.test(p.message)));
+  data.areas.push({ ...data.areas.find((a) => a.id === 'area_circ_a'), id: 'area_circ_a_bis' });
+  assert.ok(errorsOf(checkConsistency(toDataset(data))).some((p) => /plusieurs circonscriptions/.test(p.message)));
+});
+
+test('une province ne peut pas être à la fois couverte en entier et découpée', () => {
+  const data = fixtureDataset();
+  data.areas.find((a) => a.id === 'area_circ_a').covers = ['area_prov_a', 'area_pref_city'];
+  assert.ok(errorsOf(checkConsistency(toDataset(data))).some((p) => /et découpé par/.test(p.message)));
+});
+
+test('une province découpée a au moins deux parties', () => {
+  const data = fixtureDataset();
+  data.areas = data.areas.filter((a) => a.id !== 'area_circ_city_2');
+  assert.ok(errorsOf(checkConsistency(toDataset(data))).some((p) => /n'a qu'une partie/.test(p.message)));
+});
+
+test('une province sans circonscription locale est une erreur', () => {
+  const data = fixtureDataset();
+  data.areas.push({ id: 'area_prov_b', type: 'province', name: { ar: 'إقليم ب', fr: 'Province B' }, parent_id: 'area_reg_test', sources: data.areas[0].sources });
+  assert.ok(errorsOf(checkConsistency(toDataset(data))).some((p) => /aucune circonscription locale/.test(p.message)));
+});
+
+test('une circonscription régionale couvre une région', () => {
+  const data = fixtureDataset();
+  data.areas.find((a) => a.id === 'area_circreg_test').covers = ['area_prov_a'];
+  assert.ok(errorsOf(checkConsistency(toDataset(data))).some((p) => /attendu region/.test(p.message)));
 });
 
 test('une source provisoire produit un avertissement, pas une erreur', () => {
@@ -117,4 +141,14 @@ test('une source provisoire produit un avertissement, pas une erreur', () => {
   const problems = checkConsistency(toDataset(data));
   assert.deepEqual(errorsOf(problems), []);
   assert.ok(problems.some((p) => p.level === 'warning' && p.file === 'data/persons/per_0001.json'));
+});
+
+test('schéma : une circonscription locale a covers ou part_of + territory, pas les deux', () => {
+  const data = fixtureDataset();
+  const c = data.areas.find((a) => a.id === 'area_circ_city_1');
+  c.covers = ['area_prov_a'];
+  assert.ok(errorsOf(checkSchemas(toDataset(data), validators)).length > 0);
+  delete c.covers;
+  delete c.territory;
+  assert.ok(errorsOf(checkSchemas(toDataset(data), validators)).length > 0);
 });

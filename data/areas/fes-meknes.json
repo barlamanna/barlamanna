@@ -1,0 +1,465 @@
+[
+  {
+    "id": "area_reg_fes_meknes",
+    "type": "region",
+    "name": {
+      "ar": "جهة فاس – مكناس",
+      "fr": "Fès-Meknès"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_fes",
+    "type": "prefecture",
+    "name": {
+      "ar": "فاس",
+      "fr": "Fès"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_meknes",
+    "type": "prefecture",
+    "name": {
+      "ar": "مكناس",
+      "fr": "Meknès"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_el_hajeb",
+    "type": "province",
+    "name": {
+      "ar": "الحاجب",
+      "fr": "El Hajeb"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_ifrane",
+    "type": "province",
+    "name": {
+      "ar": "إفران",
+      "fr": "Ifrane"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_moulay_yacoub",
+    "type": "province",
+    "name": {
+      "ar": "مولاي يعقوب",
+      "fr": "Moulay Yacoub"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_sefrou",
+    "type": "province",
+    "name": {
+      "ar": "صفرو",
+      "fr": "Sefrou"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_boulemane",
+    "type": "province",
+    "name": {
+      "ar": "بولمان",
+      "fr": "Boulemane"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_taounate",
+    "type": "province",
+    "name": {
+      "ar": "تاونات",
+      "fr": "Taounate"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_taza",
+    "type": "province",
+    "name": {
+      "ar": "تازة",
+      "fr": "Taza"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_fes_nord",
+    "type": "constituency_local",
+    "name": {
+      "ar": "فاس الشمالية",
+      "fr": "Fès-Nord"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 4,
+    "part_of": "area_pref_fes",
+    "territory": {
+      "ar": "مقاطعة زواغة، مقاطعة المرينيين، مقاطعة فاس المدينة بما فيها الملحقة الإدارية باب الخوخة، بلدية المشور فاس الجديد",
+      "fr": "Arrondissements de Zouagha, Mérinides et Fès-Médina (y compris l'annexe administrative de Bab Khoukha), municipalité de Méchouar Fès Jdid"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_fes_sud",
+    "type": "constituency_local",
+    "name": {
+      "ar": "فاس الجنوبية",
+      "fr": "Fès-Sud"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 4,
+    "part_of": "area_pref_fes",
+    "territory": {
+      "ar": "مقاطعة أكدال، مقاطعة سايس، مقاطعة جنان الورد، أولاد الطيب، سيدي حرازم، عين البيضاء",
+      "fr": "Arrondissements d'Agdal, Saïss et Jnane El Ouard ; Oulad Tayeb, Sidi Harazem, Aïn Beida"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_meknes",
+    "type": "constituency_local",
+    "name": {
+      "ar": "مكناس",
+      "fr": "Meknès"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 6,
+    "covers": [
+      "area_pref_meknes"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_el_hajeb",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الحاجب",
+      "fr": "El Hajeb"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 2,
+    "covers": [
+      "area_prov_el_hajeb"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_ifrane",
+    "type": "constituency_local",
+    "name": {
+      "ar": "إفران",
+      "fr": "Ifrane"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 2,
+    "covers": [
+      "area_prov_ifrane"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_moulay_yacoub",
+    "type": "constituency_local",
+    "name": {
+      "ar": "مولاي يعقوب",
+      "fr": "Moulay Yacoub"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 2,
+    "covers": [
+      "area_prov_moulay_yacoub"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_sefrou",
+    "type": "constituency_local",
+    "name": {
+      "ar": "صفرو",
+      "fr": "Sefrou"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 3,
+    "covers": [
+      "area_prov_sefrou"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_boulemane",
+    "type": "constituency_local",
+    "name": {
+      "ar": "بولمان",
+      "fr": "Boulemane"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 3,
+    "covers": [
+      "area_prov_boulemane"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_taounate_tissa",
+    "type": "constituency_local",
+    "name": {
+      "ar": "تاونات – تيسة",
+      "fr": "Taounate-Tissa"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 3,
+    "part_of": "area_prov_taounate",
+    "territory": {
+      "ar": "بلدية تاونات، بلدية طهر السوق، بلدية تيسة، تمضيت، بني ونجل تافراوت، فناسة باب الحيط، بني وليد، بوهودة، الزريزر، الخلالفة، ارغيوة، مزراوة، بوعادل، عين مديونة، عين عائشة، عين معطوف، أولاد داود، بوعروس، راس الواد، عين لكدح، أولاد عياد، مساسة، أوطا بوعبان، واد الجمعة، البسابسا، سيدي امحمد بن لحسن",
+      "fr": "Municipalités de Taounate, Thar Es-Souk et Tissa, et 23 communes rurales (liste en arabe)"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_karia_ghafsai",
+    "type": "constituency_local",
+    "name": {
+      "ar": "القرية – غفساي",
+      "fr": "Karia Ba Mohamed-Ghafsai"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 3,
+    "part_of": "area_prov_taounate",
+    "territory": {
+      "ar": "بلدية قرية بامحمد، بلدية غفساي، بوشابل، اجبابرة، سيدي العابد، الولجة، مولاي عبد الكريم، بني سنوس، مولاي بوشتى، المكانسة، الغوازي، كيسان، سيدي الحاج امحمد، سيدي يحيى بني زروال، تبودة، تافرانت، تمزكانة، سيدي المخفي، البيبان، ودكة، الرتبة، كلاز، أورتزاغ",
+      "fr": "Municipalités de Karia Ba Mohamed et Ghafsai, et 21 communes rurales (liste en arabe)"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_taza",
+    "type": "constituency_local",
+    "name": {
+      "ar": "تازة",
+      "fr": "Taza"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 5,
+    "covers": [
+      "area_prov_taza"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_fes_meknes",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة فاس – مكناس",
+      "fr": "Circonscription régionale Fès-Meknès"
+    },
+    "parent_id": "area_reg_fes_meknes",
+    "seats": 10,
+    "covers": [
+      "area_reg_fes_meknes"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

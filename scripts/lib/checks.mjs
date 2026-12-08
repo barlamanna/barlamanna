@@ -1,6 +1,6 @@
 import path from 'node:path';
 
-import { CONSTITUENCY_TYPES, COVERABLE_TYPES, OPEN_END, UNIQUE_ROLES } from './constants.mjs';
+import { CONSTITUENCY_TYPES, OPEN_END, PROVINCE_TYPES, UNIQUE_ROLES } from './constants.mjs';
 
 /**
  * Contrôles du dataset. Chaque fonction renvoie une liste de problèmes
@@ -71,29 +71,26 @@ export function checkConsistency(dataset) {
   for (const entry of dataset.terms) ref(entry, 'organization_id', organizations, 'organisation');
   for (const entry of dataset.areas) {
     ref(entry, 'parent_id', areas, 'zone');
+    ref(entry, 'part_of', areas, 'zone');
+    const expected = entry.value.type === 'constituency_regional' ? 'region' : 'province ou préfecture';
     for (const covered of entry.value.covers ?? []) {
       const target = areas.get(covered);
       if (!target) {
         problems.push(error(where(entry), `covers : zone inconnue « ${covered} »`));
-      } else if (!COVERABLE_TYPES.has(target.value.type)) {
-        problems.push(error(where(entry), `covers : « ${covered} » est de type ${target.value.type}`));
+      } else if (
+        entry.value.type === 'constituency_regional'
+          ? target.value.type !== 'region'
+          : !PROVINCE_TYPES.has(target.value.type)
+      ) {
+        problems.push(error(where(entry), `covers : « ${covered} » est de type ${target.value.type}, attendu ${expected}`));
       }
     }
-  }
-
-  // Une province, une préfecture ou un arrondissement n'est couvert que par une circonscription locale.
-  const coveredBy = new Map();
-  for (const entry of dataset.areas.filter((a) => a.value.type === 'constituency_local')) {
-    for (const covered of entry.value.covers ?? []) {
-      if (coveredBy.has(covered)) {
-        problems.push(
-          error(where(entry), `« ${covered} » est déjà couvert par ${coveredBy.get(covered)}`),
-        );
-      } else {
-        coveredBy.set(covered, entry.value.id);
-      }
+    const whole = areas.get(entry.value.part_of);
+    if (whole && !PROVINCE_TYPES.has(whole.value.type)) {
+      problems.push(error(where(entry), `part_of : « ${whole.value.id} » est de type ${whole.value.type}, attendu province ou préfecture`));
     }
   }
+  problems.push(...checkCoverage(dataset.areas, areas));
 
   // Dates.
   for (const entry of [...dataset.memberships, ...dataset.terms]) {
@@ -128,6 +125,57 @@ export function checkConsistency(dataset) {
     }
   }
 
+  return problems;
+}
+
+/**
+ * Chaque province ou préfecture a exactement une circonscription locale qui la
+ * couvre en entier, ou au moins deux circonscriptions qui la découpent
+ * (part_of) ; jamais les deux. Chaque région a une seule circonscription régionale.
+ */
+function checkCoverage(entries, areas) {
+  const problems = [];
+  const locals = entries.filter((a) => a.value.type === 'constituency_local');
+  const regionals = entries.filter((a) => a.value.type === 'constituency_regional');
+  const label = (list) => list.map((e) => e.value.id).join(', ');
+
+  for (const entry of entries.filter((a) => PROVINCE_TYPES.has(a.value.type))) {
+    const id = entry.value.id;
+    const whole = locals.filter((c) => c.value.covers?.includes(id));
+    const parts = locals.filter((c) => c.value.part_of === id);
+    if (whole.length > 1) {
+      problems.push(error(where(entry), `« ${id} » est couvert en entier par plusieurs circonscriptions : ${label(whole)}`));
+    } else if (whole.length === 1 && parts.length > 0) {
+      problems.push(error(where(entry), `« ${id} » est couvert en entier par ${label(whole)} et découpé par ${label(parts)}`));
+    } else if (whole.length === 0 && parts.length === 1) {
+      problems.push(error(where(entry), `« ${id} » n'a qu'une partie (${label(parts)}) : utiliser covers, ou ajouter les autres parties`));
+    } else if (whole.length === 0 && parts.length === 0) {
+      problems.push(error(where(entry), `« ${id} » n'est couvert par aucune circonscription locale`));
+    }
+  }
+
+  for (const entry of entries.filter((a) => a.value.type === 'region')) {
+    const id = entry.value.id;
+    const found = regionals.filter((c) => c.value.covers?.includes(id));
+    if (found.length > 1) {
+      problems.push(error(where(entry), `« ${id} » a plusieurs circonscriptions régionales : ${label(found)}`));
+    }
+  }
+
+  // Une circonscription est rattachée à la région de ce qu'elle couvre.
+  const regionOf = (areaId) => {
+    let area = areas.get(areaId)?.value;
+    while (area && area.type !== 'region') area = areas.get(area.parent_id)?.value;
+    return area?.id;
+  };
+  for (const c of [...locals, ...regionals]) {
+    for (const target of [...(c.value.covers ?? []), ...(c.value.part_of ? [c.value.part_of] : [])]) {
+      const region = regionOf(target);
+      if (region && c.value.parent_id !== region) {
+        problems.push(error(where(c), `parent_id ${c.value.parent_id} alors que « ${target} » est dans ${region}`));
+      }
+    }
+  }
   return problems;
 }
 
