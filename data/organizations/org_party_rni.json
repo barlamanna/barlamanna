@@ -1,0 +1,19 @@
+{
+  "id": "org_party_rni",
+  "classification": "party",
+  "name": {
+    "ar": "حزب التجمع الوطني للأحرار",
+    "fr": "Rassemblement national des indépendants"
+  },
+  "abbreviation": {
+    "fr": "RNI"
+  },
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/partis",
+      "title": "Hespress – Élections 2026, partis",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

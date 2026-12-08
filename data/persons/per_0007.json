@@ -1,0 +1,16 @@
+{
+  "id": "per_0007",
+  "name": {
+    "ar": "عبد السلام الشلاف الحمود",
+    "fr": "Abdeslam Chelaf"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3323",
+      "title": "Hespress – Élections 2026, Abdeslam Chelaf",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "per_0003",
+  "name": {
+    "ar": "محمد الزموري",
+    "fr": "Mohamed Zemmouri"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3302",
+      "title": "Hespress – Élections 2026, Mohamed Zemmouri",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

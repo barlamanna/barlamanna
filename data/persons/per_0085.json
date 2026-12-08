@@ -1,0 +1,16 @@
+{
+  "id": "per_0085",
+  "name": {
+    "ar": "محمد اشقيق",
+    "fr": "Mohamed Achkik"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3540",
+      "title": "Hespress – Élections 2026, Mohamed Achkik",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

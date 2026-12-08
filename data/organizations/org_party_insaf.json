@@ -1,0 +1,19 @@
+{
+  "id": "org_party_insaf",
+  "classification": "party",
+  "name": {
+    "ar": "حزب الإنصاف",
+    "fr": "Parti de l'équité"
+  },
+  "abbreviation": {
+    "fr": "INSAF"
+  },
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/partis",
+      "title": "Hespress – Élections 2026, partis",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

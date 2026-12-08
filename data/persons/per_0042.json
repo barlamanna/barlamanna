@@ -1,0 +1,16 @@
+{
+  "id": "per_0042",
+  "name": {
+    "ar": "محمد مومني",
+    "fr": "Mohamed Moumni"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3383",
+      "title": "Hespress – Élections 2026, Mohamed Moumni",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

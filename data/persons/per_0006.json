@@ -1,0 +1,16 @@
+{
+  "id": "per_0006",
+  "name": {
+    "ar": "رضوان النوينو",
+    "fr": "Redouan Nouinou"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3322",
+      "title": "Hespress – Élections 2026, Redouan Nouinou",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

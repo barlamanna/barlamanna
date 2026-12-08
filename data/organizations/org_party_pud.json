@@ -1,0 +1,19 @@
+{
+  "id": "org_party_pud",
+  "classification": "party",
+  "name": {
+    "ar": "حزب الوحدة والديمقراطية",
+    "fr": "Parti de l'unité et de la démocratie"
+  },
+  "abbreviation": {
+    "fr": "PUD"
+  },
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/partis",
+      "title": "Hespress – Élections 2026, partis",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

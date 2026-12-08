@@ -1,0 +1,16 @@
+{
+  "id": "per_0012",
+  "name": {
+    "ar": "محمد العربي احنين",
+    "fr": "Mohamed Elarbi Ahnin"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3268",
+      "title": "Hespress – Élections 2026, Mohamed Elarbi Ahnin",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

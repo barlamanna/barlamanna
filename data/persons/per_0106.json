@@ -1,0 +1,16 @@
+{
+  "id": "per_0106",
+  "name": {
+    "ar": "سميرة اوطالب",
+    "fr": "Samira Outaleb"
+  },
+  "gender": "female",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3716",
+      "title": "Hespress – Élections 2026, Samira Outaleb",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

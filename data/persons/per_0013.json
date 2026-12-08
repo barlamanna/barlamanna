@@ -1,0 +1,16 @@
+{
+  "id": "per_0013",
+  "name": {
+    "ar": "ابراهيم بنصبيح",
+    "fr": "Brahim Bensbih"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3269",
+      "title": "Hespress – Élections 2026, Brahim Bensbih",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

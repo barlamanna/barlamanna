@@ -1,0 +1,16 @@
+{
+  "id": "per_0051",
+  "name": {
+    "ar": "محمد صديقي",
+    "fr": "Mohamed Sadiki"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3402",
+      "title": "Hespress – Élections 2026, Mohamed Sadiki",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "person_id": "per_0155",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circreg_rabat_sale_kenitra",
+    "term_id": "term_12",
+    "start_date": "2026-09-23",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/regionale-rabat-sale-kenitra",
+        "title": "Hespress – Élections 2026, Circonscription régionale Rabat-Salé-Kénitra (résultats définitifs, Cour constitutionnelle)",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "person_id": "per_0155",
+    "organization_id": "org_party_pjd",
+    "role": "member",
+    "start_date": "2026-09-23",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/regionale-rabat-sale-kenitra",
+        "title": "Hespress – Élections 2026, Circonscription régionale Rabat-Salé-Kénitra (résultats définitifs, Cour constitutionnelle)",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

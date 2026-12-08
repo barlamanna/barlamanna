@@ -1,0 +1,19 @@
+{
+  "id": "org_party_uc",
+  "classification": "party",
+  "name": {
+    "ar": "حزب الاتحاد الدستوري",
+    "fr": "Union constitutionnelle"
+  },
+  "abbreviation": {
+    "fr": "UC"
+  },
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/partis",
+      "title": "Hespress – Élections 2026, partis",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

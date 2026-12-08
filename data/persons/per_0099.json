@@ -1,0 +1,16 @@
+{
+  "id": "per_0099",
+  "name": {
+    "ar": "المفضل الطاهري",
+    "fr": "Tahri M'feddal"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3608",
+      "title": "Hespress – Élections 2026, Tahri M'feddal",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

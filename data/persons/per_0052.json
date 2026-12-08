@@ -1,0 +1,16 @@
+{
+  "id": "per_0052",
+  "name": {
+    "ar": "محمد الحر",
+    "fr": "Mohamed El Horr"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3415",
+      "title": "Hespress – Élections 2026, Mohamed El Horr",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}

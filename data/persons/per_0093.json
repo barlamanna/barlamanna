@@ -1,0 +1,16 @@
+{
+  "id": "per_0093",
+  "name": {
+    "ar": "محمد الميري",
+    "fr": "Mohamed El Miri"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3560",
+      "title": "Hespress – Élections 2026, Mohamed El Miri",
+      "accessed": "2026-12-08",
+      "provisional": true
+    }
+  ]
+}
