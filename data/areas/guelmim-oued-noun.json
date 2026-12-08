@@ -1,0 +1,202 @@
+[
+  {
+    "id": "area_reg_guelmim_oued_noun",
+    "type": "region",
+    "name": {
+      "ar": "جهة كلميم – واد نون",
+      "fr": "Guelmim-Oued Noun"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_guelmim",
+    "type": "province",
+    "name": {
+      "ar": "كلميم",
+      "fr": "Guelmim"
+    },
+    "parent_id": "area_reg_guelmim_oued_noun",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_assa_zag",
+    "type": "province",
+    "name": {
+      "ar": "آسا – الزاك",
+      "fr": "Assa-Zag"
+    },
+    "parent_id": "area_reg_guelmim_oued_noun",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_tan_tan",
+    "type": "province",
+    "name": {
+      "ar": "طانطان",
+      "fr": "Tan-Tan"
+    },
+    "parent_id": "area_reg_guelmim_oued_noun",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_sidi_ifni",
+    "type": "province",
+    "name": {
+      "ar": "سيدي إفني",
+      "fr": "Sidi Ifni"
+    },
+    "parent_id": "area_reg_guelmim_oued_noun",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_guelmim",
+    "type": "constituency_local",
+    "name": {
+      "ar": "كلميم",
+      "fr": "Guelmim"
+    },
+    "parent_id": "area_reg_guelmim_oued_noun",
+    "seats": 2,
+    "covers": [
+      "area_prov_guelmim"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_assa_zag",
+    "type": "constituency_local",
+    "name": {
+      "ar": "أسا – الزاك",
+      "fr": "Assa-Zag"
+    },
+    "parent_id": "area_reg_guelmim_oued_noun",
+    "seats": 2,
+    "covers": [
+      "area_prov_assa_zag"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_tan_tan",
+    "type": "constituency_local",
+    "name": {
+      "ar": "طانطان",
+      "fr": "Tan-Tan"
+    },
+    "parent_id": "area_reg_guelmim_oued_noun",
+    "seats": 2,
+    "covers": [
+      "area_prov_tan_tan"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_sidi_ifni",
+    "type": "constituency_local",
+    "name": {
+      "ar": "سيدي إفني",
+      "fr": "Sidi Ifni"
+    },
+    "parent_id": "area_reg_guelmim_oued_noun",
+    "seats": 2,
+    "covers": [
+      "area_prov_sidi_ifni"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_guelmim_oued_noun",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة كلميم – واد نون",
+      "fr": "Circonscription régionale Guelmim-Oued Noun"
+    },
+    "parent_id": "area_reg_guelmim_oued_noun",
+    "seats": 5,
+    "covers": [
+      "area_reg_guelmim_oued_noun"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

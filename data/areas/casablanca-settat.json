@@ -1,0 +1,598 @@
+[
+  {
+    "id": "area_reg_casablanca_settat",
+    "type": "region",
+    "name": {
+      "ar": "جهة الدار البيضاء – سطات",
+      "fr": "Casablanca-Settat"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_casablanca",
+    "type": "prefecture",
+    "name": {
+      "ar": "الدار البيضاء",
+      "fr": "Casablanca"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_mohammedia",
+    "type": "prefecture",
+    "name": {
+      "ar": "المحمدية",
+      "fr": "Mohammedia"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_el_jadida",
+    "type": "province",
+    "name": {
+      "ar": "الجديدة",
+      "fr": "El Jadida"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_nouaceur",
+    "type": "province",
+    "name": {
+      "ar": "النواصر",
+      "fr": "Nouaceur"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_mediouna",
+    "type": "province",
+    "name": {
+      "ar": "مديونة",
+      "fr": "Médiouna"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_benslimane",
+    "type": "province",
+    "name": {
+      "ar": "بنسليمان",
+      "fr": "Benslimane"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_berrechid",
+    "type": "province",
+    "name": {
+      "ar": "برشيد",
+      "fr": "Berrechid"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_settat",
+    "type": "province",
+    "name": {
+      "ar": "سطات",
+      "fr": "Settat"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_sidi_bennour",
+    "type": "province",
+    "name": {
+      "ar": "سيدي بنور",
+      "fr": "Sidi Bennour"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_casablanca_anfa",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الدار البيضاء – أنفا",
+      "fr": "Casablanca-Anfa"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 4,
+    "part_of": "area_pref_casablanca",
+    "territory": {
+      "ar": "عمالة مقاطعات الدار البيضاء – أنفا",
+      "fr": "Préfecture d'arrondissements de Casablanca-Anfa"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_al_fida_mers_sultan",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الفداء – مرس السلطان",
+      "fr": "Al Fida-Mers Sultan"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 3,
+    "part_of": "area_pref_casablanca",
+    "territory": {
+      "ar": "عمالة مقاطعات الفداء – مرس السلطان، بلدية مشور الدار البيضاء",
+      "fr": "Préfecture d'arrondissements d'Al Fida-Mers Sultan, municipalité de Méchouar de Casablanca"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_ain_sebaa_hay_mohammadi",
+    "type": "constituency_local",
+    "name": {
+      "ar": "عين السبع – الحي المحمدي",
+      "fr": "Aïn Sebaâ-Hay Mohammadi"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 4,
+    "part_of": "area_pref_casablanca",
+    "territory": {
+      "ar": "عمالة مقاطعات عين السبع – الحي المحمدي",
+      "fr": "Préfecture d'arrondissements d'Aïn Sebaâ-Hay Mohammadi"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_hay_hassani",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الحي الحسني",
+      "fr": "Hay Hassani"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 3,
+    "part_of": "area_pref_casablanca",
+    "territory": {
+      "ar": "عمالة مقاطعة الحي الحسني",
+      "fr": "Préfecture d'arrondissement de Hay Hassani"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_ain_chock",
+    "type": "constituency_local",
+    "name": {
+      "ar": "عين الشق",
+      "fr": "Aïn Chock"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 3,
+    "part_of": "area_pref_casablanca",
+    "territory": {
+      "ar": "عمالة مقاطعة عين الشق",
+      "fr": "Préfecture d'arrondissement d'Aïn Chock"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_sidi_bernoussi",
+    "type": "constituency_local",
+    "name": {
+      "ar": "سيدي البرنوصي",
+      "fr": "Sidi Bernoussi"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 3,
+    "part_of": "area_pref_casablanca",
+    "territory": {
+      "ar": "عمالة مقاطعات سيدي البرنوصي",
+      "fr": "Préfecture d'arrondissements de Sidi Bernoussi"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_ben_msick",
+    "type": "constituency_local",
+    "name": {
+      "ar": "ابن مسيك",
+      "fr": "Ben M'sick"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 3,
+    "part_of": "area_pref_casablanca",
+    "territory": {
+      "ar": "عمالة مقاطعات ابن مسيك",
+      "fr": "Préfecture d'arrondissements de Ben M'sick"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_moulay_rachid",
+    "type": "constituency_local",
+    "name": {
+      "ar": "مولاي رشيد",
+      "fr": "Moulay Rachid"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 3,
+    "part_of": "area_pref_casablanca",
+    "territory": {
+      "ar": "عمالة مقاطعات مولاي رشيد",
+      "fr": "Préfecture d'arrondissements de Moulay Rachid"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_mohammedia",
+    "type": "constituency_local",
+    "name": {
+      "ar": "المحمدية",
+      "fr": "Mohammedia"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 3,
+    "covers": [
+      "area_pref_mohammedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_nouaceur",
+    "type": "constituency_local",
+    "name": {
+      "ar": "النواصر",
+      "fr": "Nouaceur"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 3,
+    "covers": [
+      "area_prov_nouaceur"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_mediouna",
+    "type": "constituency_local",
+    "name": {
+      "ar": "مديونة",
+      "fr": "Médiouna"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 2,
+    "covers": [
+      "area_prov_mediouna"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_benslimane",
+    "type": "constituency_local",
+    "name": {
+      "ar": "بنسليمان",
+      "fr": "Benslimane"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 3,
+    "covers": [
+      "area_prov_benslimane"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_berrechid",
+    "type": "constituency_local",
+    "name": {
+      "ar": "برشيد",
+      "fr": "Berrechid"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 4,
+    "covers": [
+      "area_prov_berrechid"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_el_jadida",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الجديدة",
+      "fr": "El Jadida"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 6,
+    "covers": [
+      "area_prov_el_jadida"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_sidi_bennour",
+    "type": "constituency_local",
+    "name": {
+      "ar": "سيدي بنور",
+      "fr": "Sidi Bennour"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 4,
+    "covers": [
+      "area_prov_sidi_bennour"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_settat",
+    "type": "constituency_local",
+    "name": {
+      "ar": "سطات",
+      "fr": "Settat"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 6,
+    "covers": [
+      "area_prov_settat"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_casablanca_settat",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة الدار البيضاء – سطات",
+      "fr": "Circonscription régionale Casablanca-Settat"
+    },
+    "parent_id": "area_reg_casablanca_settat",
+    "seats": 12,
+    "covers": [
+      "area_reg_casablanca_settat"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

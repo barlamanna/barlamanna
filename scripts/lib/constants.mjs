@@ -20,4 +20,5 @@ export const OPEN_END = '9999-12-31';
 
 export const CONSTITUENCY_TYPES = new Set(['constituency_local', 'constituency_regional']);
 
-export const COVERABLE_TYPES = new Set(['province', 'prefecture', 'district']);
+/** Ce qu'une circonscription locale peut couvrir (en entier, ou en partie avec part_of). */
+export const PROVINCE_TYPES = new Set(['province', 'prefecture']);

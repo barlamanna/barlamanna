@@ -90,26 +90,27 @@ export function buildOutputs(dataset, { version, generatedAt, today }) {
     });
   }
 
-  // Correspondance province / préfecture → circonscription locale,
-  // avec le détail par arrondissement pour les villes découpées.
+  // Correspondance province / préfecture → circonscription locale :
+  // un identifiant, ou { choose: [...] } quand la province est découpée et que
+  // l'utilisateur choisit sa circonscription (nom officiel + territoire).
   const provinceToConstituency = {};
   for (const c of areas.filter((a) => a.type === 'constituency_local')) {
-    for (const coveredId of c.covers ?? []) {
-      const covered = areaIndex.get(coveredId);
-      if (!covered) continue;
-      if (covered.type === 'district') {
-        const entry = provinceToConstituency[covered.parent_id];
-        const districts = typeof entry === 'object' && entry !== null ? entry.districts : {};
-        districts[coveredId] = c.id;
-        provinceToConstituency[covered.parent_id] = { districts };
-      } else {
-        provinceToConstituency[coveredId] = c.id;
-      }
+    for (const coveredId of c.covers ?? []) provinceToConstituency[coveredId] = c.id;
+    if (c.part_of) {
+      const entry = provinceToConstituency[c.part_of];
+      const choose = typeof entry === 'object' && entry !== null ? entry.choose : [];
+      provinceToConstituency[c.part_of] = { choose: [...choose, c.id] };
     }
   }
-  const regionalConstituencyOf = {};
+  // Province / préfecture → circonscription régionale (celle de sa région).
+  const regionalOfRegion = {};
   for (const c of areas.filter((a) => a.type === 'constituency_regional')) {
-    for (const coveredId of c.covers ?? []) regionalConstituencyOf[coveredId] = c.id;
+    for (const regionId of c.covers ?? []) regionalOfRegion[regionId] = c.id;
+  }
+  const regionalConstituencyOf = {};
+  for (const a of areas.filter((x) => x.type === 'province' || x.type === 'prefecture')) {
+    const region = regionOf(a.id);
+    if (region && regionalOfRegion[region.id]) regionalConstituencyOf[a.id] = regionalOfRegion[region.id];
   }
 
   const meta = {

@@ -45,11 +45,15 @@ test('un rôle qui commence plus tard n’apparaît pas encore', () => {
   assert.deepEqual(deputies.find((d) => d.id === 'per_0001').positions, []);
 });
 
-test('la correspondance province → circonscription gère les villes découpées', () => {
-  const { province_to_constituency: map } = read(buildOutputs(toDataset(fixtureDataset()), options), 'areas.json');
-  assert.deepEqual(map, {
-    area_pref_city: { districts: { area_dist_1: 'area_circ_city_1', area_dist_2: 'area_circ_city_2' } },
+test('la correspondance province → circonscription propose un choix pour les provinces découpées', () => {
+  const areas = read(buildOutputs(toDataset(fixtureDataset()), options), 'areas.json');
+  assert.deepEqual(areas.province_to_constituency, {
+    area_pref_city: { choose: ['area_circ_city_1', 'area_circ_city_2'] },
     area_prov_a: 'area_circ_a',
+  });
+  assert.deepEqual(areas.province_to_regional_constituency, {
+    area_pref_city: 'area_circreg_test',
+    area_prov_a: 'area_circreg_test',
   });
 });
 

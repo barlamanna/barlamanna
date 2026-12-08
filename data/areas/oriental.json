@@ -1,0 +1,366 @@
+[
+  {
+    "id": "area_reg_oriental",
+    "type": "region",
+    "name": {
+      "ar": "جهة الشرق",
+      "fr": "L'Oriental"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_oujda_angad",
+    "type": "prefecture",
+    "name": {
+      "ar": "وجدة – أنجاد",
+      "fr": "Oujda-Angad"
+    },
+    "parent_id": "area_reg_oriental",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_nador",
+    "type": "province",
+    "name": {
+      "ar": "الناظور",
+      "fr": "Nador"
+    },
+    "parent_id": "area_reg_oriental",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_driouch",
+    "type": "province",
+    "name": {
+      "ar": "الدريوش",
+      "fr": "Driouch"
+    },
+    "parent_id": "area_reg_oriental",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_jerada",
+    "type": "province",
+    "name": {
+      "ar": "جرادة",
+      "fr": "Jerada"
+    },
+    "parent_id": "area_reg_oriental",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_berkane",
+    "type": "province",
+    "name": {
+      "ar": "بركان",
+      "fr": "Berkane"
+    },
+    "parent_id": "area_reg_oriental",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_taourirt",
+    "type": "province",
+    "name": {
+      "ar": "تاوريرت",
+      "fr": "Taourirt"
+    },
+    "parent_id": "area_reg_oriental",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_guercif",
+    "type": "province",
+    "name": {
+      "ar": "جرسيف",
+      "fr": "Guercif"
+    },
+    "parent_id": "area_reg_oriental",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_figuig",
+    "type": "province",
+    "name": {
+      "ar": "فجيج",
+      "fr": "Figuig"
+    },
+    "parent_id": "area_reg_oriental",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_oujda_angad",
+    "type": "constituency_local",
+    "name": {
+      "ar": "وجدة – أنجاد",
+      "fr": "Oujda-Angad"
+    },
+    "parent_id": "area_reg_oriental",
+    "seats": 4,
+    "covers": [
+      "area_pref_oujda_angad"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_nador",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الناظور",
+      "fr": "Nador"
+    },
+    "parent_id": "area_reg_oriental",
+    "seats": 4,
+    "covers": [
+      "area_prov_nador"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_driouch",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الدريوش",
+      "fr": "Driouch"
+    },
+    "parent_id": "area_reg_oriental",
+    "seats": 3,
+    "covers": [
+      "area_prov_driouch"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_jerada",
+    "type": "constituency_local",
+    "name": {
+      "ar": "جرادة",
+      "fr": "Jerada"
+    },
+    "parent_id": "area_reg_oriental",
+    "seats": 2,
+    "covers": [
+      "area_prov_jerada"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_berkane",
+    "type": "constituency_local",
+    "name": {
+      "ar": "بركان",
+      "fr": "Berkane"
+    },
+    "parent_id": "area_reg_oriental",
+    "seats": 3,
+    "covers": [
+      "area_prov_berkane"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_taourirt",
+    "type": "constituency_local",
+    "name": {
+      "ar": "تاوريرت",
+      "fr": "Taourirt"
+    },
+    "parent_id": "area_reg_oriental",
+    "seats": 2,
+    "covers": [
+      "area_prov_taourirt"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_guercif",
+    "type": "constituency_local",
+    "name": {
+      "ar": "جرسيف",
+      "fr": "Guercif"
+    },
+    "parent_id": "area_reg_oriental",
+    "seats": 2,
+    "covers": [
+      "area_prov_guercif"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_figuig",
+    "type": "constituency_local",
+    "name": {
+      "ar": "فجيج",
+      "fr": "Figuig"
+    },
+    "parent_id": "area_reg_oriental",
+    "seats": 3,
+    "covers": [
+      "area_prov_figuig"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_oriental",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة الشرق",
+      "fr": "Circonscription régionale L'Oriental"
+    },
+    "parent_id": "area_reg_oriental",
+    "seats": 7,
+    "covers": [
+      "area_reg_oriental"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "area_reg_marrakech_safi",
+    "type": "region",
+    "name": {
+      "ar": "جهة مراكش – آسفي",
+      "fr": "Marrakech-Safi"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_marrakech",
+    "type": "prefecture",
+    "name": {
+      "ar": "مراكش",
+      "fr": "Marrakech"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_chichaoua",
+    "type": "province",
+    "name": {
+      "ar": "شيشاوة",
+      "fr": "Chichaoua"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_al_haouz",
+    "type": "province",
+    "name": {
+      "ar": "الحوز",
+      "fr": "Al Haouz"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_el_kelaa_des_sraghna",
+    "type": "province",
+    "name": {
+      "ar": "قلعة السراغنة",
+      "fr": "El Kelâa des Sraghna"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_essaouira",
+    "type": "province",
+    "name": {
+      "ar": "الصويرة",
+      "fr": "Essaouira"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_rehamna",
+    "type": "province",
+    "name": {
+      "ar": "الرحامنة",
+      "fr": "Rehamna"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_safi",
+    "type": "province",
+    "name": {
+      "ar": "آسفي",
+      "fr": "Safi"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_youssoufia",
+    "type": "province",
+    "name": {
+      "ar": "اليوسفية",
+      "fr": "Youssoufia"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_marrakech_medina",
+    "type": "constituency_local",
+    "name": {
+      "ar": "المدينة – سيدي يوسف بن علي",
+      "fr": "Marrakech-Médina-Sidi Youssef Ben Ali"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 3,
+    "part_of": "area_pref_marrakech",
+    "territory": {
+      "ar": "مقاطعة مراكش المدينة، بلدية مشور القصبة، الدائرة الحضرية سيدي يوسف بن علي، تسلطانت",
+      "fr": "Arrondissement de Marrakech-Médina, municipalité de Méchouar-Kasba, circonscription urbaine de Sidi Youssef Ben Ali, Tassoultante"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_marrakech_gueliz_ennakhil",
+    "type": "constituency_local",
+    "name": {
+      "ar": "جليز – النخيل",
+      "fr": "Marrakech-Guéliz-Ennakhil"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 3,
+    "part_of": "area_pref_marrakech",
+    "territory": {
+      "ar": "الدوائر الحضرية النخيل والحي المحمدي والحي الشتوي، أولاد دليم، حربيل، المنابهة، واحة سيدي ابراهيم، أولاد حسون، الويدان",
+      "fr": "Circonscriptions urbaines d'Ennakhil, Hay Mohammadi et Hivernage ; Oulad Dlim, Harbil, Mnabha, Ouahat Sidi Brahim, Oulad Hassoune, Ouidane"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_marrakech_menara",
+    "type": "constituency_local",
+    "name": {
+      "ar": "المنارة",
+      "fr": "Marrakech-Ménara"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 3,
+    "part_of": "area_pref_marrakech",
+    "territory": {
+      "ar": "الدائرتان الحضريتان المنارة والحي الحسني، سعادة، السويهلة، الأوداية، سيد الزوين، أكفاي، آيت إيمور",
+      "fr": "Circonscriptions urbaines de la Ménara et de Hay Hassani ; Saada, Souihla, Loudaya, Sid Zouine, Agafay, Aït Imour"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_chichaoua",
+    "type": "constituency_local",
+    "name": {
+      "ar": "شيشاوة",
+      "fr": "Chichaoua"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 4,
+    "covers": [
+      "area_prov_chichaoua"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_al_haouz",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الحوز",
+      "fr": "Al Haouz"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 4,
+    "covers": [
+      "area_prov_al_haouz"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_el_kelaa_des_sraghna",
+    "type": "constituency_local",
+    "name": {
+      "ar": "قلعة السراغنة",
+      "fr": "El Kelâa des Sraghna"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 4,
+    "covers": [
+      "area_prov_el_kelaa_des_sraghna"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_essaouira",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الصويرة",
+      "fr": "Essaouira"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 4,
+    "covers": [
+      "area_prov_essaouira"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_rehamna",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الرحامنة",
+      "fr": "Rehamna"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 3,
+    "covers": [
+      "area_prov_rehamna"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_safi",
+    "type": "constituency_local",
+    "name": {
+      "ar": "آسفي",
+      "fr": "Safi"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 6,
+    "covers": [
+      "area_prov_safi"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_youssoufia",
+    "type": "constituency_local",
+    "name": {
+      "ar": "اليوسفية",
+      "fr": "Youssoufia"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 2,
+    "covers": [
+      "area_prov_youssoufia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_marrakech_safi",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة مراكش – آسفي",
+      "fr": "Circonscription régionale Marrakech-Safi"
+    },
+    "parent_id": "area_reg_marrakech_safi",
+    "seats": 10,
+    "covers": [
+      "area_reg_marrakech_safi"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

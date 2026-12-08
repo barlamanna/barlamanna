@@ -1,0 +1,366 @@
+[
+  {
+    "id": "area_reg_tanger_tetouan_al_hoceima",
+    "type": "region",
+    "name": {
+      "ar": "جهة طنجة – تطوان – الحسيمة",
+      "fr": "Tanger-Tétouan-Al Hoceïma"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_tanger_assilah",
+    "type": "prefecture",
+    "name": {
+      "ar": "طنجة – أصيلة",
+      "fr": "Tanger-Assilah"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_mdiq_fnideq",
+    "type": "prefecture",
+    "name": {
+      "ar": "المضيق – الفنيدق",
+      "fr": "M'diq-Fnideq"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_tetouan",
+    "type": "province",
+    "name": {
+      "ar": "تطوان",
+      "fr": "Tétouan"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_fahs_anjra",
+    "type": "province",
+    "name": {
+      "ar": "الفحص – أنجرة",
+      "fr": "Fahs-Anjra"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_larache",
+    "type": "province",
+    "name": {
+      "ar": "العرائش",
+      "fr": "Larache"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_al_hoceima",
+    "type": "province",
+    "name": {
+      "ar": "الحسيمة",
+      "fr": "Al Hoceïma"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_chefchaouen",
+    "type": "province",
+    "name": {
+      "ar": "شفشاون",
+      "fr": "Chefchaouen"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_ouezzane",
+    "type": "province",
+    "name": {
+      "ar": "وزان",
+      "fr": "Ouezzane"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_tanger_assilah",
+    "type": "constituency_local",
+    "name": {
+      "ar": "طنجة – أصيلة",
+      "fr": "Tanger-Assilah"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "seats": 5,
+    "covers": [
+      "area_pref_tanger_assilah"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_mdiq_fnideq",
+    "type": "constituency_local",
+    "name": {
+      "ar": "المضيق – الفنيدق",
+      "fr": "M'diq-Fnideq"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "seats": 2,
+    "covers": [
+      "area_pref_mdiq_fnideq"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_tetouan",
+    "type": "constituency_local",
+    "name": {
+      "ar": "تطوان",
+      "fr": "Tétouan"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "seats": 5,
+    "covers": [
+      "area_prov_tetouan"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_fahs_anjra",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الفحص – أنجرة",
+      "fr": "Fahs-Anjra"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "seats": 2,
+    "covers": [
+      "area_prov_fahs_anjra"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_larache",
+    "type": "constituency_local",
+    "name": {
+      "ar": "العرائش",
+      "fr": "Larache"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "seats": 4,
+    "covers": [
+      "area_prov_larache"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_al_hoceima",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الحسيمة",
+      "fr": "Al Hoceïma"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "seats": 4,
+    "covers": [
+      "area_prov_al_hoceima"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_chefchaouen",
+    "type": "constituency_local",
+    "name": {
+      "ar": "شفشاون",
+      "fr": "Chefchaouen"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "seats": 4,
+    "covers": [
+      "area_prov_chefchaouen"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_ouezzane",
+    "type": "constituency_local",
+    "name": {
+      "ar": "وزان",
+      "fr": "Ouezzane"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "seats": 3,
+    "covers": [
+      "area_prov_ouezzane"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_tanger_tetouan_al_hoceima",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة طنجة – تطوان – الحسيمة",
+      "fr": "Circonscription régionale Tanger-Tétouan-Al Hoceïma"
+    },
+    "parent_id": "area_reg_tanger_tetouan_al_hoceima",
+    "seats": 8,
+    "covers": [
+      "area_reg_tanger_tetouan_al_hoceima"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

@@ -25,8 +25,6 @@ export function fixtureDataset() {
     { id: 'area_reg_test', type: 'region', name: { ar: 'جهة', fr: 'Région Test' }, sources: source },
     { id: 'area_prov_a', type: 'province', name: { ar: 'إقليم أ', fr: 'Province A' }, parent_id: 'area_reg_test', sources: source },
     { id: 'area_pref_city', type: 'prefecture', name: { ar: 'عمالة', fr: 'Préfecture Ville' }, parent_id: 'area_reg_test', sources: source },
-    { id: 'area_dist_1', type: 'district', name: { ar: 'مقاطعة 1', fr: 'Arrondissement 1' }, parent_id: 'area_pref_city', sources: source },
-    { id: 'area_dist_2', type: 'district', name: { ar: 'مقاطعة 2', fr: 'Arrondissement 2' }, parent_id: 'area_pref_city', sources: source },
     {
       id: 'area_circ_a',
       type: 'constituency_local',
@@ -42,7 +40,8 @@ export function fixtureDataset() {
       name: { ar: 'دائرة المدينة 1', fr: 'Circonscription Ville 1' },
       parent_id: 'area_reg_test',
       seats: 1,
-      covers: ['area_dist_1'],
+      part_of: 'area_pref_city',
+      territory: { ar: 'مقاطعة 1', fr: 'Arrondissement 1' },
       sources: source,
     },
     {
@@ -51,7 +50,17 @@ export function fixtureDataset() {
       name: { ar: 'دائرة المدينة 2', fr: 'Circonscription Ville 2' },
       parent_id: 'area_reg_test',
       seats: 1,
-      covers: ['area_dist_2'],
+      part_of: 'area_pref_city',
+      territory: { ar: 'مقاطعة 2' },
+      sources: source,
+    },
+    {
+      id: 'area_circreg_test',
+      type: 'constituency_regional',
+      name: { ar: 'الدائرة الجهوية', fr: 'Circonscription régionale Test' },
+      parent_id: 'area_reg_test',
+      seats: 1,
+      covers: ['area_reg_test'],
       sources: source,
     },
   ];

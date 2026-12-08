@@ -1,0 +1,120 @@
+[
+  {
+    "id": "area_reg_dakhla_oued_ed_dahab",
+    "type": "region",
+    "name": {
+      "ar": "جهة الداخلة – وادي الذهب",
+      "fr": "Dakhla-Oued Ed-Dahab"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_oued_ed_dahab",
+    "type": "province",
+    "name": {
+      "ar": "وادي الذهب",
+      "fr": "Oued Ed-Dahab"
+    },
+    "parent_id": "area_reg_dakhla_oued_ed_dahab",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_aousserd",
+    "type": "province",
+    "name": {
+      "ar": "أوسرد",
+      "fr": "Aousserd"
+    },
+    "parent_id": "area_reg_dakhla_oued_ed_dahab",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_oued_ed_dahab",
+    "type": "constituency_local",
+    "name": {
+      "ar": "وادي الذهب",
+      "fr": "Oued Ed-Dahab"
+    },
+    "parent_id": "area_reg_dakhla_oued_ed_dahab",
+    "seats": 2,
+    "covers": [
+      "area_prov_oued_ed_dahab"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_aousserd",
+    "type": "constituency_local",
+    "name": {
+      "ar": "أوسرد",
+      "fr": "Aousserd"
+    },
+    "parent_id": "area_reg_dakhla_oued_ed_dahab",
+    "seats": 2,
+    "covers": [
+      "area_prov_aousserd"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_dakhla_oued_ed_dahab",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة الداخلة – وادي الذهب",
+      "fr": "Circonscription régionale Dakhla-Oued Ed-Dahab"
+    },
+    "parent_id": "area_reg_dakhla_oued_ed_dahab",
+    "seats": 3,
+    "covers": [
+      "area_reg_dakhla_oued_ed_dahab"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]

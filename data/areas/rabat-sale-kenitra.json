@@ -1,0 +1,441 @@
+[
+  {
+    "id": "area_reg_rabat_sale_kenitra",
+    "type": "region",
+    "name": {
+      "ar": "جهة الرباط – سلا – القنيطرة",
+      "fr": "Rabat-Salé-Kénitra"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_rabat",
+    "type": "prefecture",
+    "name": {
+      "ar": "الرباط",
+      "fr": "Rabat"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_sale",
+    "type": "prefecture",
+    "name": {
+      "ar": "سلا",
+      "fr": "Salé"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_pref_skhirate_temara",
+    "type": "prefecture",
+    "name": {
+      "ar": "الصخيرات – تمارة",
+      "fr": "Skhirate-Témara"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_kenitra",
+    "type": "province",
+    "name": {
+      "ar": "القنيطرة",
+      "fr": "Kénitra"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_khemisset",
+    "type": "province",
+    "name": {
+      "ar": "الخميسات",
+      "fr": "Khémisset"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_sidi_kacem",
+    "type": "province",
+    "name": {
+      "ar": "سيدي قاسم",
+      "fr": "Sidi Kacem"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_prov_sidi_slimane",
+    "type": "province",
+    "name": {
+      "ar": "سيدي سليمان",
+      "fr": "Sidi Slimane"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2015/BO_6340_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6340 – المرسوم رقم 2.15.40 بتحديد عدد الجهات وتسمياتها ومراكزها والعمالات والأقاليم المكونة لها",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_rabat_ocean",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الرباط – المحيط",
+      "fr": "Rabat-Océan"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 4,
+    "part_of": "area_pref_rabat",
+    "territory": {
+      "ar": "من مقاطعة حسان: الملحقتان الإداريتان الثالثة والرابعة؛ مقاطعة يعقوب المنصور؛ مقاطعة أكدال الرياض",
+      "fr": "Arrondissement Hassan (annexes administratives 3 et 4), arrondissements de Yacoub El Mansour et d'Agdal-Riyad"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_rabat_chellah",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الرباط – شالة",
+      "fr": "Rabat-Chellah"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 3,
+    "part_of": "area_pref_rabat",
+    "territory": {
+      "ar": "من مقاطعة حسان: الملحقات الإدارية الأولى والثانية والثانية والعشرون؛ مقاطعة اليوسفية؛ مقاطعة السويسي؛ بلدية التواركة",
+      "fr": "Arrondissement Hassan (annexes administratives 1, 2 et 22), arrondissements d'El Youssoufia et de Souissi, municipalité de Touarga"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_sale_medina",
+    "type": "constituency_local",
+    "name": {
+      "ar": "سلا المدينة",
+      "fr": "Salé-Médina"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 4,
+    "part_of": "area_pref_sale",
+    "territory": {
+      "ar": "مقاطعة تابريكت، مقاطعة بطانة، مقاطعة باب المريسة",
+      "fr": "Arrondissements de Tabriquet, Bettana et Bab Lamrissa"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_sale_al_jadida",
+    "type": "constituency_local",
+    "name": {
+      "ar": "سلا الجديدة",
+      "fr": "Salé-Al Jadida"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 3,
+    "part_of": "area_pref_sale",
+    "territory": {
+      "ar": "مقاطعة حصين، مقاطعة لعيايدة، بلدية سيدي أبي القنادل، السهول، عامر",
+      "fr": "Arrondissements de Hssaine et Layayda, municipalité de Sidi Bouknadel, Shoul, Ameur"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_skhirate_temara",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الصخيرات – تمارة",
+      "fr": "Skhirate-Témara"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 4,
+    "covers": [
+      "area_pref_skhirate_temara"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_kenitra",
+    "type": "constituency_local",
+    "name": {
+      "ar": "القنيطرة",
+      "fr": "Kénitra"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 4,
+    "part_of": "area_prov_kenitra",
+    "territory": {
+      "ar": "بلدية القنيطرة، بلدية مهدية، سيدي الطيبي، الحدادة، أولاد سلامة، المكرن، المناصرة، بنمنصور، سيدي محمد بنمنصور، عامر السفلية",
+      "fr": "Municipalités de Kénitra et Mehdia ; Sidi Taibi, Haddada, Oulad Slama, Mograne, Menasra, Ben Mansour, Sidi Mohamed Ben Mansour, Ameur Seflia"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_gharb",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الغرب",
+      "fr": "Gharb"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 3,
+    "part_of": "area_prov_kenitra",
+    "territory": {
+      "ar": "بلدية سوق الأربعاء، عرباوة، وادي المخازن، قرية بن عودة، بني مالك، سيدي علال التازي، سوق ثلاثاء الغرب، بحارة أولاد عياد، سيدي محمد لحمر، مولاي بوسلهام، للاميمونة، الشوافع، سيدي بوبكر الحاج",
+      "fr": "Municipalité de Souk El Arbaa ; Arbaoua, Oued El Makhazine, Karia Ben Aouda, Beni Malek, Sidi Allal Tazi, Souk Tlet El Gharb, Bahhara Oulad Ayad, Sidi Mohamed Lahmar, Moulay Bousselham, Lalla Mimouna, Chouafaa, Sidi Boubker El Haj"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_khemisset_oulmes",
+    "type": "constituency_local",
+    "name": {
+      "ar": "الخميسات – أولماس",
+      "fr": "Khémisset-Oulmès"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 3,
+    "part_of": "area_prov_khemisset",
+    "territory": {
+      "ar": "بلدية الخميسات، آيت سيبرن، الصفاصيف، آيت ميمون، آيت أوريبل، مجمع الطلبة، الكنزرة، آيت يدين، سيدي الغندور، المعازيز، آيت إيكو، بوقشمير، آيت إيشو، أولماس، تيداس",
+      "fr": "Municipalité de Khémisset et 14 communes rurales, dont Oulmès et Tiddas (liste en arabe)"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_tiflet_rommani",
+    "type": "constituency_local",
+    "name": {
+      "ar": "تيفلت – الرماني",
+      "fr": "Tiflet-Rommani"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 3,
+    "part_of": "area_prov_khemisset",
+    "territory": {
+      "ar": "بلدية تيفلت، بلدية الرماني، بلدية سيدي علال البحراوي، البراشوة، مولاي ادريس أغبال، جمعة مول البلاد، الغوالم، مرشوش، عين السبيت، الزحيلكة، مقام الطلبة، سيدي عبد الرزاق، آيت مالك، عين الجوهرة – سيدي بوخلخال، آيت علي أولحسن، آيت بلقاسم، خميس سيدي يحيى، آيت بويحيى الحجامة، سيدي علال المصدر، حودران",
+      "fr": "Municipalités de Tiflet, Rommani et Sidi Allal El Bahraoui, et 17 communes rurales (liste en arabe)"
+    },
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_sidi_kacem",
+    "type": "constituency_local",
+    "name": {
+      "ar": "سيدي قاسم",
+      "fr": "Sidi Kacem"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 5,
+    "covers": [
+      "area_prov_sidi_kacem"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circ_sidi_slimane",
+    "type": "constituency_local",
+    "name": {
+      "ar": "سيدي سليمان",
+      "fr": "Sidi Slimane"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 3,
+    "covers": [
+      "area_prov_sidi_slimane"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2011/BO_5988_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 5988 (20 أكتوبر 2011) – المرسوم رقم 2.11.603 بإحداث الدوائر الانتخابية المحلية، الجدول الملحق (ص 5128–5139)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "area_circreg_rabat_sale_kenitra",
+    "type": "constituency_regional",
+    "name": {
+      "ar": "الدائرة الجهوية – جهة الرباط – سلا – القنيطرة",
+      "fr": "Circonscription régionale Rabat-Salé-Kénitra"
+    },
+    "parent_id": "area_reg_rabat_sale_kenitra",
+    "seats": 10,
+    "covers": [
+      "area_reg_rabat_sale_kenitra"
+    ],
+    "sources": [
+      {
+        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
+        "title": "Hespress – Élections législatives 2026, circonscriptions",
+        "accessed": "2026-12-08",
+        "provisional": true
+      }
+    ]
+  }
+]
