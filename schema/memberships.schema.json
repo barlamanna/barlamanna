@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://barlamanna.github.io/barlamanna/schema/memberships.schema.json",
+  "title": "Mandats datés d'un député (data/memberships/<person_id>.json)",
+  "description": "Tout ce qui change dans le temps est un mandat. Un changement ne modifie pas un mandat en place : on le ferme (end_date) et on en ouvre un nouveau.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["person_id", "organization_id", "role", "start_date", "end_date", "sources"],
+    "additionalProperties": false,
+    "properties": {
+      "person_id": { "$ref": "common.schema.json#/$defs/personId" },
+      "organization_id": { "$ref": "common.schema.json#/$defs/organizationId" },
+      "role": {
+        "enum": [
+          "member",
+          "president",
+          "vice_president",
+          "secretary",
+          "quaestor",
+          "chair",
+          "vice_chair",
+          "rapporteur"
+        ]
+      },
+      "area_id": {
+        "description": "Pour un siège à la Chambre : la circonscription.",
+        "$ref": "common.schema.json#/$defs/areaId"
+      },
+      "term_id": {
+        "description": "Pour un siège à la Chambre : la législature.",
+        "$ref": "common.schema.json#/$defs/termId"
+      },
+      "start_date": { "$ref": "common.schema.json#/$defs/date" },
+      "end_date": {
+        "description": "Dernier jour du mandat (inclus), ou null s'il est en cours.",
+        "oneOf": [{ "$ref": "common.schema.json#/$defs/date" }, { "type": "null" }]
+      },
+      "end_reason": {
+        "enum": [
+          "term_end",
+          "resignation",
+          "government_appointment",
+          "death",
+          "annulment",
+          "disqualification",
+          "mid_term_renewal",
+          "other"
+        ]
+      },
+      "replaced_by": { "$ref": "common.schema.json#/$defs/personId" },
+      "sources": { "$ref": "common.schema.json#/$defs/sources" }
+    },
+    "allOf": [
+      {
+        "if": { "properties": { "end_date": { "type": "string" } } },
+        "then": { "required": ["end_reason"] }
+      }
+    ]
+  }
+}

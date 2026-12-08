@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://barlamanna.github.io/barlamanna/schema/terms.schema.json",
+  "title": "Législatures (data/terms.json)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "number", "organization_id", "name", "election_date", "end_date", "sources"],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "$ref": "common.schema.json#/$defs/termId" },
+      "number": { "type": "integer", "minimum": 1 },
+      "organization_id": { "$ref": "common.schema.json#/$defs/organizationId" },
+      "name": { "$ref": "common.schema.json#/$defs/localizedName" },
+      "election_date": { "$ref": "common.schema.json#/$defs/date" },
+      "start_date": { "$ref": "common.schema.json#/$defs/date" },
+      "end_date": {
+        "oneOf": [{ "$ref": "common.schema.json#/$defs/date" }, { "type": "null" }]
+      },
+      "sources": { "$ref": "common.schema.json#/$defs/sources" }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://barlamanna.github.io/barlamanna/schema/organization.schema.json",
+  "title": "Organisation (data/organizations/<id>.json)",
+  "type": "object",
+  "required": ["id", "classification", "name", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/organizationId" },
+    "classification": {
+      "enum": [
+        "chamber",
+        "bureau",
+        "party",
+        "parliamentary_group",
+        "committee",
+        "local_council",
+        "regional_council"
+      ]
+    },
+    "name": { "$ref": "common.schema.json#/$defs/localizedName" },
+    "abbreviation": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "ar": { "type": "string", "minLength": 1 },
+        "fr": { "type": "string", "minLength": 1 }
+      }
+    },
+    "parent_id": {
+      "description": "Par exemple : une commission ou le bureau appartiennent à la Chambre.",
+      "$ref": "common.schema.json#/$defs/organizationId"
+    },
+    "seats": {
+      "description": "Nombre total de sièges (pour la Chambre : 395).",
+      "type": "integer",
+      "minimum": 1
+    },
+    "founding_date": { "$ref": "common.schema.json#/$defs/date" },
+    "dissolution_date": { "$ref": "common.schema.json#/$defs/date" },
+    "identifiers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["scheme", "identifier"],
+        "additionalProperties": false,
+        "properties": {
+          "scheme": { "enum": ["wikidata"] },
+          "identifier": { "type": "string", "pattern": "^Q[0-9]+$" }
+        }
+      }
+    },
+    "sources": { "$ref": "common.schema.json#/$defs/sources" }
+  }
+}

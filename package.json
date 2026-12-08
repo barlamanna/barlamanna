@@ -1,0 +1,22 @@
+{
+  "name": "barlamanna",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Registre ouvert et sourcé des députés de la Chambre des représentants du Maroc.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "check:sources": "node scripts/check-sources.mjs",
+    "check:removed": "node scripts/check-removed.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

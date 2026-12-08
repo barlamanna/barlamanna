@@ -1,0 +1,44 @@
+name: Validation
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Schémas, cohérence et tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run validate
+      - run: npm test
+      - name: Aucun identifiant publié supprimé
+        if: github.event_name == 'pull_request'
+        run: node scripts/check-removed.mjs "origin/${{ github.base_ref }}"
+      - name: Le build passe
+        run: npm run build
+
+  sources:
+    name: Liens des sources (indicatif)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Vérifier que les sources des fichiers modifiés répondent
+        run: node scripts/check-sources.mjs "origin/${{ github.base_ref }}"

@@ -1,0 +1,16 @@
+{
+  "id": "org_chamber",
+  "classification": "chamber",
+  "name": {
+    "ar": "مجلس النواب",
+    "fr": "Chambre des représentants"
+  },
+  "seats": 395,
+  "sources": [
+    {
+      "url": "https://maroc.ma/fr/actualites/legislatives-2026-les-resultats-definitifs-correspondent-parfaitement-aux-resultats-generaux",
+      "title": "Législatives 2026 : les résultats définitifs correspondent parfaitement aux résultats généraux (maroc.ma)",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

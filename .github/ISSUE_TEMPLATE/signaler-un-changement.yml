@@ -1,0 +1,61 @@
+name: "بلّغ عن تغيير · Signaler un changement"
+description: "Un député a changé de rôle, de groupe, a été remplacé, ou une information est fausse. · نائب(ة) تغيّر دوره(ا) أو معلومة غير صحيحة."
+title: "[تغيير · Changement] "
+labels: ["changement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكراً! كل تغيير يحتاج إلى مصدر يمكن التحقق منه (موقع مجلس النواب، الجريدة الرسمية، المحكمة الدستورية…).
+        Merci ! Chaque changement a besoin d'une source vérifiable (site de la Chambre, Bulletin officiel, Cour constitutionnelle…). Voir SOURCES.md.
+  - type: input
+    id: deputy
+    attributes:
+      label: "النائب(ة) · Député(e)"
+      description: "الاسم كما يظهر في الموقع · Nom tel qu'il apparaît sur le site"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "نوع التغيير · Type de changement"
+      options:
+        - "تعويض أو مغادرة المقعد · Remplacement ou départ"
+        - "الحزب · Parti"
+        - "الفريق أو المجموعة البرلمانية · Groupe parlementaire"
+        - "اللجنة · Commission"
+        - "مهمة (رئاسة، مكتب…) · Rôle (présidence, bureau…)"
+        - "الاسم أو كتابته · Nom ou orthographe"
+        - "الصورة · Photo"
+        - "معلومة خاطئة · Information erronée"
+        - "أخرى · Autre"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "ما الذي تغيّر؟ · Qu'est-ce qui a changé ?"
+      description: "قبل / بعد · Avant / après"
+    validations:
+      required: true
+  - type: input
+    id: effective_date
+    attributes:
+      label: "تاريخ السريان · Date d'effet"
+      placeholder: "AAAA-MM-JJ"
+  - type: input
+    id: source
+    attributes:
+      label: "رابط المصدر · Lien de la source"
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "تأكيد · Vérification"
+      options:
+        - label: "المصدر رسمي أو صحيفة وطنية معروفة · La source est officielle ou un journal national reconnu"
+          required: true
+        - label: "لا علاقة لي بهذا النائب أو حزبه، أو أصرّح بها أدناه · Je n'ai pas de lien avec cet élu ou son parti, ou je le déclare ci-dessus"
+          required: true

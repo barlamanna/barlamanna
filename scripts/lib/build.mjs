@@ -1,0 +1,193 @@
+import { API_PREFIX, DATA_LICENSE, REPOSITORY_URL, SCHEMA_VERSION } from './constants.mjs';
+
+/**
+ * Construit les fichiers publiés à partir du dataset.
+ * Fonction pure : renvoie une Map chemin → contenu (texte), triée et
+ * déterministe pour des entrées identiques.
+ *
+ * @param {object} dataset  sortie de loadDataset()
+ * @param {{ version: string, generatedAt: string, today: string }} options
+ */
+export function buildOutputs(dataset, { version, generatedAt, today }) {
+  const byId = (entries) => new Map(entries.map((e) => [e.value.id, e.value]));
+  const sortById = (list) => [...list].sort((a, b) => a.id.localeCompare(b.id));
+
+  const persons = sortById(dataset.persons.map((e) => e.value));
+  const organizations = sortById(dataset.organizations.map((e) => e.value));
+  const areas = sortById(dataset.areas.map((e) => e.value));
+  const terms = sortById(dataset.terms.map((e) => e.value));
+  const memberships = dataset.memberships
+    .map((e) => e.value)
+    .sort(
+      (a, b) =>
+        a.person_id.localeCompare(b.person_id) ||
+        a.start_date.localeCompare(b.start_date) ||
+        a.organization_id.localeCompare(b.organization_id),
+    );
+
+  const orgIndex = byId(dataset.organizations);
+  const areaIndex = byId(dataset.areas);
+  const isCurrent = (m) => m.start_date <= today && (m.end_date === null || m.end_date >= today);
+  const orgSummary = (id) => {
+    const org = orgIndex.get(id);
+    return org
+      ? { id: org.id, classification: org.classification, name: org.name, ...(org.abbreviation && { abbreviation: org.abbreviation }) }
+      : null;
+  };
+  const areaSummary = (id) => {
+    const area = areaIndex.get(id);
+    return area ? { id: area.id, type: area.type, name: area.name } : null;
+  };
+  const regionOf = (areaId) => {
+    let area = areaIndex.get(areaId);
+    while (area && area.type !== 'region') area = areaIndex.get(area.parent_id);
+    return area ? areaSummary(area.id) : null;
+  };
+
+  // Législature en cours de la Chambre : ouverte, la plus récemment élue.
+  const chamberIds = new Set(organizations.filter((o) => o.classification === 'chamber').map((o) => o.id));
+  const currentTerm =
+    terms
+      .filter((t) => chamberIds.has(t.organization_id) && (t.end_date === null || t.end_date >= today))
+      .sort((a, b) => b.election_date.localeCompare(a.election_date))[0] ?? null;
+
+  const membershipsOf = new Map();
+  for (const m of memberships) {
+    if (!membershipsOf.has(m.person_id)) membershipsOf.set(m.person_id, []);
+    membershipsOf.get(m.person_id).push(m);
+  }
+
+  // Députés en fonction aujourd'hui.
+  const deputies = [];
+  for (const person of persons) {
+    const own = membershipsOf.get(person.id) ?? [];
+    const seat = own.find(
+      (m) => chamberIds.has(m.organization_id) && m.role === 'member' && m.term_id === currentTerm?.id && isCurrent(m),
+    );
+    if (!seat) continue;
+    const current = own.filter((m) => m !== seat && isCurrent(m));
+    const firstOf = (classification) => {
+      const m = current.find((c) => orgIndex.get(c.organization_id)?.classification === classification && c.role === 'member');
+      return m ? orgSummary(m.organization_id) : null;
+    };
+    deputies.push({
+      id: person.id,
+      name: person.name,
+      ...(person.other_names && { other_names: person.other_names }),
+      gender: person.gender,
+      ...(person.image && { image: person.image }),
+      ...(person.identifiers && { identifiers: person.identifiers }),
+      ...(person.profession && { profession: { ar: person.profession.ar, fr: person.profession.fr } }),
+      constituency: areaSummary(seat.area_id),
+      region: regionOf(seat.area_id),
+      seat_start_date: seat.start_date,
+      party: firstOf('party'),
+      group: firstOf('parliamentary_group'),
+      positions: current
+        .filter((m) => !['party', 'parliamentary_group'].includes(orgIndex.get(m.organization_id)?.classification) || m.role !== 'member')
+        .map((m) => ({ organization: orgSummary(m.organization_id), role: m.role, start_date: m.start_date })),
+      sources: person.sources,
+    });
+  }
+
+  // Correspondance province / préfecture → circonscription locale,
+  // avec le détail par arrondissement pour les villes découpées.
+  const provinceToConstituency = {};
+  for (const c of areas.filter((a) => a.type === 'constituency_local')) {
+    for (const coveredId of c.covers ?? []) {
+      const covered = areaIndex.get(coveredId);
+      if (!covered) continue;
+      if (covered.type === 'district') {
+        const entry = provinceToConstituency[covered.parent_id];
+        const districts = typeof entry === 'object' && entry !== null ? entry.districts : {};
+        districts[coveredId] = c.id;
+        provinceToConstituency[covered.parent_id] = { districts };
+      } else {
+        provinceToConstituency[coveredId] = c.id;
+      }
+    }
+  }
+  const regionalConstituencyOf = {};
+  for (const c of areas.filter((a) => a.type === 'constituency_regional')) {
+    for (const coveredId of c.covers ?? []) regionalConstituencyOf[coveredId] = c.id;
+  }
+
+  const meta = {
+    version,
+    schema_version: SCHEMA_VERSION,
+    generated_at: generatedAt,
+    license: DATA_LICENSE,
+    repository: REPOSITORY_URL,
+    current_term: currentTerm ? { id: currentTerm.id, name: currentTerm.name } : null,
+    counts: {
+      persons: persons.length,
+      current_deputies: deputies.length,
+      organizations: organizations.length,
+      areas: areas.length,
+      memberships: memberships.length,
+    },
+  };
+
+  const json = (value) => `${JSON.stringify(value, null, 2)}\n`;
+  const out = new Map();
+  const p = (file) => `${API_PREFIX}/${file}`;
+
+  out.set(p('meta.json'), json(meta));
+  out.set(p('all.json'), json({ meta, persons, organizations, areas, terms, memberships }));
+  out.set(p('current/deputies.json'), json({ meta, deputies }));
+  out.set(
+    p('areas.json'),
+    json({
+      meta,
+      areas,
+      province_to_constituency: sortKeys(provinceToConstituency),
+      province_to_regional_constituency: sortKeys(regionalConstituencyOf),
+    }),
+  );
+  for (const person of persons) {
+    out.set(
+      p(`persons/${person.id}.json`),
+      json({
+        meta: { version, schema_version: SCHEMA_VERSION, license: DATA_LICENSE },
+        person,
+        memberships: (membershipsOf.get(person.id) ?? []).map((m) => ({
+          ...m,
+          organization: orgSummary(m.organization_id),
+          ...(m.area_id && { area: areaSummary(m.area_id) }),
+        })),
+      }),
+    );
+  }
+  out.set(p('all.csv'), toCsv(deputies));
+  return out;
+}
+
+function sortKeys(object) {
+  return Object.fromEntries(Object.entries(object).sort(([a], [b]) => a.localeCompare(b)));
+}
+
+const CSV_COLUMNS = [
+  ['id', (d) => d.id],
+  ['name_ar', (d) => d.name.ar],
+  ['name_fr', (d) => d.name.fr],
+  ['gender', (d) => d.gender],
+  ['constituency_id', (d) => d.constituency?.id],
+  ['constituency_ar', (d) => d.constituency?.name.ar],
+  ['constituency_fr', (d) => d.constituency?.name.fr],
+  ['region_fr', (d) => d.region?.name.fr],
+  ['party_fr', (d) => d.party?.name.fr],
+  ['group_fr', (d) => d.group?.name.fr],
+  ['seat_start_date', (d) => d.seat_start_date],
+  ['wikidata', (d) => d.identifiers?.find((i) => i.scheme === 'wikidata')?.identifier],
+];
+
+function toCsv(deputies) {
+  const escape = (value) => {
+    const text = value === undefined || value === null ? '' : String(value);
+    return /[",\n\r]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+  };
+  const lines = [CSV_COLUMNS.map(([name]) => name).join(',')];
+  for (const d of deputies) lines.push(CSV_COLUMNS.map(([, get]) => escape(get(d))).join(','));
+  // BOM pour qu'Excel lise l'arabe correctement.
+  return `﻿${lines.join('\n')}\n`;
+}

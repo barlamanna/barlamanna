@@ -1,0 +1,58 @@
+name: Publication
+
+# Chaque fusion sur main publie une nouvelle version des données sur GitHub Pages
+# et crée une release datée (les fichiers de chaque version restent téléchargeables).
+# Prérequis : Settings → Pages → Source : « GitHub Actions ».
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'schema/**'
+      - 'scripts/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Version
+        id: version
+        run: echo "value=$(date -u +%Y.%m.%d)-${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+      - name: Build
+        run: npm run build
+        env:
+          BARLAMANNA_VERSION: ${{ steps.version.outputs.value }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Release datée
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.value }}
+        run: |
+          gh release create "$VERSION" \
+            --title "Données $VERSION" \
+            --notes "Publication automatique. Voir CHANGELOG.md et l'historique des commits." \
+            dist/v1/all.json dist/v1/all.csv dist/v1/meta.json

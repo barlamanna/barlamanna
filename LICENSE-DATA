@@ -1,0 +1,25 @@
+Barlamanna — licence des données
+
+La base de données Barlamanna (le contenu du dossier data/ et les fichiers
+publiés qui en sont générés) est mise à disposition sous la licence
+Open Database License (ODbL) v1.0 :
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Les contenus individuels de la base sont mis à disposition sous la licence
+Database Contents License (DbCL) v1.0 :
+https://opendatacommons.org/licenses/dbcl/1-0/
+
+En résumé (ce résumé ne remplace pas le texte de la licence) : vous pouvez
+copier, distribuer, utiliser et adapter la base, à condition de citer
+« Barlamanna » et le lien du dépôt, de republier toute base de données
+dérivée sous la même licence, et de ne pas en restreindre l'accès par des
+mesures techniques.
+
+Les photos des députés ne font pas partie de la base : chaque fiche donne
+le lien, la source et la licence de sa photo.
+
+Une partie des données provient de listes publiées par le Parlement sur
+data.gov.ma sous licence ODbL.
+
+À FAIRE avant la publication : remplacer ce fichier par le texte intégral
+de l'ODbL 1.0, copié depuis l'adresse ci-dessus.

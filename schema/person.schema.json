@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://barlamanna.github.io/barlamanna/schema/person.schema.json",
+  "title": "Député (data/persons/<id>.json)",
+  "type": "object",
+  "required": ["id", "name", "gender", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/personId" },
+    "name": { "$ref": "common.schema.json#/$defs/localizedName" },
+    "other_names": {
+      "description": "Autres orthographes du nom, pour la recherche.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1,
+        "additionalProperties": false,
+        "properties": {
+          "ar": { "type": "string", "minLength": 1 },
+          "fr": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "gender": {
+      "description": "Sert à accorder les libellés (نائب / نائبة).",
+      "enum": ["male", "female"]
+    },
+    "image": {
+      "description": "Lien vers la photo et sa source. Le dépôt ne stocke pas les photos officielles.",
+      "type": "object",
+      "required": ["url", "source", "license"],
+      "additionalProperties": false,
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+        "source": { "type": "string", "format": "uri", "pattern": "^https?://" },
+        "license": {
+          "description": "Identifiant SPDX (CC-BY-SA-4.0…) ou \"unknown\" pour une photo officielle sans conditions connues.",
+          "type": "string",
+          "minLength": 1
+        },
+        "author": { "type": "string", "minLength": 1 }
+      }
+    },
+    "identifiers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["scheme", "identifier"],
+        "additionalProperties": false,
+        "properties": {
+          "scheme": {
+            "description": "wikidata : identifiant Q… ; chambre : identifiant de la page du député sur chambredesrepresentants.ma (/fr/m/<identifiant>).",
+            "enum": ["wikidata", "chambre"]
+          },
+          "identifier": { "type": "string", "minLength": 1 }
+        },
+        "if": { "properties": { "scheme": { "const": "wikidata" } } },
+        "then": { "properties": { "identifier": { "type": "string", "pattern": "^Q[0-9]+$" } } }
+      }
+    },
+    "profession": {
+      "description": "Profession déclarée (v0.1). Seulement avec une source officielle.",
+      "type": "object",
+      "required": ["ar", "fr", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "ar": { "type": "string", "minLength": 1 },
+        "fr": { "type": "string", "minLength": 1 },
+        "sources": { "$ref": "common.schema.json#/$defs/sources" }
+      }
+    },
+    "sources": { "$ref": "common.schema.json#/$defs/sources" }
+  }
+}
