@@ -1,0 +1,26 @@
+{
+  "id": "per_0658",
+  "name": {
+    "ar": "اشراق البويسفي",
+    "fr": "Ichraq El Bouyousfi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/325_new_1.jpg?itok=izr8A4iG",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ielbouyousfi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ielbouyousfi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ielbouyousfi20162021",
+      "title": "Chambre des représentants – Ichraq El Bouyousfi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

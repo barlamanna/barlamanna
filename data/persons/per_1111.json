@@ -1,0 +1,25 @@
+{
+  "id": "per_1111",
+  "name": {
+    "ar": "عبد الفتاح كمال"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_351.jpg?itok=D0oO_Ba7",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/akamal-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "akamal-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/akamal-2011-2016",
+      "title": "Chambre des représentants – عبد الفتاح كمال (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "per_0460",
+  "name": {
+    "ar": "عبد الرحمان خيير",
+    "fr": "Abderrahmane Khayr"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/akhayr20162021",
+      "title": "Chambre des représentants – Abderrahmane Khayr (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/akhayr-2011-2016",
+      "title": "Chambre des représentants – Abderrahmane Khayr (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/134_new_1.jpg?itok=G7-AuOi-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/akhayr20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "akhayr20162021"
+    }
+  ]
+}

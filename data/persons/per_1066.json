@@ -1,0 +1,26 @@
+{
+  "id": "per_1066",
+  "name": {
+    "ar": "السعدية زاكي",
+    "fr": "Saadia Zaki"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_9.jpg?itok=ieqqmylp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/szaki-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "szaki-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/szaki-2011-2016",
+      "title": "Chambre des représentants – Saadia Zaki (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

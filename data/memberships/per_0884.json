@@ -1,0 +1,66 @@
+[
+  {
+    "person_id": "per_0884",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_el_jadida",
+    "term_id": "term_10",
+    "start_date": "2016-10-07",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/amohaddib20162021",
+        "title": "Chambre des représentants – Abdelhak Mohaddib (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0884",
+    "organization_id": "org_party_uc",
+    "role": "member",
+    "start_date": "2016-10-07",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/amohaddib20162021",
+        "title": "Chambre des représentants – Abdelhak Mohaddib (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0884",
+    "organization_id": "org_group_rc",
+    "role": "member",
+    "term_id": "term_10",
+    "start_date": "2016-10-14",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/amohaddib20162021",
+        "title": "Chambre des représentants – Abdelhak Mohaddib (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0884",
+    "organization_id": "org_committee_justice",
+    "role": "member",
+    "term_id": "term_10",
+    "start_date": "2016-10-14",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/amohaddib20162021",
+        "title": "Chambre des représentants – Abdelhak Mohaddib (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

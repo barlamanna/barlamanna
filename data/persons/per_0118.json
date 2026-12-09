@@ -16,6 +16,22 @@
       "url": "https://www.cour-constitutionnelle.ma/Decision?id=2158&Page=Decision",
       "title": "المحكمة الدستورية – قرار رقم 294/26 و.ب بتاريخ 4 نوفمبر 2026",
       "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbensaid-2011-2016",
+      "title": "Chambre des représentants – Mohamed Mehdi Bensaid (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-115-1434015166.jpg?itok=WFGA26Y8",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbensaid-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbensaid-2011-2016"
     }
   ]
 }

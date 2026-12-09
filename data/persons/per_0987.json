@@ -1,0 +1,26 @@
+{
+  "id": "per_0987",
+  "name": {
+    "ar": "المصطفى المخنتر",
+    "fr": "Elmostafa El Mkhanter"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_249.jpg?itok=ZC4R5Tpz",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/eelmkhanter-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "eelmkhanter-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/eelmkhanter-2011-2016",
+      "title": "Chambre des représentants – Elmostafa El Mkhanter (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

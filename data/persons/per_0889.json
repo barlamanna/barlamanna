@@ -1,0 +1,26 @@
+{
+  "id": "per_0889",
+  "name": {
+    "ar": "محمد الحبيب نازومي",
+    "fr": "Mohamed Lahbib Nazoume"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/285_new_1.jpg?itok=BvIPsCoH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mnazoume20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mnazoume20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mnazoume20162021",
+      "title": "Chambre des représentants – Mohamed Lahbib Nazoume (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

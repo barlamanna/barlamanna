@@ -1,0 +1,31 @@
+{
+  "id": "per_0804",
+  "name": {
+    "ar": "عبداللطيف رشيد",
+    "fr": "Abdellatif Rachid"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/190_new_1.jpg?itok=QFG60ow-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/arachid20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "arachid20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/arachid20162021",
+      "title": "Chambre des représentants – Abdellatif Rachid (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/arachid-2011-2016",
+      "title": "Chambre des représentants – Abdellatif Rachid (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

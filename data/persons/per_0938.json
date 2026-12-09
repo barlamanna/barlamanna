@@ -1,0 +1,26 @@
+{
+  "id": "per_0938",
+  "name": {
+    "ar": "احمد التهامي",
+    "fr": "Ahmed Touhami"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_290.jpg?itok=XfaPQoKF",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/atouhami-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "atouhami-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/atouhami-2011-2016",
+      "title": "Chambre des représentants – Ahmed Touhami (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

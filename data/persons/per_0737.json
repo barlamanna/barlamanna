@@ -1,0 +1,26 @@
+{
+  "id": "per_0737",
+  "name": {
+    "ar": "ايدار انجار",
+    "fr": "Ider Anejjar"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/227_new_1.jpg?itok=HV9bA77K",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ianejjar20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ianejjar20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ianejjar20162021",
+      "title": "Chambre des représentants – Ider Anejjar (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

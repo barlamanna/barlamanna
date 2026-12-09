@@ -1,0 +1,26 @@
+{
+  "id": "per_0958",
+  "name": {
+    "ar": "عبد السلام السوسي",
+    "fr": "Abdeslam Soussi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_265.jpg?itok=_2Mu9t4r",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/asoussi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "asoussi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/asoussi-2011-2016",
+      "title": "Chambre des représentants – Abdeslam Soussi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

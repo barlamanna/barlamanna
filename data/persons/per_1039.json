@@ -1,0 +1,26 @@
+{
+  "id": "per_1039",
+  "name": {
+    "ar": "ابراهيم تكادي",
+    "fr": "Takadi Brahim"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-465-1460364940.jpg?itok=a6qrE8Zg",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hderhem-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hderhem-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hderhem-2011-2016",
+      "title": "Chambre des représentants – Takadi Brahim (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

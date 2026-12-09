@@ -166,3 +166,19 @@ test('replaced_by ne peut pas désigner la même personne ni un mandat ouvert', 
   openData.memberships.per_0002[0].replaced_by = 'per_0003';
   assert.ok(errorsOf(checkConsistency(toDataset(openData))).some((p) => /end_date/.test(p.message)));
 });
+
+test('schéma : une circonscription nationale a seats sans parent_id ni covers', () => {
+  const data = fixtureDataset();
+  const nat = {
+    id: 'area_circ_nationale',
+    type: 'constituency_national',
+    name: { ar: 'الدائرة الانتخابية الوطنية', fr: 'Circonscription électorale nationale' },
+    seats: 90,
+    sources: [{ url: 'https://example.org/lo', accessed: '2026-12-09' }],
+  };
+  data.areas.push(nat);
+  assert.deepEqual(errorsOf(checkSchemas(toDataset(data), validators)), []);
+  assert.deepEqual(errorsOf(checkConsistency(toDataset(data))), []);
+  nat.parent_id = 'area_reg_a';
+  assert.ok(errorsOf(checkSchemas(toDataset(data), validators)).length > 0);
+});

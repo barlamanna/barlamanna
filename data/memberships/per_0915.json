@@ -1,0 +1,66 @@
+[
+  {
+    "person_id": "per_0915",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_moulay_rachid",
+    "term_id": "term_9",
+    "start_date": "2011-11-25",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/rjbiyel-2011-2016",
+        "title": "Chambre des représentants – Rahal Jbiyel (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0915",
+    "organization_id": "org_party_uc",
+    "role": "member",
+    "start_date": "2011-11-25",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/rjbiyel-2011-2016",
+        "title": "Chambre des représentants – Rahal Jbiyel (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0915",
+    "organization_id": "org_group_uc",
+    "role": "member",
+    "term_id": "term_9",
+    "start_date": "2011-12-19",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/rjbiyel-2011-2016",
+        "title": "Chambre des représentants – Rahal Jbiyel (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0915",
+    "organization_id": "org_committee_infrastructures",
+    "role": "member",
+    "term_id": "term_9",
+    "start_date": "2011-12-19",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/rjbiyel-2011-2016",
+        "title": "Chambre des représentants – Rahal Jbiyel (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

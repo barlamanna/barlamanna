@@ -1,0 +1,26 @@
+{
+  "id": "per_0855",
+  "name": {
+    "ar": "عائشة فرح",
+    "fr": "Aicha Farih"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/371_new_1.jpg?itok=8jI1mTFt",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/afarih20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "afarih20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/afarih20162021",
+      "title": "Chambre des représentants – Aicha Farih (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

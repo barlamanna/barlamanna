@@ -1,0 +1,26 @@
+{
+  "id": "per_0933",
+  "name": {
+    "ar": "فتيحة البقالي",
+    "fr": "Fatiha Bakkali"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_31.jpg?itok=qZ6Qg2zn",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fbakkali-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fbakkali-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fbakkali-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Fatiha Bakkali (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

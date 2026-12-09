@@ -1,0 +1,26 @@
+{
+  "id": "per_0948",
+  "name": {
+    "ar": "بوعزة الركبي",
+    "fr": "Bouaza Roukbi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_230.jpg?itok=xsUiSbKC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/broukbi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "broukbi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/broukbi-2011-2016",
+      "title": "Chambre des représentants – Bouaza Roukbi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

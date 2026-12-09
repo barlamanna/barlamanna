@@ -1,0 +1,26 @@
+{
+  "id": "per_0815",
+  "name": {
+    "ar": "لحسن سكوري",
+    "fr": "Lahcen Sekkouri"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/75_new_1.jpg?itok=_tksJm0-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lsekkouri20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lsekkouri20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lsekkouri20162021",
+      "title": "Chambre des représentants – Lahcen Sekkouri (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

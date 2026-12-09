@@ -1,0 +1,31 @@
+{
+  "id": "per_0740",
+  "name": {
+    "ar": "محمد اوريش",
+    "fr": "Mohamed Ourriche"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/276_new_1.jpg?itok=RIjrabhf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mourriche20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mourriche20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mourriche20162021",
+      "title": "Chambre des représentants – Mohamed Ourriche (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mourriche-2011-2016",
+      "title": "Chambre des représentants – Mohamed Ourriche (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

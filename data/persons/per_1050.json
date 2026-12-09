@@ -1,0 +1,26 @@
+{
+  "id": "per_1050",
+  "name": {
+    "ar": "عبد الله حنتي",
+    "fr": "Abdallah Hinti"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_282.jpg?itok=WuPtSsmt",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ahinti-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ahinti-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ahinti-2011-2016",
+      "title": "Chambre des représentants – Abdallah Hinti (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

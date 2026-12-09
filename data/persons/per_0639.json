@@ -1,0 +1,31 @@
+{
+  "id": "per_0639",
+  "name": {
+    "ar": "محمد ابدرار",
+    "fr": "Mohamed Aboudrar"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2265-1508835531.jpg?itok=XKhNvjm-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/maboudrar20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "maboudrar20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/maboudrar20162021",
+      "title": "Chambre des représentants – Mohamed Aboudrar (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/maboudrar-2011-2016",
+      "title": "Chambre des représentants – Mohamed Aboudrar (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

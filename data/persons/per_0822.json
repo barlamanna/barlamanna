@@ -1,0 +1,26 @@
+{
+  "id": "per_0822",
+  "name": {
+    "ar": "سعيد شبعتو",
+    "fr": "Said Chbaattou"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/255_new_1.jpg?itok=G948UTT5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/schbaattou20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "schbaattou20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/schbaattou20162021",
+      "title": "Chambre des représentants – Said Chbaattou (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

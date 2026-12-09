@@ -1,0 +1,26 @@
+{
+  "id": "per_0946",
+  "name": {
+    "ar": "سعيد الرداد",
+    "fr": "Said Reddad"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_208.jpg?itok=1v3E2iDJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sreddad-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sreddad-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sreddad-2011-2016",
+      "title": "Chambre des représentants – Said Reddad (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

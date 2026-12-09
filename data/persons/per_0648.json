@@ -1,0 +1,26 @@
+{
+  "id": "per_0648",
+  "name": {
+    "ar": "ميمونة افتاتي",
+    "fr": "Mimouna Aftati"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/322_new_1.jpg?itok=WnQDuCaV",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/maftati20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "maftati20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/maftati20162021",
+      "title": "Chambre des représentants – Mimouna Aftati (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

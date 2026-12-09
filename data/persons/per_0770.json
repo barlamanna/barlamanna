@@ -1,0 +1,26 @@
+{
+  "id": "per_0770",
+  "name": {
+    "ar": "عبد القادر بودراع",
+    "fr": "Abdelkader Boudraa"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/167_new_1.jpg?itok=OukSYgQw",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aboudraa20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aboudraa20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aboudraa20162021",
+      "title": "Chambre des représentants – Abdelkader Boudraa (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

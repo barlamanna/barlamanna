@@ -1,0 +1,26 @@
+{
+  "id": "per_0992",
+  "name": {
+    "ar": "عبد الكريم النماوي",
+    "fr": "Abdelkrim Nemmaoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_211.jpg?itok=HwZ5WR8r",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/anemaoui-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "anemaoui-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/anemaoui-2011-2016",
+      "title": "Chambre des représentants – Abdelkrim Nemmaoui (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

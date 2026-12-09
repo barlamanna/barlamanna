@@ -1,0 +1,26 @@
+{
+  "id": "per_1064",
+  "name": {
+    "ar": "شفيق رشادي",
+    "fr": "Chafik Rachadi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_171.jpg?itok=IyeCitSe",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/crachadi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "crachadi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/crachadi-2011-2016",
+      "title": "Chambre des représentants – Chafik Rachadi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

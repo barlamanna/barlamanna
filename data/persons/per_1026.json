@@ -1,0 +1,26 @@
+{
+  "id": "per_1026",
+  "name": {
+    "ar": "الحسين بوحسيني",
+    "fr": "Elhoussain Bouhssini"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_283.jpg?itok=fgNIwa-u",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ebouhssini-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ebouhssini-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ebouhssini-2011-2016",
+      "title": "Chambre des représentants – Elhoussain Bouhssini (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

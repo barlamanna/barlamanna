@@ -1,0 +1,26 @@
+{
+  "id": "per_0969",
+  "name": {
+    "ar": "محمد العرقي",
+    "fr": "Mohamed Laaraki"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_385.jpg?itok=V8U6L4Rk",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mlaaraki-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mlaaraki-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mlaaraki-2011-2016",
+      "title": "Chambre des représentants – Mohamed Laaraki (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0894",
+  "name": {
+    "ar": "عبد الله هناوي",
+    "fr": "Abdellah Hanaoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/247_new_1.jpg?itok=n64Mbb6-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ahanaoui20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ahanaoui20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ahanaoui20162021",
+      "title": "Chambre des représentants – Abdellah Hanaoui (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

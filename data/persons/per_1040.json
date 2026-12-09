@@ -1,0 +1,26 @@
+{
+  "id": "per_1040",
+  "name": {
+    "ar": "امباركة توتو",
+    "fr": "Mbarka Toutou"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_100.jpg?itok=30_d1Osh",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mtoutou-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mtoutou-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mtoutou-2011-2016",
+      "title": "Chambre des représentants – Mbarka Toutou (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

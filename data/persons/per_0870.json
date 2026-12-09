@@ -1,0 +1,26 @@
+{
+  "id": "per_0870",
+  "name": {
+    "ar": "عبد الرحيم لقراع",
+    "fr": "Abderrahim Laqraa"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/96_new_1.jpg?itok=HF47Myie",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/alaqraa20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "alaqraa20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/alaqraa20162021",
+      "title": "Chambre des représentants – Abderrahim Laqraa (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

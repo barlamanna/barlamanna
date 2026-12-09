@@ -1,0 +1,26 @@
+{
+  "id": "per_0951",
+  "name": {
+    "ar": "خديجة الرويسي",
+    "fr": "Khadija Rouissi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_49.jpg?itok=eYhBxT-n",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/krouissi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "krouissi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/krouissi-2011-2016",
+      "title": "Chambre des représentants – Khadija Rouissi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

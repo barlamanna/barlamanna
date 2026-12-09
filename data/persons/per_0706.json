@@ -1,0 +1,26 @@
+{
+  "id": "per_0706",
+  "name": {
+    "ar": "الشرقي الغلمي",
+    "fr": "Cherki El-Rhalmi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/148_new_1.jpg?itok=nEZcAyCx",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/celrhalmi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "celrhalmi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/celrhalmi20162021",
+      "title": "Chambre des représentants – Cherki El-Rhalmi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

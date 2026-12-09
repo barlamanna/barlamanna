@@ -1,0 +1,31 @@
+{
+  "id": "per_0717",
+  "name": {
+    "ar": "ابوزيد المقري الادريسي",
+    "fr": "Abouzaid El Mokrie El Idrissi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/184_new_1.jpg?itok=0cFtOHtv",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelmokrie20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelmokrie20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelmokrie20162021",
+      "title": "Chambre des représentants – Abouzaid El Mokrie El Idrissi (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelmokrie-2011-2016",
+      "title": "Chambre des représentants – Abouzaid El Mokrie El Idrissi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

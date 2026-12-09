@@ -1,0 +1,26 @@
+{
+  "id": "per_0940",
+  "name": {
+    "ar": "بوشتى الجامعي غزلاني",
+    "fr": "Bouchta Jamai"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_137.jpg?itok=XRPOtbsr",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bjamai-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bjamai-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bjamai-2011-2016",
+      "title": "Chambre des représentants – Bouchta Jamai (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

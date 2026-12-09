@@ -1,0 +1,41 @@
+{
+  "id": "per_0544",
+  "name": {
+    "ar": "محمد بوهدود",
+    "fr": "Mohamed Bouhdoud"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/277_new_s_1.jpg?itok=7x8oBpMd",
+    "source": "https://www.chambredesrepresentants.ma/m/mbouhdoud20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbouhdoud20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/mbouhdoud20212026",
+      "title": "مجلس النواب – محمد بوهدود (2021-2026)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mobouhdoud20162021",
+      "title": "Chambre des représentants – Mohamed Bouhdoud (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mobouhdoud-2011-2016",
+      "title": "Chambre des représentants – Mohamed Bouhdoud (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

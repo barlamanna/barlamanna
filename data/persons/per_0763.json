@@ -1,0 +1,26 @@
+{
+  "id": "per_0763",
+  "name": {
+    "ar": "محمد بنجلول",
+    "fr": "Mohammed Benjalloul"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/195_new_0.jpg?itok=3JAp4qZD",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbenjalloul20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbenjalloul20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbenjalloul20162021",
+      "title": "Chambre des représentants – Mohammed Benjalloul (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

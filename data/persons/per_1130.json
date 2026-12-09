@@ -1,0 +1,26 @@
+{
+  "id": "per_1130",
+  "name": {
+    "ar": "الهام والي",
+    "fr": "Ilham Ouali"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_14.jpg?itok=NUimhIce",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/iouali-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "iouali-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/iouali-2011-2016",
+      "title": "Chambre des représentants – Ilham Ouali (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0959",
+  "name": {
+    "ar": "عبد الواحد الشاط",
+    "fr": "Abdelouahed Chat"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_288.jpg?itok=z-J_8jcN",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/achat-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "achat-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/achat-2011-2016",
+      "title": "Chambre des représentants – Abdelouahed Chat (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

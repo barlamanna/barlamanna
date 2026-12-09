@@ -1,0 +1,26 @@
+{
+  "id": "per_0638",
+  "name": {
+    "ar": "عزيزة ابا",
+    "fr": "Aziza Abba"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/339_new_1.jpg?itok=Fz1mJ_uj",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aabba20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aabba20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aabba20162021",
+      "title": "Chambre des représentants – Aziza Abba (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

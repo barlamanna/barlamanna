@@ -1,0 +1,26 @@
+{
+  "id": "per_1018",
+  "name": {
+    "ar": "سعيد بنحميدة",
+    "fr": "Said Benhmida"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_320.jpg?itok=fN5QbLDe",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sbenhmida-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sbenhmida-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sbenhmida-2011-2016",
+      "title": "Chambre des représentants – Said Benhmida (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

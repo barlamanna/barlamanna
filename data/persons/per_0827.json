@@ -1,0 +1,26 @@
+{
+  "id": "per_0827",
+  "name": {
+    "ar": "احمد شوكي",
+    "fr": "Ahmed Chaouki"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/78_new_1.jpg?itok=QMMUSPSI",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/achaouki20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "achaouki20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/achaouki20162021",
+      "title": "Chambre des représentants – Ahmed Chaouki (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

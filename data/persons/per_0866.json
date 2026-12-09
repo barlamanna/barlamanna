@@ -1,0 +1,26 @@
+{
+  "id": "per_0866",
+  "name": {
+    "ar": "نجية لطفي",
+    "fr": "Najia Lotfi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/326_new_1.jpg?itok=ZjMd6j_A",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nlotfi-20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nlotfi-20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nlotfi-20162021",
+      "title": "Chambre des représentants – Najia Lotfi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

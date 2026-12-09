@@ -1,0 +1,26 @@
+{
+  "id": "per_0765",
+  "name": {
+    "ar": "جمال بنشقرون كريمي",
+    "fr": "Jamal Benchekroun Krimi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/386_new_1.jpg?itok=lD713FNw",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/jbenchekrounkrimi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "jbenchekrounkrimi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/jbenchekrounkrimi20162021",
+      "title": "Chambre des représentants – Jamal Benchekroun Krimi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

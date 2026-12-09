@@ -1,0 +1,26 @@
+{
+  "id": "per_1028",
+  "name": {
+    "ar": "محمد جمال بوزيدي تيالي",
+    "fr": "Mohammed Jamal Bouzidi Tiali"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_235.jpg?itok=CX4z7cyJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbouzidi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbouzidi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbouzidi-2011-2016",
+      "title": "Chambre des représentants – Mohammed Jamal Bouzidi Tiali (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

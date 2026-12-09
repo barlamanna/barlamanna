@@ -1,0 +1,26 @@
+{
+  "id": "per_1015",
+  "name": {
+    "ar": "عبد العالي بن ربيعة",
+    "fr": "Abdelali Ben Rabia"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_248.jpg?itok=STltEmtD",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abenrabia-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abenrabia-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abenrabia-2011-2016",
+      "title": "Chambre des représentants – Abdelali Ben Rabia (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

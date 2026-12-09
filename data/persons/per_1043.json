@@ -1,0 +1,26 @@
+{
+  "id": "per_1043",
+  "name": {
+    "ar": "احمد جنفي",
+    "fr": "Ahmed Jenfi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_102.jpg?itok=dJu1rEeT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ajenfi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ajenfi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ajenfi-2011-2016",
+      "title": "Chambre des représentants – Ahmed Jenfi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

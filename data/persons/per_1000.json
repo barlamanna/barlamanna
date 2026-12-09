@@ -1,0 +1,26 @@
+{
+  "id": "per_1000",
+  "name": {
+    "ar": "عيسى امكيكي",
+    "fr": "Aissa Mkiki"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_255.jpg?itok=0JFal-Kn",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/amkiki2-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "amkiki2-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/amkiki2-2011-2016",
+      "title": "Chambre des représentants – Aissa Mkiki (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_1046",
+  "name": {
+    "ar": "فؤاد حجير",
+    "fr": "Fouad Hajir"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_393.jpg?itok=Ntk32gGZ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fhajir-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fhajir-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fhajir-2011-2016",
+      "title": "Chambre des représentants – Fouad Hajir (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

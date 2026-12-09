@@ -1,0 +1,26 @@
+{
+  "id": "per_0980",
+  "name": {
+    "ar": "فاطنة الكحيل",
+    "fr": "Fatna Elkhiel"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_68.jpg?itok=vCyc1_y_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/felkhiel-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "felkhiel-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/felkhiel-2011-2016",
+      "title": "Chambre des représentants – Fatna Elkhiel (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

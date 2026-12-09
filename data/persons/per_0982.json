@@ -1,0 +1,26 @@
+{
+  "id": "per_0982",
+  "name": {
+    "ar": "حمزة الكنتاوي",
+    "fr": "Hamza Kantaoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_16.jpg?itok=tXegCFPU",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hkantaoui-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hkantaoui-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hkantaoui-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Hamza Kantaoui (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

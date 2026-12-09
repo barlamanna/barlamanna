@@ -1,0 +1,26 @@
+{
+  "id": "per_0795",
+  "name": {
+    "ar": "عبد الودود خربوش",
+    "fr": "Abd El ouadoude Kharbouch"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1466-1494331386.jpg?itok=49jhZX17",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/akharbouch20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "akharbouch20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/akharbouch20162021",
+      "title": "Chambre des représentants – Abd El ouadoude Kharbouch (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

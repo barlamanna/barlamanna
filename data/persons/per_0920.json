@@ -1,0 +1,26 @@
+{
+  "id": "per_0920",
+  "name": {
+    "ar": "محمد احرراد",
+    "fr": "Mohamed Ahrarad"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_207.jpg?itok=gp-HoIWh",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mahrarad-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mahrarad-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mahrarad-2011-2016",
+      "title": "Chambre des représentants – Mohamed Ahrarad (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

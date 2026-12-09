@@ -1,0 +1,26 @@
+{
+  "id": "per_0749",
+  "name": {
+    "ar": "غيثة بدرون",
+    "fr": "Ghita Badroun"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/366_new_1.jpg?itok=nu81ar7c",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/gbadroun20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "gbadroun20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/gbadroun20162021",
+      "title": "Chambre des représentants – Ghita Badroun (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

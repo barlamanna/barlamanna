@@ -1,0 +1,26 @@
+{
+  "id": "per_1115",
+  "name": {
+    "ar": "ادريس لشكر",
+    "fr": "Driss Lachguar"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_151.jpg?itok=h6URTupO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/dlachguar-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "dlachguar-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dlachguar-2011-2016",
+      "title": "Chambre des représentants – Driss Lachguar (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

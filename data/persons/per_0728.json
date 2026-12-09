@@ -1,0 +1,26 @@
+{
+  "id": "per_0728",
+  "name": {
+    "ar": "عبد الرزاق الورزازي",
+    "fr": "Abderrazzak El Ouarzazi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/231_new_1.jpg?itok=_a7RuFxQ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelouarzazi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelouarzazi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelouarzazi20162021",
+      "title": "Chambre des représentants – Abderrazzak El Ouarzazi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

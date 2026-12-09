@@ -1,0 +1,26 @@
+{
+  "id": "per_0930",
+  "name": {
+    "ar": "عبد الصمد الادريسي",
+    "fr": "Abdessamad Idrissi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_383.jpg?itok=RdEeO2m1",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aidrissi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aidrissi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aidrissi-2011-2016",
+      "title": "Chambre des représentants – Abdessamad Idrissi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

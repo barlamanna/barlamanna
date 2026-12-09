@@ -1,0 +1,31 @@
+{
+  "id": "per_0772",
+  "name": {
+    "ar": "حسن بوركالن",
+    "fr": "Hassan Bouargalne"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/259_new_1.jpg?itok=uLjz0Sfc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hbouargalne20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hbouargalne20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hbouargalne20162021",
+      "title": "Chambre des représentants – Hassan Bouargalne (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hbourrgaline-2011-2016",
+      "title": "Chambre des représentants – حسن بوركالن (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

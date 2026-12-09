@@ -1,0 +1,26 @@
+{
+  "id": "per_0850",
+  "name": {
+    "ar": "اسماء غلالو",
+    "fr": "Asmaa Rhlalou"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1346-1554733171.jpg?itok=n2BHiF0q",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/arhlalou20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "arhlalou20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/arhlalou20162021",
+      "title": "Chambre des représentants – Asmaa Rhlalou (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

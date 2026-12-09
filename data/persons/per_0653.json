@@ -1,0 +1,26 @@
+{
+  "id": "per_0653",
+  "name": {
+    "ar": "عبد الخاليد البصري",
+    "fr": "Abdelkhalid El Basri"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/238_new_1.jpg?itok=EZwlnQMP",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelbasri20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelbasri20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelbasri20162021",
+      "title": "Chambre des représentants – Abdelkhalid El Basri (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

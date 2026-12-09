@@ -1,0 +1,26 @@
+{
+  "id": "per_1069",
+  "name": {
+    "ar": "رضوان زيدي",
+    "fr": "Redouane Zidi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_129.jpg?itok=OYn2GpxH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rzidi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rzidi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rzidi-2011-2016",
+      "title": "Chambre des représentants – Redouane Zidi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

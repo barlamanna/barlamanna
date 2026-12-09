@@ -1,0 +1,31 @@
+{
+  "id": "per_0758",
+  "name": {
+    "ar": "محمد العربي بلقائد",
+    "fr": "Mohamed Larbi Belcaid"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/218_new_1.jpg?itok=DIsJjElp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbelcaid20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbelcaid20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbelcaid20162021",
+      "title": "Chambre des représentants – Mohamed Larbi Belcaid (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbelcaid-2011-2016",
+      "title": "Chambre des représentants – Mohamed Larbi Belcaid (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

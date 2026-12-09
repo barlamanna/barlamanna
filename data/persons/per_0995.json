@@ -1,0 +1,21 @@
+{
+  "id": "per_0995",
+  "name": {
+    "ar": "الزهرة اليملاحي",
+    "fr": "Zahra El Yamlahi"
+  },
+  "gender": "female",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "zyamlahi-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/zyamlahi-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Zahra El Yamlahi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

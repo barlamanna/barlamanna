@@ -1,0 +1,26 @@
+{
+  "id": "per_0729",
+  "name": {
+    "ar": "محمد الولاف",
+    "fr": "M'hamed El Oillaf"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2249-1508327156.jpg?itok=qp5ogaWV",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/meloillaf20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "meloillaf20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/meloillaf20162021",
+      "title": "Chambre des représentants – M'hamed El Oillaf (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

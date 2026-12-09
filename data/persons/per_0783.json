@@ -1,0 +1,31 @@
+{
+  "id": "per_0783",
+  "name": {
+    "ar": "احمد جدار",
+    "fr": "Ahmed Jodar"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/165_new_1.jpg?itok=sVYOnrAX",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ajodar20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ajodar20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ajodar20162021",
+      "title": "Chambre des représentants – Ahmed Jodar (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ajodar-2011-2016",
+      "title": "Chambre des représentants – Ahmed Jodar (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

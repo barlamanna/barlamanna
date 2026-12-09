@@ -1,0 +1,26 @@
+{
+  "id": "per_0790",
+  "name": {
+    "ar": "الحسين حريش",
+    "fr": "Lahoucine Harrich"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/381_new_1.jpg?itok=g6DwQ84J",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lharrich20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lharrich20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lharrich20162021",
+      "title": "Chambre des représentants – Lahoucine Harrich (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

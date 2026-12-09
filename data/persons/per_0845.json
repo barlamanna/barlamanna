@@ -1,0 +1,26 @@
+{
+  "id": "per_0845",
+  "name": {
+    "ar": "عبد العزيز عماري",
+    "fr": "Abdelaaziz Omari"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/162_new_1.jpg?itok=OcDXEzdS",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aomari20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aomari20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aomari20162021",
+      "title": "Chambre des représentants – Abdelaaziz Omari (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

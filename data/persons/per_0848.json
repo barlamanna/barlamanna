@@ -1,0 +1,31 @@
+{
+  "id": "per_0848",
+  "name": {
+    "ar": "يوسف غربي",
+    "fr": "Youssef Gharbi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/101_new_1.jpg?itok=wMeekB_a",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ygharbi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ygharbi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ygharbi20162021",
+      "title": "Chambre des représentants – Youssef Gharbi (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ygharbi-2011-2016",
+      "title": "Chambre des représentants – Youssef Gharbi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

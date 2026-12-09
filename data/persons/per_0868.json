@@ -1,0 +1,26 @@
+{
+  "id": "per_0868",
+  "name": {
+    "ar": "كمال لعفو",
+    "fr": "Kamal Laafou"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/390_new_1.jpg?itok=3hRlOY0_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/klaafou20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "klaafou20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/klaafou20162021",
+      "title": "Chambre des représentants – Kamal Laafou (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "per_0576",
+  "name": {
+    "ar": "سميرة قصيور",
+    "fr": "Samira Kayssour"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/328_new_s_0.jpg?itok=9LaCt5AX",
+    "source": "https://www.chambredesrepresentants.ma/m/skayssour20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "skayssour20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/skayssour20212026",
+      "title": "مجلس النواب – سميرة قصيور (2021-2026)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

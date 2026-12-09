@@ -1,0 +1,26 @@
+{
+  "id": "per_1114",
+  "name": {
+    "ar": "عائشة لخماس",
+    "fr": "Aicha Loukhmas"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_59.jpg?itok=Sk7L7tD7",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aloukhmas-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aloukhmas-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aloukhmas-2011-2016",
+      "title": "Chambre des représentants – Aicha Loukhmas (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

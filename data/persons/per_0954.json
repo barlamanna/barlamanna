@@ -1,0 +1,26 @@
+{
+  "id": "per_0954",
+  "name": {
+    "ar": "محمد ناصر السبتي",
+    "fr": "Essabti Mohemmed nacer"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-182-1460371373.jpg?itok=qNrEJ2bq",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mohemmed-nacer-essabti-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mohemmed-nacer-essabti-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mohemmed-nacer-essabti-2011-2016",
+      "title": "Chambre des représentants – Essabti Mohemmed nacer (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

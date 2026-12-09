@@ -1,0 +1,26 @@
+{
+  "id": "per_0692",
+  "name": {
+    "ar": "ابراهيم الضعيف",
+    "fr": "Brahim Daaif"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/293_new_1.jpg?itok=ymPux3pM",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bdaaif20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bdaaif20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bdaaif20162021",
+      "title": "Chambre des représentants – Brahim Daaif (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

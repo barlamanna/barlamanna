@@ -1,0 +1,26 @@
+{
+  "id": "per_0859",
+  "name": {
+    "ar": "بثينة قروري",
+    "fr": "Boutaina Karrouri"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/321_new_1.jpg?itok=AnsOi6Ar",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bkarrouri20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bkarrouri20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bkarrouri20162021",
+      "title": "Chambre des représentants – Boutaina Karrouri (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

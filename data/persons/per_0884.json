@@ -1,0 +1,26 @@
+{
+  "id": "per_0884",
+  "name": {
+    "ar": "عبد الحق مهدب",
+    "fr": "Abdelhak Mohaddib"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/409_new_1.jpg?itok=BMYE04FZ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/amohaddib20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "amohaddib20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/amohaddib20162021",
+      "title": "Chambre des représentants – Abdelhak Mohaddib (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

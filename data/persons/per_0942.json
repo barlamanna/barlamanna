@@ -1,0 +1,26 @@
+{
+  "id": "per_0942",
+  "name": {
+    "ar": "الحسين الحنصالي",
+    "fr": "Lhoussain El Hansali"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_216.jpg?itok=W35CYaU3",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lelhanssali-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lelhanssali-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lelhanssali-2011-2016",
+      "title": "Chambre des représentants – Lhoussain El Hansali (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

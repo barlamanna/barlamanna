@@ -1,0 +1,26 @@
+{
+  "id": "per_1093",
+  "name": {
+    "ar": "محمد عمر",
+    "fr": "Mohammed Ameur"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_318.jpg?itok=440qwvmJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mameur-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mameur-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mameur-2011-2016",
+      "title": "Chambre des représentants – Mohammed Ameur (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

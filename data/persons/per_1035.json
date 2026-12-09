@@ -1,0 +1,26 @@
+{
+  "id": "per_1035",
+  "name": {
+    "ar": "مينة بوهدود",
+    "fr": "Mina Bouhdoud"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_38.jpg?itok=KqL3XsCz",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbouhdoud-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbouhdoud-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbouhdoud-2011-2016",
+      "title": "Chambre des représentants – Mina Bouhdoud (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -15,6 +15,10 @@
     {
       "scheme": "wikidata",
       "identifier": "Q3067221"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "felmansouri-20162021"
     }
   ],
   "sources": [
@@ -27,6 +31,16 @@
     {
       "url": "https://www.cour-constitutionnelle.ma/Decision?id=2158&Page=Decision",
       "title": "المحكمة الدستورية – قرار رقم 294/26 و.ب بتاريخ 4 نوفمبر 2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/felmansouri-20162021",
+      "title": "Chambre des représentants – Fatima Ezzahra El Mansouri (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/felmansouri-2011-2016",
+      "title": "Chambre des représentants – Fatima Ezzahra Elmansouri (2011-2016)",
       "accessed": "2026-12-09"
     }
   ]

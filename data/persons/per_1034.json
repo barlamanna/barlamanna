@@ -1,0 +1,26 @@
+{
+  "id": "per_1034",
+  "name": {
+    "ar": "الحسن بومشيطة",
+    "fr": "Hassane Boumchita"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_316.jpg?itok=9V9auywD",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hboumchita-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hboumchita-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hboumchita-2011-2016",
+      "title": "Chambre des représentants – Hassane Boumchita (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "per_0504",
+  "name": {
+    "ar": "يونس بن سليمان",
+    "fr": "Younes Bensliman"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/213_new_s_0.jpg?itok=kp5Hy2R7",
+    "source": "https://www.chambredesrepresentants.ma/m/ybensliman20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ybensliman20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/ybensliman20212026",
+      "title": "مجلس النواب – يونس بن سليمان (2021-2026)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ybensliman20162021",
+      "title": "Chambre des représentants – Younes Bensliman (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ybensliman-2011-2016",
+      "title": "Chambre des représentants – Younes Bensliman (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

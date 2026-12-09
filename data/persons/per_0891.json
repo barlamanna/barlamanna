@@ -1,0 +1,26 @@
+{
+  "id": "per_0891",
+  "name": {
+    "ar": "عبد الرزاق نايت ادبو",
+    "fr": "Abderrazzak Nait Dbou"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/138_new_1.jpg?itok=gPAaN9yL",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/anaitdbou20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "anaitdbou20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/anaitdbou20162021",
+      "title": "Chambre des représentants – Abderrazzak Nait Dbou (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

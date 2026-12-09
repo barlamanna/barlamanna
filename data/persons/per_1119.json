@@ -1,0 +1,26 @@
+{
+  "id": "per_1119",
+  "name": {
+    "ar": "محمد مدهون",
+    "fr": "Mohamed Medhoun"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_155.jpg?itok=ajG_AcRo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmedhoun-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mmedhoun-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmedhoun-2011-2016",
+      "title": "Chambre des représentants – Mohamed Medhoun (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0666",
+  "name": {
+    "ar": "محمد الحرفاوي",
+    "fr": "Mohammed El Harfaoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1458-1495815440.jpg?itok=EcHu_brR",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/melharfaoui20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "melharfaoui20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/melharfaoui20162021",
+      "title": "Chambre des représentants – Mohammed El Harfaoui (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

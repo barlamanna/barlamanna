@@ -1,0 +1,26 @@
+{
+  "id": "per_1077",
+  "name": {
+    "ar": "فاطمة شاهو",
+    "fr": "Fatima Chahou"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_37.jpg?itok=ULFlL8jP",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fchahou-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fchahou-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fchahou-2011-2016",
+      "title": "Chambre des représentants – Fatima Chahou (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

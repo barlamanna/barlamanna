@@ -1,0 +1,26 @@
+{
+  "id": "per_0791",
+  "name": {
+    "ar": "ايت أولحيان حسين",
+    "fr": "houcine Ait oulahiane"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2283-1542182520.jpg?itok=46XK4KMs",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/houcine-ait-oulahiane20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "houcine-ait-oulahiane20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/houcine-ait-oulahiane20162021",
+      "title": "Chambre des représentants – houcine Ait oulahiane (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

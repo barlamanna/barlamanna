@@ -1,0 +1,26 @@
+{
+  "id": "per_0829",
+  "name": {
+    "ar": "مباركة صفا",
+    "fr": "Mbarka Safa"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/316_new_1.jpg?itok=rVV9L9oZ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/msafa20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "msafa20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/msafa20162021",
+      "title": "Chambre des représentants – Mbarka Safa (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

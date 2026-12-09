@@ -1,0 +1,26 @@
+{
+  "id": "per_1097",
+  "name": {
+    "ar": "نعيمة فراح",
+    "fr": "Naima Farrah"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_36.jpg?itok=SONDfTxH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nfarrah-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nfarrah-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nfarrah-2011-2016",
+      "title": "Chambre des représentants – Naima Farrah (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

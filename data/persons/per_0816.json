@@ -1,0 +1,26 @@
+{
+  "id": "per_0816",
+  "name": {
+    "ar": "حياة سكيحيل",
+    "fr": "Hayatte Skihil"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/333_new_1.jpg?itok=P674qDvY",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hskihil20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hskihil20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hskihil20162021",
+      "title": "Chambre des représentants – Hayatte Skihil (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

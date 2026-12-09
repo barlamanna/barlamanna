@@ -1,0 +1,31 @@
+{
+  "id": "per_0608",
+  "name": {
+    "ar": "حنان اتركين",
+    "fr": "Hanane Aterkine"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-3265-1636370636.jpg?itok=Waoodznr",
+    "source": "https://www.chambredesrepresentants.ma/m/haterkine20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "haterkine20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/haterkine20212026",
+      "title": "مجلس النواب – حنان اتركين (2021-2026)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

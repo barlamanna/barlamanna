@@ -1,0 +1,36 @@
+{
+  "id": "per_0464",
+  "name": {
+    "ar": "المصطفى الرداد",
+    "fr": "Mustapha Reddad"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/137_new_s_0.jpg?itok=S6rbLJaL",
+    "source": "https://www.chambredesrepresentants.ma/m/mreddad20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mreddad20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/mreddad20212026",
+      "title": "مجلس النواب – المصطفى الرداد (2021-2026)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mreddad20162021",
+      "title": "Chambre des représentants – Mustapha Reddad (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

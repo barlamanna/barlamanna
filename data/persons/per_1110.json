@@ -1,0 +1,26 @@
+{
+  "id": "per_1110",
+  "name": {
+    "ar": "امكملتو كمال",
+    "fr": "M'Kamaltou Kamal"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_23.jpg?itok=kNbdXN6a",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mkamal-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mkamal-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mkamal-2011-2016-2011-2016",
+      "title": "Chambre des représentants – M'Kamaltou Kamal (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

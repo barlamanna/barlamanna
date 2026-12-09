@@ -1,0 +1,26 @@
+{
+  "id": "per_0713",
+  "name": {
+    "ar": "وئام المحرشي",
+    "fr": "Wiam El Mharchi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/28_new_2.jpg?itok=prnXf2Hb",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/welmharchi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "welmharchi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/welmharchi20162021",
+      "title": "Chambre des représentants – Wiam El Mharchi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

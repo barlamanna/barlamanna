@@ -1,0 +1,26 @@
+{
+  "id": "per_1081",
+  "name": {
+    "ar": "عبد الله صغيري",
+    "fr": "Abdellah Sarhiri"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_386.jpg?itok=OC065Fzg",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/asaghiri-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "asaghiri-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/asaghiri-2011-2016",
+      "title": "Chambre des représentants – Abdellah Sarhiri (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

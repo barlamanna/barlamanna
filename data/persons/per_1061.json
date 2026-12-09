@@ -1,0 +1,26 @@
+{
+  "id": "per_1061",
+  "name": {
+    "ar": "المختار راشدي",
+    "fr": "El Mokhtar Rachdi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_101.jpg?itok=-qfXkHeK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/erachdi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "erachdi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/erachdi-2011-2016",
+      "title": "Chambre des représentants – El Mokhtar Rachdi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

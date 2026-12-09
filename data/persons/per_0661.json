@@ -1,0 +1,31 @@
+{
+  "id": "per_0661",
+  "name": {
+    "ar": "ادريس الثمري",
+    "fr": "Driss Temri"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/243_new_1.jpg?itok=EfORrPkI",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/dtemri20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "dtemri20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dtemri20162021",
+      "title": "Chambre des représentants – Driss Temri (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dtemri-2011-2016",
+      "title": "Chambre des représentants – Driss Temri (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

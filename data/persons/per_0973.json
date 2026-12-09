@@ -1,0 +1,26 @@
+{
+  "id": "per_0973",
+  "name": {
+    "ar": "كنزة الغالي",
+    "fr": "Kenza Elghali"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-86-1428422348.jpg?itok=untgkRLT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kelghali-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kelghali-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kelghali-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Kenza Elghali (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

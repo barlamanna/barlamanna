@@ -1,0 +1,31 @@
+{
+  "id": "per_0513",
+  "name": {
+    "ar": "ابراهيم اتكارت",
+    "fr": "Brahim Outoukart"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ioutocart-2011-2016",
+      "title": "Chambre des représentants – Brahim Outoukart (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_345.jpg?itok=xUnJCzpM",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ioutocart-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ioutocart-2011-2016"
+    }
+  ]
+}

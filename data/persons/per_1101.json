@@ -1,0 +1,26 @@
+{
+  "id": "per_1101",
+  "name": {
+    "ar": "الحسين قاسمي",
+    "fr": "El houssaine Kassmi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_384.jpg?itok=klWSdNlT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ekassmi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ekassmi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ekassmi-2011-2016",
+      "title": "Chambre des représentants – El houssaine Kassmi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

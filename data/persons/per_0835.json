@@ -1,0 +1,26 @@
+{
+  "id": "per_0835",
+  "name": {
+    "ar": "عمر عباسي",
+    "fr": "Omar Abassi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/383_new_1.jpg?itok=RA9NNgVS",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/oabassi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "oabassi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/oabassi20162021",
+      "title": "Chambre des représentants – Omar Abassi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

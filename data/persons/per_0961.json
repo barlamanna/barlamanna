@@ -1,0 +1,26 @@
+{
+  "id": "per_0961",
+  "name": {
+    "ar": "محسين الشعبي",
+    "fr": "Mouhssine Chaabi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_354.jpg?itok=As5wTiAt",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mochaabi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mochaabi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mochaabi-2011-2016",
+      "title": "Chambre des représentants – Mouhssine Chaabi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

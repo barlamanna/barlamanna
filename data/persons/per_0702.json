@@ -1,0 +1,31 @@
+{
+  "id": "per_0702",
+  "name": {
+    "ar": "فؤاد العماري",
+    "fr": "Fouad Elomari"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2_new_2.jpg?itok=4VDR9ZUK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/felomari20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "felomari20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/felomari20162021",
+      "title": "Chambre des représentants – Fouad Elomari (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/felomari-2011-2016",
+      "title": "Chambre des représentants – Fouad Elomari (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

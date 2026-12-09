@@ -1,0 +1,26 @@
+{
+  "id": "per_0789",
+  "name": {
+    "ar": "عبد الرحمان حرفي",
+    "fr": "Abderrahman Harfi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/122_new_1.jpg?itok=k_DsEXbq",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aharfi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aharfi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aharfi20162021",
+      "title": "Chambre des représentants – Abderrahman Harfi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

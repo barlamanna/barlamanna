@@ -1,0 +1,26 @@
+{
+  "id": "per_0690",
+  "name": {
+    "ar": "تريا الصقلي",
+    "fr": "Touria Skalli"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/346_new_0.jpg?itok=jRFqRYGJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/tskalli20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "tskalli20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/tskalli20162021",
+      "title": "Chambre des représentants – Touria Skalli (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

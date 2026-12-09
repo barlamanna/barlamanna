@@ -1,0 +1,26 @@
+{
+  "id": "per_1107",
+  "name": {
+    "ar": "عبد الرحمان كراط",
+    "fr": "Abderrahmane Karrat"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_309.jpg?itok=HbBL7z5B",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/akarrat-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "akarrat-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/akarrat-2011-2016",
+      "title": "Chambre des représentants – Abderrahmane Karrat (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0833",
+  "name": {
+    "ar": "مولاي البشير طوبا",
+    "fr": "Moulay Elbachir Toba"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/213_new_1.jpg?itok=bzEtXPKH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/etoba20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "etoba20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/etoba20162021",
+      "title": "Chambre des représentants – Moulay Elbachir Toba (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

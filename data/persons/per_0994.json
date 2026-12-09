@@ -1,0 +1,26 @@
+{
+  "id": "per_0994",
+  "name": {
+    "ar": "عبد القادر الياحي",
+    "fr": "Abdelkader Yahi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_195.jpg?itok=3sGwNeZo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ayahi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ayahi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ayahi-2011-2016",
+      "title": "Chambre des représentants – Abdelkader Yahi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

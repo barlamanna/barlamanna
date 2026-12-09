@@ -1,0 +1,26 @@
+{
+  "id": "per_1082",
+  "name": {
+    "ar": "فاطمة طارق",
+    "fr": "Fatima Tarik"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_27.jpg?itok=RWBMEj8q",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ftarik-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ftarik-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ftarik-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Fatima Tarik (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

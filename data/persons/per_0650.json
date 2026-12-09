@@ -1,0 +1,31 @@
+{
+  "id": "per_0650",
+  "name": {
+    "ar": "نور الدين الازرق",
+    "fr": "Noureddine Lazrek"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/99_new_1.jpg?itok=Zq1v98Ll",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nlazrek20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nlazrek20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nlazrek20162021",
+      "title": "Chambre des représentants – Noureddine Lazrek (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nlazrek-2011-2016",
+      "title": "Chambre des représentants – Noureddine Lazrek (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

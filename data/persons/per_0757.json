@@ -1,0 +1,26 @@
+{
+  "id": "per_0757",
+  "name": {
+    "ar": "محمد بلحسان",
+    "fr": "Mohamed Belhassan"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/248_new_1.jpg?itok=hd539I-y",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbelhassan20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbelhassan20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbelhassan20162021",
+      "title": "Chambre des représentants – Mohamed Belhassan (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

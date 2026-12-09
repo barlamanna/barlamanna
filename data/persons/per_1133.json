@@ -1,0 +1,26 @@
+{
+  "id": "per_1133",
+  "name": {
+    "ar": "محمد يتيم",
+    "fr": "Mohamed Yatim"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_125.jpg?itok=DX6RI49x",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/myatim-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "myatim-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/myatim-2011-2016",
+      "title": "Chambre des représentants – Mohamed Yatim (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

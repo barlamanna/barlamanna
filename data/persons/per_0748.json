@@ -1,0 +1,26 @@
+{
+  "id": "per_0748",
+  "name": {
+    "ar": "عائشة ايدبوش",
+    "fr": "Aicha Edbouche"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/337_new_1.jpg?itok=WVRz1HRY",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aedbouche20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aedbouche20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aedbouche20162021",
+      "title": "Chambre des représentants – Aicha Edbouche (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

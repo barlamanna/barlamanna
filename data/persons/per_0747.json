@@ -1,0 +1,26 @@
+{
+  "id": "per_0747",
+  "name": {
+    "ar": "عائشة ايت حدو",
+    "fr": "Aicha Aithaddou"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/310_new_1.jpg?itok=1Xj0u1p1",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aaithaddou20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aaithaddou20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aaithaddou20162021",
+      "title": "Chambre des représentants – Aicha Aithaddou (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

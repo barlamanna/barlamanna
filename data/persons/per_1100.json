@@ -1,0 +1,26 @@
+{
+  "id": "per_1100",
+  "name": {
+    "ar": "عبد الرحمان فضول",
+    "fr": "Abderrahman Feddoule"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_220.jpg?itok=zPHOKcb9",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/afeddoule-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "afeddoule-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/afeddoule-2011-2016",
+      "title": "Chambre des représentants – Abderrahman Feddoule (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

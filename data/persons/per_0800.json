@@ -1,0 +1,26 @@
+{
+  "id": "per_0800",
+  "name": {
+    "ar": "جواد دواحي",
+    "fr": "Jaouad Douahi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/72_new_2.jpg?itok=zmBtwKXq",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/jdouahi-20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "jdouahi-20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/jdouahi-20162021",
+      "title": "Chambre des représentants – Jaouad Douahi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

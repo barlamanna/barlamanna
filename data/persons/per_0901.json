@@ -1,0 +1,21 @@
+{
+  "id": "per_0901",
+  "name": {
+    "ar": "رشيد أحندوش",
+    "fr": "Rachid Ahandouch"
+  },
+  "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rahandouch-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rahandouch-2011-2016",
+      "title": "Chambre des représentants – Rachid Ahandouch (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

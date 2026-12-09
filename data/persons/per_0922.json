@@ -1,0 +1,26 @@
+{
+  "id": "per_0922",
+  "name": {
+    "ar": "جمال استيتو",
+    "fr": "Jamal Stitou"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_297.jpg?itok=ooU2jEOH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/jstitou-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "jstitou-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/jstitou-2011-2016",
+      "title": "Chambre des représentants – Jamal Stitou (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

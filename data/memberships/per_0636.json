@@ -1,0 +1,81 @@
+[
+  {
+    "person_id": "per_0636",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circreg_dakhla_oued_ed_dahab",
+    "term_id": "term_11",
+    "start_date": "2021-09-08",
+    "end_date": "2026-09-22",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+        "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.chambredesrepresentants.ma/m/lahlsidimouloud20212026",
+        "title": "مجلس النواب – ليلى اهل سيدي مولود (2021-2026)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0636",
+    "organization_id": "org_party_rni",
+    "role": "member",
+    "start_date": "2021-09-08",
+    "end_date": "2026-09-22",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+        "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.chambredesrepresentants.ma/m/lahlsidimouloud20212026",
+        "title": "مجلس النواب – ليلى اهل سيدي مولود (2021-2026)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0636",
+    "organization_id": "org_group_rni",
+    "role": "member",
+    "term_id": "term_11",
+    "start_date": "2021-10-08",
+    "end_date": "2026-09-22",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+        "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.chambredesrepresentants.ma/m/lahlsidimouloud20212026",
+        "title": "مجلس النواب – ليلى اهل سيدي مولود (2021-2026)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0636",
+    "organization_id": "org_committee_affaires_etrangeres",
+    "role": "member",
+    "term_id": "term_11",
+    "start_date": "2021-10-08",
+    "end_date": "2026-09-22",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/m/lahlsidimouloud20212026",
+        "title": "مجلس النواب – ليلى اهل سيدي مولود (2021-2026)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

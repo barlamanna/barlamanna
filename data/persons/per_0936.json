@@ -1,0 +1,26 @@
+{
+  "id": "per_0936",
+  "name": {
+    "ar": "فوزية البيض",
+    "fr": "Fouzia Elbayed"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_78.jpg?itok=coHsSjsu",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/felbayed-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "felbayed-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/felbayed-2011-2016",
+      "title": "Chambre des représentants – Fouzia Elbayed (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

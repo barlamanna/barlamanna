@@ -1,0 +1,26 @@
+{
+  "id": "per_0916",
+  "name": {
+    "ar": "الغازي اجطيو",
+    "fr": "Jtiou Elghazi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_228.jpg?itok=YuazXi-L",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/jelghazi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "jelghazi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/jelghazi-2011-2016",
+      "title": "Chambre des représentants – Jtiou Elghazi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

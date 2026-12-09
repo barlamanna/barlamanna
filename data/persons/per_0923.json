@@ -1,0 +1,26 @@
+{
+  "id": "per_0923",
+  "name": {
+    "ar": "رشيدة اسماعيلي",
+    "fr": "Rachida Smaili"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_43.jpg?itok=u-va8ilW",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rsmaili-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rsmaili-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rsmaili-2011-2016",
+      "title": "Chambre des représentants – Rachida Smaili (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

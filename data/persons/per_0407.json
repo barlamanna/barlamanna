@@ -1,0 +1,41 @@
+{
+  "id": "per_0407",
+  "name": {
+    "ar": "نور الدين مضيان",
+    "fr": "Nourdin Moudian"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/21_new_s_0.jpg?itok=AhkZ-5c1",
+    "source": "https://www.chambredesrepresentants.ma/m/nmoudian20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nmoudian20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/nmoudian20212026",
+      "title": "مجلس النواب – نور الدين مضيان (2021-2026)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nmoudian20162021",
+      "title": "Chambre des représentants – Nourdin Moudian (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nmoudian-2011-2016",
+      "title": "Chambre des représentants – Nourdin Moudian (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_1007",
+  "name": {
+    "ar": "محمد باجالات",
+    "fr": "Mohamed Bajalat"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-315-1460364874.jpg?itok=KlGpKGrZ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbajalat-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbajalat-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbajalat-2011-2016",
+      "title": "Chambre des représentants – Mohamed Bajalat (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

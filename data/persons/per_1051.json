@@ -1,0 +1,26 @@
+{
+  "id": "per_1051",
+  "name": {
+    "ar": "مصطفى حنين",
+    "fr": "Mustapha Hanine"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_179.jpg?itok=T-Y8WsHu",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mhanine-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mhanine-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mhanine-2011-2016",
+      "title": "Chambre des représentants – Mustapha Hanine (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

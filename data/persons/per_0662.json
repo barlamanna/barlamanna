@@ -1,0 +1,31 @@
+{
+  "id": "per_0662",
+  "name": {
+    "ar": "سيدي ابراهيم الجماني",
+    "fr": "Sidi Brahim El Joumani"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/94_new_0.jpg?itok=FcnPYYak",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/seljoumani20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "seljoumani20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/seljoumani20162021",
+      "title": "Chambre des représentants – Sidi Brahim El Joumani (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/seljoumani-2011-2016",
+      "title": "Chambre des représentants – Sidi Brahim El Joumani (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0911",
+  "name": {
+    "ar": "محمد ابو الفراج",
+    "fr": "Mohammed Abou Elfaraj"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_252.jpg?itok=9ncgZdlS",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mabouelfaraj-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mabouelfaraj-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mabouelfaraj-2011-2016",
+      "title": "Chambre des représentants – Mohammed Abou Elfaraj (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

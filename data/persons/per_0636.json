@@ -1,0 +1,31 @@
+{
+  "id": "per_0636",
+  "name": {
+    "ar": "ليلى اهل سيدي مولود",
+    "fr": "Laila Ahl Sidi Mouloud"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/395_new_s_1.jpg?itok=mmXc95A8",
+    "source": "https://www.chambredesrepresentants.ma/m/lahlsidimouloud20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lahlsidimouloud20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/lahlsidimouloud20212026",
+      "title": "مجلس النواب – ليلى اهل سيدي مولود (2021-2026)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

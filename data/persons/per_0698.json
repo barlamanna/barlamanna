@@ -1,0 +1,31 @@
+{
+  "id": "per_0698",
+  "name": {
+    "ar": "محمد العثماني",
+    "fr": "Mohamed El Atmani"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/33_new_2.jpg?itok=F1JdH-k0",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/melatmani20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "melatmani20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/melatmani20162021",
+      "title": "Chambre des représentants – Mohamed El Atmani (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/melatmani-2011-2016",
+      "title": "Chambre des représentants – Mohamed El Atmani (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

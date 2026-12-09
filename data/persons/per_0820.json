@@ -1,0 +1,31 @@
+{
+  "id": "per_0820",
+  "name": {
+    "ar": "حميد شباط",
+    "fr": "Hamid Chabat"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/54_new_2.jpg?itok=_rXjPHTC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hchabat20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hchabat20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hchabat20162021",
+      "title": "Chambre des représentants – Hamid Chabat (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hchabat-2011-2016",
+      "title": "Chambre des représentants – Hamid Chabat (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

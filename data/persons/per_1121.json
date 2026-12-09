@@ -1,0 +1,26 @@
+{
+  "id": "per_1121",
+  "name": {
+    "ar": "احمد المهدي مزواري",
+    "fr": "Ahmed El Mehdi Mezouari"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_67.jpg?itok=tIT9EuFH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/amezouari-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "amezouari-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/amezouari-2011-2016",
+      "title": "Chambre des représentants – Ahmed El Mehdi Mezouari (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

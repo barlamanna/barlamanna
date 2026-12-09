@@ -1,0 +1,26 @@
+{
+  "id": "per_0808",
+  "name": {
+    "ar": "سعاد زخنيني",
+    "fr": "Souad Zekhnini"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/324_new_1.jpg?itok=pvVy5wZ6",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/szekhnini20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "szekhnini20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/szekhnini20162021",
+      "title": "Chambre des représentants – Souad Zekhnini (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

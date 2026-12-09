@@ -1,0 +1,26 @@
+{
+  "id": "per_0886",
+  "name": {
+    "ar": "منينة مودن",
+    "fr": "Manina Mouaden"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/332_new_1.jpg?itok=sFd2EKv5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmouaden20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mmouaden20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmouaden20162021",
+      "title": "Chambre des représentants – Manina Mouaden (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0659",
+  "name": {
+    "ar": "بدر التوامي",
+    "fr": "Badr Touami"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/136_new_1.jpg?itok=soR54yPF",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/btouami20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "btouami20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/btouami20162021",
+      "title": "Chambre des représentants – Badr Touami (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

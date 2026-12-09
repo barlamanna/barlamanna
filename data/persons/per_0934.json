@@ -1,0 +1,26 @@
+{
+  "id": "per_0934",
+  "name": {
+    "ar": "عبد الله البقالي",
+    "fr": "Abdallah Elbakkali"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_286.jpg?itok=K8nJClHG",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelbakkali-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelbakkali-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelbakkali-2011-2016",
+      "title": "Chambre des représentants – Abdallah Elbakkali (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

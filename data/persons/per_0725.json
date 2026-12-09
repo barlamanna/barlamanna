@@ -1,0 +1,26 @@
+{
+  "id": "per_0725",
+  "name": {
+    "ar": "نوفل الناصري",
+    "fr": "Nawfal Naciri"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/376_new_1.jpg?itok=5tthlqJr",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nnaciri20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nnaciri20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nnaciri20162021",
+      "title": "Chambre des représentants – Nawfal Naciri (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

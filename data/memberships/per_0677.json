@@ -1,0 +1,130 @@
+[
+  {
+    "person_id": "per_0677",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_el_jadida",
+    "term_id": "term_9",
+    "start_date": "2011-11-25",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui-2011-2016",
+        "title": "Chambre des représentants – Mhamed Ezzahraoui (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0677",
+    "organization_id": "org_party_usfp",
+    "role": "member",
+    "start_date": "2011-11-25",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui-2011-2016",
+        "title": "Chambre des représentants – Mhamed Ezzahraoui (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0677",
+    "organization_id": "org_group_usfp",
+    "role": "member",
+    "term_id": "term_9",
+    "start_date": "2011-12-19",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui-2011-2016",
+        "title": "Chambre des représentants – Mhamed Ezzahraoui (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0677",
+    "organization_id": "org_committee_controle_finances",
+    "role": "member",
+    "term_id": "term_9",
+    "start_date": "2011-12-19",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui-2011-2016",
+        "title": "Chambre des représentants – Mhamed Ezzahraoui (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0677",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_el_jadida",
+    "term_id": "term_10",
+    "start_date": "2016-10-07",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui20162021",
+        "title": "Chambre des représentants – Mohamed Ezzahraoui (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0677",
+    "organization_id": "org_party_usfp",
+    "role": "member",
+    "start_date": "2016-10-07",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui20162021",
+        "title": "Chambre des représentants – Mohamed Ezzahraoui (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0677",
+    "organization_id": "org_group_usfp",
+    "role": "member",
+    "term_id": "term_10",
+    "start_date": "2016-10-14",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui20162021",
+        "title": "Chambre des représentants – Mohamed Ezzahraoui (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0677",
+    "organization_id": "org_committee_controle_finances",
+    "role": "member",
+    "term_id": "term_10",
+    "start_date": "2016-10-14",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui20162021",
+        "title": "Chambre des représentants – Mohamed Ezzahraoui (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

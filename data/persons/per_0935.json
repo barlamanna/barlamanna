@@ -1,0 +1,26 @@
+{
+  "id": "per_0935",
+  "name": {
+    "ar": "الحبيب البوبكراوي",
+    "fr": "Elhabib El Boubekraoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_271.jpg?itok=Q6Vgfbpp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/eelboubekraoui-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "eelboubekraoui-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/eelboubekraoui-2011-2016",
+      "title": "Chambre des représentants – Elhabib El Boubekraoui (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

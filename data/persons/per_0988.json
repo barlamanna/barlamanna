@@ -1,0 +1,26 @@
+{
+  "id": "per_0988",
+  "name": {
+    "ar": "صباح المنصوري",
+    "fr": "Sabah El Mansouri"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_77.jpg?itok=symz3-iw",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/selmansouri-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "selmansouri-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/selmansouri-2011-2016",
+      "title": "Chambre des représentants – Sabah El Mansouri (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0914",
+  "name": {
+    "ar": "كجمولة ابي",
+    "fr": "Gajmoula Ebbi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_82.jpg?itok=BzhhaXEI",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/gebbi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "gebbi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/gebbi-2011-2016",
+      "title": "Chambre des représentants – Gajmoula Ebbi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

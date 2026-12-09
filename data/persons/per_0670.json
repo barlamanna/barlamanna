@@ -1,0 +1,26 @@
+{
+  "id": "per_0670",
+  "name": {
+    "ar": "مصطفى الحيا",
+    "fr": "Mustapha El Haya"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/177_new_1.jpg?itok=WYAfIi5Z",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/melhaya20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "melhaya20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/melhaya20162021",
+      "title": "Chambre des représentants – Mustapha El Haya (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

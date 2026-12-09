@@ -1,0 +1,31 @@
+{
+  "id": "per_0890",
+  "name": {
+    "ar": "محمد ناصر",
+    "fr": "Mohammed Nasser"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/47_new_2.jpg?itok=T26TMTIp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mnasser20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mnasser20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mnasser20162021",
+      "title": "Chambre des représentants – Mohammed Nasser (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mnasser-2011-2016",
+      "title": "Chambre des représentants – Mohamed Nasser (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

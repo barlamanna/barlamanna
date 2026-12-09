@@ -1,0 +1,26 @@
+{
+  "id": "per_0984",
+  "name": {
+    "ar": "عبد القادر الكيحل",
+    "fr": "Abkader Elkihal"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_32.jpg?itok=mV30uvuH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelkihal-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelkihal-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelkihal-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Abkader Elkihal (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

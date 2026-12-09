@@ -1,0 +1,26 @@
+{
+  "id": "per_0715",
+  "name": {
+    "ar": "هاجر المسقي",
+    "fr": "Hajar Elmasqi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/350_new_1.jpg?itok=T3Z0LyVB",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/helmasqi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "helmasqi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/helmasqi20162021",
+      "title": "Chambre des représentants – Hajar Elmasqi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

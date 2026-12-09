@@ -1,0 +1,26 @@
+{
+  "id": "per_1037",
+  "name": {
+    "ar": "عادل تشيكيطو",
+    "fr": "Adil Tchikitou"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_35.jpg?itok=1UpsSSES",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/atchikitou-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "atchikitou-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/atchikitou-2011-2016",
+      "title": "Chambre des représentants – Adil Tchikitou (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

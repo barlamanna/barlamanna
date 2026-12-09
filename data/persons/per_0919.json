@@ -1,0 +1,26 @@
+{
+  "id": "per_0919",
+  "name": {
+    "ar": "ياسين احجام",
+    "fr": "Yassin Ahajjam"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_19.jpg?itok=C1y3YIfy",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/yahajjam-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "yahajjam-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/yahajjam-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Yassin Ahajjam (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

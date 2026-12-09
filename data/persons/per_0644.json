@@ -1,0 +1,26 @@
+{
+  "id": "per_0644",
+  "name": {
+    "ar": "عمر احمين",
+    "fr": "Omar Hmine"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/256_new_1.jpg?itok=7cSkvWlC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ohmine20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ohmine20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ohmine20162021",
+      "title": "Chambre des représentants – Omar Hmine (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

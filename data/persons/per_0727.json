@@ -1,0 +1,26 @@
+{
+  "id": "per_0727",
+  "name": {
+    "ar": "احمد الهيقي",
+    "fr": "Ahmed Hikki"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/121_new_1.jpg?itok=8WnBYZYm",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ahikki20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ahikki20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ahikki20162021",
+      "title": "Chambre des représentants – Ahmed Hikki (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

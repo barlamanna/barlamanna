@@ -1,0 +1,26 @@
+{
+  "id": "per_1004",
+  "name": {
+    "ar": "حماد ايت بها",
+    "fr": "Hmad Ait Baha"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_278.jpg?itok=y6OI39cW",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/haitbaha-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "haitbaha-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/haitbaha-2011-2016",
+      "title": "Chambre des représentants – Hmad Ait Baha (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

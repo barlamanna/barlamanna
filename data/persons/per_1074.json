@@ -1,0 +1,26 @@
+{
+  "id": "per_1074",
+  "name": {
+    "ar": "الطاهر شاكر",
+    "fr": "Tahar Chakir"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_254.jpg?itok=-s_MU-vQ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/tchakir-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "tchakir-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/tchakir-2011-2016",
+      "title": "Chambre des représentants – Tahar Chakir (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

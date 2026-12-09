@@ -1,0 +1,26 @@
+{
+  "id": "per_1002",
+  "name": {
+    "ar": "الحسين اوحليس",
+    "fr": "Elhoussiene Ouhliss"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_103.jpg?itok=krchitDX",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/eouhliss-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "eouhliss-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/eouhliss-2011-2016",
+      "title": "Chambre des représentants – Elhoussiene Ouhliss (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

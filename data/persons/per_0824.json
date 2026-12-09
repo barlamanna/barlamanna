@@ -1,0 +1,26 @@
+{
+  "id": "per_0824",
+  "name": {
+    "ar": "مصطفى شناوي",
+    "fr": "Mostafa Chanaoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/154_new_1.jpg?itok=HvUSiKXD",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mchanaoui20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mchanaoui20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mchanaoui20162021",
+      "title": "Chambre des représentants – Mostafa Chanaoui (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

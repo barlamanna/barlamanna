@@ -1,0 +1,26 @@
+{
+  "id": "per_0777",
+  "name": {
+    "ar": "ابراهيم بوغضن",
+    "fr": "Brahim Bouakhaden"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/281_new_1.jpg?itok=VdbFINou",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bbouakhaden20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bbouakhaden20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bbouakhaden20162021",
+      "title": "Chambre des représentants – Brahim Bouakhaden (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

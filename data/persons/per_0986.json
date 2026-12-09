@@ -1,0 +1,26 @@
+{
+  "id": "per_0986",
+  "name": {
+    "ar": "احمد المتصدق",
+    "fr": "Ahmed El Motassadeq"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_377.jpg?itok=Iyu27Sni",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelmtossadeq-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelmtossadeq-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelmtossadeq-2011-2016",
+      "title": "Chambre des représentants – Ahmed El Motassadeq (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0882",
+  "name": {
+    "ar": "مشارك مصطفى",
+    "fr": "Mustapha Moucharik"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2266-1515752733.jpg?itok=7nj-n9pL",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmoucharik20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mmoucharik20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmoucharik20162021",
+      "title": "Chambre des représentants – Mustapha Moucharik (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

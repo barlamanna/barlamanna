@@ -1,0 +1,26 @@
+{
+  "id": "per_0892",
+  "name": {
+    "ar": "فاطمة الزهراء نزيه",
+    "fr": "Fatima-Ezzahra Nazih"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/353_new_1.jpg?itok=wmm0FcT9",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fnazih20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fnazih20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fnazih20162021",
+      "title": "Chambre des représentants – Fatima-Ezzahra Nazih (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

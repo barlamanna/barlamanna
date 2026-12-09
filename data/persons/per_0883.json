@@ -1,0 +1,26 @@
+{
+  "id": "per_0883",
+  "name": {
+    "ar": "محمد معايط",
+    "fr": "Mohamed Maait"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/178_new_1.jpg?itok=4a2fVscC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmaait20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mmaait20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmaait20162021",
+      "title": "Chambre des représentants – Mohamed Maait (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "per_0651",
+  "name": {
+    "ar": "عبد الواحد الانصاري",
+    "fr": "Abdelouahed El Ansari"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1049-1554733125.jpg?itok=x4ZOsA7k",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelansari20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelansari20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelansari20162021",
+      "title": "Chambre des représentants – Abdelouahed El Ansari (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelansari-2011-2016",
+      "title": "Chambre des représentants – Abdelouahed Elansari (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0766",
+  "name": {
+    "ar": "مجدة بنعربية",
+    "fr": "Majda Benarbia"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/320_new_1.jpg?itok=JIpMGxGB",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbenarbia20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbenarbia20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbenarbia20162021",
+      "title": "Chambre des représentants – Majda Benarbia (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

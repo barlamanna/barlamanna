@@ -1,0 +1,31 @@
+{
+  "id": "per_0762",
+  "name": {
+    "ar": "عزيز بنبراهيم",
+    "fr": "Aziz Benbrahim"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1467-1494589452.jpg?itok=f1UvgIYj",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abenbrahim20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abenbrahim20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abenbrahim20162021",
+      "title": "Chambre des représentants – Aziz Benbrahim (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abenbrahim-2011-2016",
+      "title": "Chambre des représentants – Aziz Benbrahim (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

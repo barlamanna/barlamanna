@@ -1,0 +1,31 @@
+{
+  "id": "per_0776",
+  "name": {
+    "ar": "رمضان بوعشرة",
+    "fr": "Ramdane Bouachra"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/269_new_1.jpg?itok=BQQHHrJp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rbouachra20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rbouachra20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rbouachra20162021",
+      "title": "Chambre des représentants – Ramdane Bouachra (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rbouachra-2011-2016",
+      "title": "Chambre des représentants – Ramdane Bouachra (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

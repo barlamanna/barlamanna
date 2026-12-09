@@ -1,0 +1,26 @@
+{
+  "id": "per_1071",
+  "name": {
+    "ar": "محمد سعدون",
+    "fr": "Mohamed Saadoun"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_298.jpg?itok=g6zfxZ6x",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/msaadoun-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "msaadoun-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/msaadoun-2011-2016",
+      "title": "Chambre des représentants – Mohamed Saadoun (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

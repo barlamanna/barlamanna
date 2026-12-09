@@ -1,0 +1,26 @@
+{
+  "id": "per_0970",
+  "name": {
+    "ar": "نور الدين العقاوي",
+    "fr": "Noureddine El Aqaoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_212.jpg?itok=V92hfNJ5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nelaqaoui-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nelaqaoui-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nelaqaoui-2011-2016",
+      "title": "Chambre des représentants – Noureddine El Aqaoui (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

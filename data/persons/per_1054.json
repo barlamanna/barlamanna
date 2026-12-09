@@ -1,0 +1,26 @@
+{
+  "id": "per_1054",
+  "name": {
+    "ar": "محمد حيلية",
+    "fr": "Mohammed Hilia"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_192.jpg?itok=qXXOngQE",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mhilia-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mhilia-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mhilia-2011-2016",
+      "title": "Chambre des représentants – Mohammed Hilia (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}
