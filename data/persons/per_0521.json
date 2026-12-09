@@ -1,0 +1,31 @@
+{
+  "id": "per_0521",
+  "name": {
+    "ar": "عادل السباعي",
+    "fr": "Adil Essoubai"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/240_new_s_1.jpg?itok=SkMU_VLQ",
+    "source": "https://www.chambredesrepresentants.ma/m/aessoubai20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aessoubai20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/aessoubai20212026",
+      "title": "مجلس النواب – عادل السباعي (2021-2026)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

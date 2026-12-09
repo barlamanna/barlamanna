@@ -1,0 +1,31 @@
+{
+  "id": "per_0569",
+  "name": {
+    "ar": "فاتن الغالي",
+    "fr": "Fatine El Ghali"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-3221-1638964269.jpg?itok=feQ4nCHM",
+    "source": "https://www.chambredesrepresentants.ma/m/felghali20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "felghali20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/felghali20212026",
+      "title": "مجلس النواب – فاتن الغالي (2021-2026)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

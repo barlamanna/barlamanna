@@ -1,0 +1,15 @@
+{
+  "id": "per_0494",
+  "name": {
+    "ar": "طارق قديري",
+    "fr": "Tarik Kadiri"
+  },
+  "gender": "male",
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

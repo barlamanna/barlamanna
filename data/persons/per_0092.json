@@ -9,6 +9,10 @@
     {
       "scheme": "wikidata",
       "identifier": "Q96758641"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "rhamouni20212026"
     }
   ],
   "sources": [
@@ -22,6 +26,21 @@
       "url": "https://www.cour-constitutionnelle.ma/Decision?id=2158&Page=Decision",
       "title": "المحكمة الدستورية – قرار رقم 294/26 و.ب بتاريخ 4 نوفمبر 2026",
       "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/rhamouni20212026",
+      "title": "مجلس النواب – رشيد حموني (2021-2026)",
+      "accessed": "2026-12-09"
     }
-  ]
+  ],
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/77_new_s_0.jpg?itok=kTyvozdQ",
+    "source": "https://www.chambredesrepresentants.ma/m/rhamouni20212026",
+    "license": "unknown"
+  }
 }

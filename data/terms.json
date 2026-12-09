@@ -1,5 +1,29 @@
 [
   {
+    "id": "term_11",
+    "number": 11,
+    "organization_id": "org_chamber",
+    "name": {
+      "ar": "الولاية التشريعية الحادية عشرة",
+      "fr": "11e législature"
+    },
+    "election_date": "2021-09-08",
+    "start_date": "2021-10-08",
+    "end_date": "2026-09-22",
+    "sources": [
+      {
+        "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+        "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.chambredesrepresentants.ma/ar/%D8%AF%D9%84%D9%8A%D9%84-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8/2021-2026",
+        "title": "مجلس النواب – دليل أعضاء مجلس النواب (2021-2026)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "term_12",
     "number": 12,
     "organization_id": "org_chamber",

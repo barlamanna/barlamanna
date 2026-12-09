@@ -1,0 +1,31 @@
+{
+  "id": "per_0502",
+  "name": {
+    "ar": "عبد القادر قنديل",
+    "fr": "Abdelkader Kandil"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/209_new_s_0.jpg?itok=DCuygspP",
+    "source": "https://www.chambredesrepresentants.ma/m/akandil20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "akandil20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/akandil20212026",
+      "title": "مجلس النواب – عبد القادر قنديل (2021-2026)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

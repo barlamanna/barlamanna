@@ -1,0 +1,31 @@
+{
+  "id": "per_0525",
+  "name": {
+    "ar": "عبد الله العمري",
+    "fr": "Abdallah El Omari"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-3150-1638964068.jpg?itok=YtfatGHH",
+    "source": "https://www.chambredesrepresentants.ma/m/aelomari20212026",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelomari20212026"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",
+      "title": "data.gov.ma – Liste des député(e)s au titre de la 11ème législature 2021-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/m/aelomari20212026",
+      "title": "مجلس النواب – عبد الله العمري (2021-2026)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}
