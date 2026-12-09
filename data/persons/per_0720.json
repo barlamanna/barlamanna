@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758956"
+    },
+    {
       "scheme": "chambre",
       "identifier": "belmouhi20162021"
     }

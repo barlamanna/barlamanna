@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q3039498"
+    },
+    {
       "scheme": "chambre",
       "identifier": "dlachguar-2011-2016"
     }

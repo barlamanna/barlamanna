@@ -24,6 +24,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758896"
+    },
+    {
       "scheme": "chambre",
       "identifier": "nkchibel20162021"
     }

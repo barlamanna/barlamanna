@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758680"
+    },
+    {
       "scheme": "chambre",
       "identifier": "akouskous20162021"
     }

@@ -5,6 +5,12 @@
     "fr": "Mohamed El Hidaoui"
   },
   "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q121366922"
+    }
+  ],
   "sources": [
     {
       "url": "https://data.gov.ma/data/fr/dataset/liste-des-depute-e-s-au-titre-de-la-11eme-legislature-2021-2026",

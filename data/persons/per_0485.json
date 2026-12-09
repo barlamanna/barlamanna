@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758941"
+    },
+    {
       "scheme": "chambre",
       "identifier": "tbimezzagh20212026"
     }

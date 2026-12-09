@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q50378193"
+    },
+    {
       "scheme": "chambre",
       "identifier": "hbouffarrachen20162021"
     }

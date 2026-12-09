@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q64010583"
+    },
+    {
       "scheme": "chambre",
       "identifier": "felbayed-2011-2016"
     }
