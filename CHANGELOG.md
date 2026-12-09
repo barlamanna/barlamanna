@@ -4,6 +4,7 @@ Le plus récent d'abord. Les changements de données sont aussi visibles dans l'
 
 | Date | Changement | Source |
 | --- | --- | --- |
+| 2026-12-09 | Ajout de l'API d'indicateurs précalculés (`/v1/insights/party-switches.json`, `/v1/insights/tenure.json`, `/v1/insights/constituencies.json`) couvrant les 4 législatures (2011–2031), avec tests unitaires (`tests/insights.test.mjs`) et documentation. | [insights.mjs](scripts/lib/insights.mjs) |
 | 2026-12-09 | Enrichissement Wikidata (`P39=Q21328583`) : ajout de **321 identifiants Wikidata** vérifiés sur les députés historiques et réélus (total **424** députés liés) et des **4 partis historiques** restants (`org_party_ahd`, `org_party_pedd`, `org_party_pgvm`, `org_party_pljs` — 20/20 partis couverts). | [Wikidata](https://www.wikidata.org/) |
 | 2026-12-09 | Ajout des endpoints publiés par législature : `/v1/terms.json`, `/v1/terms/{id}/deputies.json` et `/v1/terms/{id}/deputies.csv` pour les 4 législatures (`term_9` à `term_12`), avec tests unitaires et mise à jour du `README.md`. | [build.mjs](scripts/lib/build.mjs) |
 | 2026-12-09 | Vérification officielle des circonscriptions des 382 députés en fonction (`term_12`, 382/382 conformes) via le filtre officiel de la Chambre et suppression des 382 sources provisoires Hespress restantes (avertissements réduits de 409 à 29). | [Annuaire 2026–2031 (chambredesrepresentants.ma)](https://www.chambredesrepresentants.ma/fr/%D8%AF%D9%84%D9%8A%D9%84-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8/2026-2031) |
