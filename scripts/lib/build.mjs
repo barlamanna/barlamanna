@@ -1,4 +1,4 @@
-import { API_PREFIX, DATA_LICENSE, REPOSITORY_URL, SCHEMA_VERSION } from './constants.mjs';
+import { API_PREFIX, DATA_LICENSE, OPEN_END, REPOSITORY_URL, SCHEMA_VERSION } from './constants.mjs';
 
 /**
  * Construit les fichiers publiés à partir du dataset.
@@ -28,6 +28,8 @@ export function buildOutputs(dataset, { version, generatedAt, today }) {
   const orgIndex = byId(dataset.organizations);
   const areaIndex = byId(dataset.areas);
   const isCurrent = (m) => m.start_date <= today && (m.end_date === null || m.end_date >= today);
+  const overlaps = (a, b) =>
+    a.start_date <= (b.end_date ?? OPEN_END) && b.start_date <= (a.end_date ?? OPEN_END);
   const orgSummary = (id) => {
     const org = orgIndex.get(id);
     return org
@@ -96,6 +98,60 @@ export function buildOutputs(dataset, { version, generatedAt, today }) {
     });
   }
 
+  // Députés par législature (y compris les mandats clos en cours ou en fin de législature).
+  const termsSorted = [...terms].sort((a, b) => a.number - b.number || a.id.localeCompare(b.id));
+  const deputiesByTerm = new Map();
+  for (const term of termsSorted) {
+    const termDeputies = [];
+    for (const person of persons) {
+      const own = membershipsOf.get(person.id) ?? [];
+      const seats = own.filter(
+        (m) => chamberIds.has(m.organization_id) && m.role === 'member' && m.term_id === term.id,
+      );
+      for (const seat of seats) {
+        const related = own.filter(
+          (m) => m !== seat && (m.term_id === term.id || (m.term_id === undefined && overlaps(m, seat))),
+        );
+        const firstOf = (classification) => {
+          const m = related.find(
+            (c) => orgIndex.get(c.organization_id)?.classification === classification && c.role === 'member',
+          );
+          return m ? orgSummary(m.organization_id) : null;
+        };
+        termDeputies.push({
+          id: person.id,
+          name: person.name,
+          ...(person.other_names && { other_names: person.other_names }),
+          ...(person.gender && { gender: person.gender }),
+          ...(person.image && { image: person.image }),
+          ...(person.identifiers && { identifiers: person.identifiers }),
+          ...(person.profession && { profession: { ar: person.profession.ar, fr: person.profession.fr } }),
+          constituency: areaSummary(seat.area_id),
+          region: regionOf(seat.area_id),
+          seat_start_date: seat.start_date,
+          seat_end_date: seat.end_date,
+          ...(seat.end_reason && { seat_end_reason: seat.end_reason }),
+          party: firstOf('party'),
+          group: firstOf('parliamentary_group'),
+          positions: related
+            .filter(
+              (m) =>
+                !['party', 'parliamentary_group'].includes(orgIndex.get(m.organization_id)?.classification) ||
+                m.role !== 'member',
+            )
+            .map((m) => ({
+              organization: orgSummary(m.organization_id),
+              role: m.role,
+              start_date: m.start_date,
+              ...(m.end_date !== null && { end_date: m.end_date }),
+            })),
+          sources: person.sources,
+        });
+      }
+    }
+    deputiesByTerm.set(term.id, termDeputies);
+  }
+
   // Correspondance province / préfecture → circonscription locale :
   // un identifiant, ou { choose: [...] } quand la province est découpée et que
   // l'utilisateur choisit sa circonscription (nom officiel + territoire).
@@ -142,6 +198,25 @@ export function buildOutputs(dataset, { version, generatedAt, today }) {
   out.set(p('meta.json'), json(meta));
   out.set(p('all.json'), json({ meta, persons, organizations, areas, terms, memberships }));
   out.set(p('current/deputies.json'), json({ meta, deputies }));
+  out.set(
+    p('terms.json'),
+    json({
+      meta,
+      terms: termsSorted.map((term) => {
+        const list = deputiesByTerm.get(term.id) ?? [];
+        return {
+          ...term,
+          deputies_count: list.length,
+          active_deputies_count: list.filter((d) => d.seat_end_date === null || d.seat_end_date >= today).length,
+        };
+      }),
+    }),
+  );
+  for (const term of termsSorted) {
+    const list = deputiesByTerm.get(term.id) ?? [];
+    out.set(p(`terms/${term.id}/deputies.json`), json({ meta, term, deputies: list }));
+    out.set(p(`terms/${term.id}/deputies.csv`), toCsv(list));
+  }
   out.set(
     p('areas.json'),
     json({

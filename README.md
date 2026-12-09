@@ -21,7 +21,7 @@
 
 Qui sont les élus de ta circonscription ? À quel parti, groupe et commission appartiennent-ils ? Quels rôles occupent-ils ? Chaque fait est daté et porte une source vérifiable. Les données sont ouvertes : tout le monde peut les lire, les réutiliser et proposer une correction.
 
-> **État : v0, en construction.** Les schémas, contrôles, circonscriptions, députés de la 12e législature, organes de la Chambre et premières vacances de sièges sont en place ; la confirmation officielle des fiches individuelles et l'ajout des remplaçants sont en cours.
+> **État :** Registre actif couvrant **4 législatures (9e à 12e, 2011–2031)**, 1 133 députés uniques dédupliqués, circonscriptions locales, régionales et nationale, partis, groupes parlementaires, commissions permanentes, portraits officiels et vacances de sièges.
 
 ## Principes
 
@@ -38,6 +38,9 @@ Les fichiers sont publiés à chaque validation sur GitHub Pages :
 | Fichier | Contenu |
 | --- | --- |
 | `/v1/current/deputies.json` | Députés en fonction : parti, groupe, circonscription, rôles en cours |
+| `/v1/terms.json` | Liste des législatures avec nombre de députés et mandats actifs |
+| `/v1/terms/{id}/deputies.json` | Tous les députés d'une législature donnée (`term_9` … `term_12`) |
+| `/v1/terms/{id}/deputies.csv` | Export tableur (UTF-8 BOM) d'une législature donnée |
 | `/v1/areas.json` | Régions, provinces, circonscriptions, correspondance province → circonscription |
 | `/v1/persons/{id}.json` | Une fiche avec tout son historique |
 | `/v1/all.json` | Tout le registre (format [Popolo](https://www.popoloproject.com/)) |
