@@ -303,10 +303,14 @@
     ],
     "sources": [
       {
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2021/BO_6983_Ar.pdf",
+        "title": "الجريدة الرسمية عدد 6983 (3 ماي 2021) – القانون التنظيمي رقم 04.21 بتغيير وتتميم القانون التنظيمي رقم 27.11 المتعلق بمجلس النواب، الجدول الملحق بتوزيع المقاعد على الدوائر الانتخابية الجهوية",
+        "accessed": "2026-12-09"
+      },
+      {
         "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions",
         "title": "Hespress – Élections législatives 2026, circonscriptions",
-        "accessed": "2026-12-08",
-        "provisional": true
+        "accessed": "2026-12-08"
       }
     ]
   }

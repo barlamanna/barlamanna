@@ -21,7 +21,7 @@
 
 Qui sont les élus de ta circonscription ? À quel parti, groupe et commission appartiennent-ils ? Quels rôles occupent-ils ? Chaque fait est daté et porte une source vérifiable. Les données sont ouvertes : tout le monde peut les lire, les réutiliser et proposer une correction.
 
-> **État : v0, en construction.** Les schémas et les contrôles sont en place ; les données (circonscriptions, puis les 395 députés de la 12e législature) sont en cours de saisie.
+> **État : v0, en construction.** Les schémas, contrôles, circonscriptions, députés de la 12e législature, organes de la Chambre et premières vacances de sièges sont en place ; la confirmation officielle des fiches individuelles et l'ajout des remplaçants sont en cours.
 
 ## Principes
 

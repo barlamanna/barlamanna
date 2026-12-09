@@ -1,7 +1,8 @@
 {
   "id": "per_0062",
   "name": {
-    "ar": "فاطمة الزهراء بصراوي"
+    "ar": "فاطمة الزهراء بصراوي",
+    "fr": "Fatima Zohra El Basraoui"
   },
   "gender": "female",
   "sources": [
@@ -10,6 +11,11 @@
       "title": "Hespress – Élections 2026, فاطمة الزهراء بصراوي",
       "accessed": "2026-12-08",
       "provisional": true
+    },
+    {
+      "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",
+      "title": "La Chambre des représentants parachève la composition de ses organes (maroc.ma)",
+      "accessed": "2026-12-09"
     }
   ]
 }
