@@ -16,6 +16,8 @@ test('les fichiers attendus sont produits', () => {
     'terms.json',
     'terms/term_12/deputies.json',
     'terms/term_12/deputies.csv',
+    'changes.json',
+    'changes.xml',
     'areas.json',
     'all.csv',
     'persons/per_0001.json',

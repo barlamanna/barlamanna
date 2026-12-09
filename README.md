@@ -41,6 +41,8 @@ Les fichiers sont publiés à chaque validation sur GitHub Pages :
 | `/v1/terms.json` | Liste des législatures avec nombre de députés et mandats actifs |
 | `/v1/terms/{id}/deputies.json` | Tous les députés d'une législature donnée (`term_9` … `term_12`) |
 | `/v1/terms/{id}/deputies.csv` | Export tableur (UTF-8 BOM) d'une législature donnée |
+| `/v1/changes.json` | Fil chronologique inverse des vacances, remplacements et nominations |
+| `/v1/changes.xml` | Flux RSS 2.0 des changements institutionnels |
 | `/v1/areas.json` | Régions, provinces, circonscriptions, correspondance province → circonscription |
 | `/v1/persons/{id}.json` | Une fiche avec tout son historique |
 | `/v1/all.json` | Tout le registre (format [Popolo](https://www.popoloproject.com/)) |

@@ -1,4 +1,5 @@
 import { API_PREFIX, DATA_LICENSE, OPEN_END, REPOSITORY_URL, SCHEMA_VERSION } from './constants.mjs';
+import { buildChanges, toChangesRss } from './changes.mjs';
 
 /**
  * Construit les fichiers publiés à partir du dataset.
@@ -217,6 +218,9 @@ export function buildOutputs(dataset, { version, generatedAt, today }) {
     out.set(p(`terms/${term.id}/deputies.json`), json({ meta, term, deputies: list }));
     out.set(p(`terms/${term.id}/deputies.csv`), toCsv(list));
   }
+  const changes = buildChanges({ persons, memberships, organizations, terms, orgSummary, areaSummary });
+  out.set(p('changes.json'), json({ meta, ...changes }));
+  out.set(p('changes.xml'), toChangesRss({ events: changes.events, meta }));
   out.set(
     p('areas.json'),
     json({
