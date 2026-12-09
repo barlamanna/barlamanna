@@ -1,0 +1,26 @@
+{
+  "id": "per_0874",
+  "name": {
+    "ar": "عبد اللطيف مدني",
+    "fr": "abdel latif Madani"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2331-1568016907.jpg?itok=vCezr8lT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/amadani20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "amadani20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/amadani20162021",
+      "title": "Chambre des représentants – abdel latif Madani (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

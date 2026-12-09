@@ -1,0 +1,26 @@
+{
+  "id": "per_1116",
+  "name": {
+    "ar": "محمد لعيدي",
+    "fr": "Mohammed Laidi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_323.jpg?itok=2dpDbn27",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mlaidi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mlaidi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mlaidi-2011-2016",
+      "title": "Chambre des représentants – Mohammed Laidi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

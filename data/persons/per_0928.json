@@ -1,0 +1,26 @@
+{
+  "id": "per_0928",
+  "name": {
+    "ar": "فاطمة اكعيمة",
+    "fr": "Fatima Gouaima Mazzi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_72.jpg?itok=6YyZlfLq",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fgouaima-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fgouaima-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fgouaima-2011-2016",
+      "title": "Chambre des représentants – Fatima Gouaima Mazzi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

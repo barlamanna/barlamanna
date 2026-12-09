@@ -1,0 +1,26 @@
+{
+  "id": "per_0902",
+  "name": {
+    "ar": "علي اباسو",
+    "fr": "Ali Oubassou"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_274.jpg?itok=dSsiLqri",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aoubassou-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aoubassou-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aoubassou-2011-2016",
+      "title": "Chambre des représentants – Ali Oubassou (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

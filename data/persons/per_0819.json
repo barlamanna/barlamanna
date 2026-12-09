@@ -1,0 +1,26 @@
+{
+  "id": "per_0819",
+  "name": {
+    "ar": "كريم شاوي",
+    "fr": "Karim Chaoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/388_new_1.jpg?itok=kMHz_247",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kchaoui20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kchaoui20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kchaoui20162021",
+      "title": "Chambre des représentants – Karim Chaoui (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0918",
+  "name": {
+    "ar": "مولود اجف",
+    "fr": "Mouloud Ajef"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_74.jpg?itok=OkS8UdQx",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/majef-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "majef-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/majef-2011-2016",
+      "title": "Chambre des représentants – Mouloud Ajef (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

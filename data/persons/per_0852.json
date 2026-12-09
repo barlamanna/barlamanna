@@ -1,0 +1,26 @@
+{
+  "id": "per_0852",
+  "name": {
+    "ar": "عبد الحق فائق",
+    "fr": "abdelhaq Faik"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2306-1558086225.jpg?itok=u7hQp-UV",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/afaik20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "afaik20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/afaik20162021",
+      "title": "Chambre des représentants – abdelhaq Faik (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

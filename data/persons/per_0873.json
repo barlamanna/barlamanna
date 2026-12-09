@@ -1,0 +1,26 @@
+{
+  "id": "per_0873",
+  "name": {
+    "ar": "عبد السلام ماجد",
+    "fr": "abdesslam Majd"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2461-1591099567.jpg?itok=0ktklEbP",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abdesslammajd20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abdesslammajd20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abdesslammajd20162021",
+      "title": "Chambre des représentants – abdesslam Majd (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

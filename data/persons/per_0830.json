@@ -1,0 +1,31 @@
+{
+  "id": "per_0830",
+  "name": {
+    "ar": "ادريس صقلي عدوي",
+    "fr": "Driss Sqalli Adoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/64_new_2.jpg?itok=C-78XyNM",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/dsqalli-20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "dsqalli-20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dsqalli-20162021",
+      "title": "Chambre des représentants – Driss Sqalli Adoui (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dsqalli-2011-2016",
+      "title": "Chambre des représentants – Driss Sqalli Adaoui (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

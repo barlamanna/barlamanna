@@ -1,0 +1,26 @@
+{
+  "id": "per_0915",
+  "name": {
+    "ar": "رحال اجبيل",
+    "fr": "Rahal Jbiyel"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_134.jpg?itok=c0nwd8-H",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rjbiyel-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rjbiyel-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rjbiyel-2011-2016",
+      "title": "Chambre des représentants – Rahal Jbiyel (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

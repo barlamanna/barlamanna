@@ -1,0 +1,26 @@
+{
+  "id": "per_0753",
+  "name": {
+    "ar": "حسن برود",
+    "fr": "Hassan Baroud"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1461-1495815544.jpg?itok=5L_6xQey",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hbaroud20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hbaroud20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hbaroud20162021",
+      "title": "Chambre des représentants – Hassan Baroud (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

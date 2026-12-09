@@ -1,0 +1,31 @@
+{
+  "id": "per_0878",
+  "name": {
+    "ar": "جمال مسعودي",
+    "fr": "Jamal Messaoudi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/89_new_1.jpg?itok=XwPviMSE",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/jmessaoudi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "jmessaoudi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/jmessaoudi20162021",
+      "title": "Chambre des représentants – Jamal Messaoudi (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/jmessaoudi-2011-2016",
+      "title": "Chambre des représentants – Jamal Messaoudi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

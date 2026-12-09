@@ -1,0 +1,26 @@
+{
+  "id": "per_1102",
+  "name": {
+    "ar": "الخليفي قدادرة",
+    "fr": "Khalifi Kdadra"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_161.jpg?itok=ysJpvCMc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kkdadra-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kkdadra-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kkdadra-2011-2016",
+      "title": "Chambre des représentants – Khalifi Kdadra (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

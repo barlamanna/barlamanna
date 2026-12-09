@@ -1,0 +1,26 @@
+{
+  "id": "per_0834",
+  "name": {
+    "ar": "مريم عالمي",
+    "fr": "Almi Mariam"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/313_new_0.jpg?itok=ZvLlkMqX",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/malmi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "malmi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/malmi20162021",
+      "title": "Chambre des représentants – Almi Mariam (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

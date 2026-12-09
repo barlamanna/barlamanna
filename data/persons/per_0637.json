@@ -1,0 +1,26 @@
+{
+  "id": "per_0637",
+  "name": {
+    "ar": "المرابط السوسي أحمد",
+    "fr": "El Morabit Soussi Ahmed"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2264-1515752840.jpg?itok=VnsaKef0",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelmorabitsoussi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelmorabitsoussi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelmorabitsoussi20162021",
+      "title": "Chambre des représentants – El Morabit Soussi Ahmed (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0921",
+  "name": {
+    "ar": "عبد الغفور احرراد",
+    "fr": "Abdelghafour Ahrarad"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_409.jpg?itok=5wnuC7j_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aahrarad-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aahrarad-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aahrarad-2011-2016",
+      "title": "Chambre des représentants – Abdelghafour Ahrarad (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

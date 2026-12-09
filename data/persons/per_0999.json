@@ -1,0 +1,26 @@
+{
+  "id": "per_0999",
+  "name": {
+    "ar": "محمد امكراز",
+    "fr": "Mohammed Amakraz"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_18.jpg?itok=oTlzqvnA",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mamakraz-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mamakraz-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mamakraz-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Mohammed Amakraz (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

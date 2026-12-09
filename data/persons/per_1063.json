@@ -1,0 +1,26 @@
+{
+  "id": "per_1063",
+  "name": {
+    "ar": "عبد الرحمان رحيمي",
+    "fr": "Abderrahman Rahimi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_368.jpg?itok=jJWIWeGL",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/arahimi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "arahimi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/arahimi-2011-2016",
+      "title": "Chambre des représentants – Abderrahman Rahimi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

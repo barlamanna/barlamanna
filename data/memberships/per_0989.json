@@ -1,0 +1,66 @@
+[
+  {
+    "person_id": "per_0989",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_nador",
+    "term_id": "term_9",
+    "start_date": "2011-11-25",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mmansouri-2011-2016",
+        "title": "Chambre des représentants – Mustapha Mansouri (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0989",
+    "organization_id": "org_party_rni",
+    "role": "member",
+    "start_date": "2011-11-25",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mmansouri-2011-2016",
+        "title": "Chambre des représentants – Mustapha Mansouri (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0989",
+    "organization_id": "org_group_rni",
+    "role": "member",
+    "term_id": "term_9",
+    "start_date": "2011-12-19",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mmansouri-2011-2016",
+        "title": "Chambre des représentants – Mustapha Mansouri (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0989",
+    "organization_id": "org_committee_justice",
+    "role": "member",
+    "term_id": "term_9",
+    "start_date": "2011-12-19",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mmansouri-2011-2016",
+        "title": "Chambre des représentants – Mustapha Mansouri (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

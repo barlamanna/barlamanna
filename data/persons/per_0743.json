@@ -1,0 +1,26 @@
+{
+  "id": "per_0743",
+  "name": {
+    "ar": "يوسف ايت الحاج لحسن",
+    "fr": "Youssef Ait Lhaj Lahcen"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/214_new_1.jpg?itok=5BEMxY7j",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/yaitlhaj20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "yaitlhaj20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/yaitlhaj20162021",
+      "title": "Chambre des représentants – Youssef Ait Lhaj Lahcen (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

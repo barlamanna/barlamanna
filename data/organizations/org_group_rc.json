@@ -1,0 +1,16 @@
+{
+  "id": "org_group_rc",
+  "classification": "parliamentary_group",
+  "parent_id": "org_chamber",
+  "name": {
+    "ar": "الفريق التجمعي الدستوري",
+    "fr": "Groupe du Rassemblement constitutionnel"
+  },
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/%D8%AF%D9%84%D9%8A%D9%84-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8/2016-2021",
+      "title": "Chambre des représentants – Annuaire des parlementaires (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

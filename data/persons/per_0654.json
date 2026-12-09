@@ -1,0 +1,26 @@
+{
+  "id": "per_0654",
+  "name": {
+    "ar": "وفاء البقالي",
+    "fr": "Ouafae Bekkali"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/364_new_1.jpg?itok=SnHSf6vN",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/obekkali20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "obekkali20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/obekkali20162021",
+      "title": "Chambre des représentants – Ouafae Bekkali (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

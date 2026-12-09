@@ -1,0 +1,31 @@
+{
+  "id": "per_0677",
+  "name": {
+    "ar": "محمد الزهراوي",
+    "fr": "Mohamed Ezzahraoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/187_new_1.jpg?itok=kqZsm_N2",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mezzahraoui20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui20162021",
+      "title": "Chambre des représentants – Mohamed Ezzahraoui (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mezzahraoui-2011-2016",
+      "title": "Chambre des représentants – Mhamed Ezzahraoui (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

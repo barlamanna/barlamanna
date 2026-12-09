@@ -1,0 +1,26 @@
+{
+  "id": "per_0903",
+  "name": {
+    "ar": "حميد ابراهيمي",
+    "fr": "Hamid Ibrahimi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_219.jpg?itok=0QnaygPP",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hibrahimi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hibrahimi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hibrahimi-2011-2016",
+      "title": "Chambre des représentants – Hamid Ibrahimi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

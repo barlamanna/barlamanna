@@ -1,0 +1,26 @@
+{
+  "id": "per_0750",
+  "name": {
+    "ar": "فاطمة الزهراء برصات",
+    "fr": "Fatima Zahra Barassat"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/387_new_1.jpg?itok=5kM0UO0n",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fbarassat20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fbarassat20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fbarassat20162021",
+      "title": "Chambre des représentants – Fatima Zahra Barassat (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

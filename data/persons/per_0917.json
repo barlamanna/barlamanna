@@ -1,0 +1,26 @@
+{
+  "id": "per_0917",
+  "name": {
+    "ar": "الحسين اجعيدر",
+    "fr": "Elhoucine Jaayder"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_190.jpg?itok=yecsrpRb",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ejaayder-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ejaayder-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ejaayder-2011-2016",
+      "title": "Chambre des représentants – Elhoucine Jaayder (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0814",
+  "name": {
+    "ar": "فاطمة سعدي",
+    "fr": "Fatima Saadi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/308_new_1.jpg?itok=SWwwHdAU",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fsaadi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fsaadi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fsaadi20162021",
+      "title": "Chambre des représentants – Fatima Saadi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

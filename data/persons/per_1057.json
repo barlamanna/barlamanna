@@ -1,0 +1,26 @@
+{
+  "id": "per_1057",
+  "name": {
+    "ar": "سعيد خيرون",
+    "fr": "Said Khairoun"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_284.jpg?itok=t2j81FLr",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/skhairoun-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "skhairoun-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/skhairoun-2011-2016",
+      "title": "Chambre des représentants – Said Khairoun (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

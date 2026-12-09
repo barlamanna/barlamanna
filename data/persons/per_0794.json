@@ -1,0 +1,26 @@
+{
+  "id": "per_0794",
+  "name": {
+    "ar": "سليمان حوليش",
+    "fr": "Soulimane Houllich"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/36_new_2.jpg?itok=KV0MMgQO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/shoullich20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "shoullich20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/shoullich20162021",
+      "title": "Chambre des représentants – Soulimane Houllich (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

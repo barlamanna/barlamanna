@@ -1,0 +1,26 @@
+{
+  "id": "per_0667",
+  "name": {
+    "ar": "محمد الحفياني",
+    "fr": "Mohamed El Hafyani"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/128_new_1.jpg?itok=7k_xBr3b",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/melhafyani20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "melhafyani20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/melhafyani20162021",
+      "title": "Chambre des représentants – Mohamed El Hafyani (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0788",
+  "name": {
+    "ar": "يوسف حدهم",
+    "fr": "Youssef Hadhoum"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/67_new_2.jpg?itok=6X_tdpbk",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/yhadhoum20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "yhadhoum20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/yhadhoum20162021",
+      "title": "Chambre des représentants – Youssef Hadhoum (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

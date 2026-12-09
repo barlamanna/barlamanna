@@ -1,0 +1,26 @@
+{
+  "id": "per_1053",
+  "name": {
+    "ar": "بناصر حوباين",
+    "fr": "Bennacer Houbaine"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_217.jpg?itok=hRRpZ1jV",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bhoubaine-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bhoubaine-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bhoubaine-2011-2016",
+      "title": "Chambre des représentants – Bennacer Houbaine (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

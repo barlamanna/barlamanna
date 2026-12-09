@@ -1,0 +1,26 @@
+{
+  "id": "per_0950",
+  "name": {
+    "ar": "الشرقاوي الروداني",
+    "fr": "Cherkaoui Roudani"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_58.jpg?itok=2woN_CWf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/croudani-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "croudani-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/croudani-2011-2016",
+      "title": "Chambre des représentants – Cherkaoui Roudani (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

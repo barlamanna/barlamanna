@@ -1,0 +1,26 @@
+{
+  "id": "per_0716",
+  "name": {
+    "ar": "حياة المشفوع",
+    "fr": "Hayat El Machfou"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/319_new_1.jpg?itok=tmaGnv0j",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/helmachfou20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "helmachfou20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/helmachfou20162021",
+      "title": "Chambre des représentants – Hayat El Machfou (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_1009",
+  "name": {
+    "ar": "بشرى برجال",
+    "fr": "Bouchra Barrijal"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-134-1446110706.jpg?itok=0PY2oQCn",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bbarrijal-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bbarrijal-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bbarrijal-2011-2016",
+      "title": "Chambre des représentants – Bouchra Barrijal (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

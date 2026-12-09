@@ -1,0 +1,26 @@
+{
+  "id": "per_0817",
+  "name": {
+    "ar": "مصطفى سلامة",
+    "fr": "Mustapha Salama"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2281-1528365238.jpg?itok=4xOyhGQm",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mustapha-salama20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mustapha-salama20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mustapha-salama20162021",
+      "title": "Chambre des représentants – Mustapha Salama (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

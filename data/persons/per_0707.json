@@ -1,0 +1,31 @@
+{
+  "id": "per_0707",
+  "name": {
+    "ar": "رشيد القبيل",
+    "fr": "Rachid El Kabil"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/169_new_1.jpg?itok=iL1SG-Au",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/relkabil20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "relkabil20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/relkabil20162021",
+      "title": "Chambre des représentants – Rachid El Kabil (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/relkabil-2011-2016",
+      "title": "Chambre des représentants – Rachid El Kabil (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

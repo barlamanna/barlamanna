@@ -1,0 +1,26 @@
+{
+  "id": "per_0778",
+  "name": {
+    "ar": "حياة بوفراشن",
+    "fr": "Hayat Bouffarrachen"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1295-1554721116.png?itok=g2QNPshU",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hbouffarrachen20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hbouffarrachen20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hbouffarrachen20162021",
+      "title": "Chambre des représentants – Hayat Bouffarrachen (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

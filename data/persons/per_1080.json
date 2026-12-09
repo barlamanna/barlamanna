@@ -1,0 +1,26 @@
+{
+  "id": "per_1080",
+  "name": {
+    "ar": "محمد صبحي",
+    "fr": "Mohamed Sabhi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_358.jpg?itok=kzH4MrXc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/msabhi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "msabhi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/msabhi-2011-2016",
+      "title": "Chambre des représentants – Mohamed Sabhi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

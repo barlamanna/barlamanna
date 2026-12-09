@@ -1,0 +1,26 @@
+{
+  "id": "per_0924",
+  "name": {
+    "ar": "رحمة اطريطاح",
+    "fr": "Rahma Tritah"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_39.jpg?itok=E6yXOsXT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rtritah-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rtritah-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rtritah-2011-2016",
+      "title": "Chambre des représentants – Rahma Tritah (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

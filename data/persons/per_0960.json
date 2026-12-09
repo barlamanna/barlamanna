@@ -1,0 +1,21 @@
+{
+  "id": "per_0960",
+  "name": {
+    "ar": "زكرياء الشتوي",
+    "fr": "Zakaria Chatoui"
+  },
+  "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "zkrya-alshtwy-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/zkrya-alshtwy-2011-2016",
+      "title": "Chambre des représentants – Zakaria Chatoui (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

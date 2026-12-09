@@ -1,0 +1,26 @@
+{
+  "id": "per_0711",
+  "name": {
+    "ar": "صالح المالوكي",
+    "fr": "Salah Elmalouki"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/264_new_1.jpg?itok=1MV03eLo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/selmalouki20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "selmalouki20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/selmalouki20162021",
+      "title": "Chambre des représentants – Salah Elmalouki (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

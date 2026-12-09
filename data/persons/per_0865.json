@@ -1,0 +1,26 @@
+{
+  "id": "per_0865",
+  "name": {
+    "ar": "محمد لشكر",
+    "fr": "Mohamed Lachgar"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/271_new_1.jpg?itok=vutUsGIK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mlachgar20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mlachgar20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mlachgar20162021",
+      "title": "Chambre des représentants – Mohamed Lachgar (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

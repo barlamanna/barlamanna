@@ -1,0 +1,26 @@
+{
+  "id": "per_0801",
+  "name": {
+    "ar": "محمد الامين ديدى",
+    "fr": "Mohammed El Amine Daiedda"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/302_new_1.jpg?itok=Nyg6SCD4",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mdaiedda20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mdaiedda20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mdaiedda20162021",
+      "title": "Chambre des représentants – Mohammed El Amine Daiedda (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

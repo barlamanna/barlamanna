@@ -1,0 +1,26 @@
+{
+  "id": "per_0888",
+  "name": {
+    "ar": "الشيخ ميارة",
+    "fr": "Mayara Cheikh"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/382_new_1.jpg?itok=kGfpFWZP",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/cmayara20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "cmayara20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/cmayara20162021",
+      "title": "Chambre des représentants – Mayara Cheikh (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

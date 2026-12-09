@@ -1,0 +1,26 @@
+{
+  "id": "per_0998",
+  "name": {
+    "ar": "الحسن امروش",
+    "fr": "Lahcen Amrouch"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_266.jpg?itok=OeMgQCAf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lamrouch-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lamrouch-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lamrouch-2011-2016",
+      "title": "Chambre des représentants – Lahcen Amrouch (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

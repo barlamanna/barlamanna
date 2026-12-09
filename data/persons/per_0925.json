@@ -1,0 +1,26 @@
+{
+  "id": "per_0925",
+  "name": {
+    "ar": "عبد العزيز افتاتي",
+    "fr": "Abdelaaziz Aftati"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_105.jpg?itok=SXK1vtxW",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aaftati-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aaftati-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aaftati-2011-2016",
+      "title": "Chambre des représentants – Abdelaaziz Aftati (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

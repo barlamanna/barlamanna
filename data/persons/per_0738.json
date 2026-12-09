@@ -1,0 +1,26 @@
+{
+  "id": "per_0738",
+  "name": {
+    "ar": "فاطمة اهل تكرور",
+    "fr": "Fatima Ahl-Takrour"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/334_new_1.jpg?itok=nHg28TuY",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fahltakrour20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fahltakrour20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fahltakrour20162021",
+      "title": "Chambre des représentants – Fatima Ahl-Takrour (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

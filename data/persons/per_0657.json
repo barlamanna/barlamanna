@@ -1,0 +1,26 @@
+{
+  "id": "per_0657",
+  "name": {
+    "ar": "مصطفى البكوري",
+    "fr": "Mustapha El Bakkouri"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/401_new_1.jpg?itok=TKDRuV0z",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/melbakkouri20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "melbakkouri20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/melbakkouri20162021",
+      "title": "Chambre des représentants – Mustapha El Bakkouri (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

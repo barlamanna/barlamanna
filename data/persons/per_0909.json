@@ -1,0 +1,26 @@
+{
+  "id": "per_0909",
+  "name": {
+    "ar": "نعيمة ابن يحيي",
+    "fr": "Naima Benyahia"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_29.jpg?itok=zogNZ02Z",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nbenyahia-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nbenyahia-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nbenyahia-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Naima Benyahia (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

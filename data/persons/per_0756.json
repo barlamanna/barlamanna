@@ -1,0 +1,26 @@
+{
+  "id": "per_0756",
+  "name": {
+    "ar": "عمر بلافريج",
+    "fr": "Omar Balafrej"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/93_new_1.jpg?itok=BOvyT7O5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/obalafrej20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "obalafrej20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/obalafrej20162021",
+      "title": "Chambre des représentants – Omar Balafrej (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

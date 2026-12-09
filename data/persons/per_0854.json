@@ -1,0 +1,26 @@
+{
+  "id": "per_0854",
+  "name": {
+    "ar": "تورية فراج",
+    "fr": "Touriya Faraj"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/315_new_1.jpg?itok=RAhzY-L7",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/tfaraj20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "tfaraj20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/tfaraj20162021",
+      "title": "Chambre des représentants – Touriya Faraj (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

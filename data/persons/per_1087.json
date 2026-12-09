@@ -1,0 +1,26 @@
+{
+  "id": "per_1087",
+  "name": {
+    "ar": "عبد العالي عبد المولى",
+    "fr": "Abdelali Abdelmoula"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_202.jpg?itok=GTG7O30U",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aabdelmoula-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aabdelmoula-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aabdelmoula-2011-2016",
+      "title": "Chambre des représentants – Abdelali Abdelmoula (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

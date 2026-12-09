@@ -1,0 +1,26 @@
+{
+  "id": "per_0836",
+  "name": {
+    "ar": "محمد عبد الحق",
+    "fr": "M'hamed Abdelhak"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1463-1494416213.jpg?itok=cw-jSLDB",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mabdelhak20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mabdelhak20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mabdelhak20162021",
+      "title": "Chambre des représentants – M'hamed Abdelhak (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

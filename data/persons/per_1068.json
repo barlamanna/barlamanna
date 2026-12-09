@@ -1,0 +1,26 @@
+{
+  "id": "per_1068",
+  "name": {
+    "ar": "مينة زنيبر",
+    "fr": "Mina Zniber"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture.jpg?itok=-p4x8Yhl",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mzniber-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mzniber-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mzniber-2011-2016",
+      "title": "Chambre des représentants – Mina Zniber (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

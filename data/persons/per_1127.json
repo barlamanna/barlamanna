@@ -1,0 +1,26 @@
+{
+  "id": "per_1127",
+  "name": {
+    "ar": "بوشعيب نبيه",
+    "fr": "Bouchaib Nabih"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-731-1423678969.jpg?itok=HwzI3HXw",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nbouchaib-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nbouchaib-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nbouchaib-2011-2016",
+      "title": "Chambre des représentants – Bouchaib Nabih (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

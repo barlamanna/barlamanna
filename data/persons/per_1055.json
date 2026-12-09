@@ -1,0 +1,26 @@
+{
+  "id": "per_1055",
+  "name": {
+    "ar": "وبناصر خرموشي",
+    "fr": "Benacer Kharmouchi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-448-1460370540.jpg?itok=_04NAaPL",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/okharmouchi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "okharmouchi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/okharmouchi-2011-2016",
+      "title": "Chambre des représentants – Benacer Kharmouchi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

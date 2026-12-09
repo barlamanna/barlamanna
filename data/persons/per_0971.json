@@ -1,0 +1,26 @@
+{
+  "id": "per_0971",
+  "name": {
+    "ar": "نادية العلوي",
+    "fr": "Nadia Aloui"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_53.jpg?itok=nxh0-ucm",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/naloui-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "naloui-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/naloui-2011-2016",
+      "title": "Chambre des représentants – Nadia Aloui (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

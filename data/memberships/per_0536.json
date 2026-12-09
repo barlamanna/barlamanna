@@ -4,6 +4,70 @@
     "organization_id": "org_chamber",
     "role": "member",
     "area_id": "area_circ_zagora",
+    "term_id": "term_9",
+    "start_date": "2011-11-25",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mamiri-2011-2016",
+        "title": "Chambre des représentants – Mimoune Amiri (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0536",
+    "organization_id": "org_party_istiqlal",
+    "role": "member",
+    "start_date": "2011-11-25",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mamiri-2011-2016",
+        "title": "Chambre des représentants – Mimoune Amiri (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0536",
+    "organization_id": "org_group_istiqlal",
+    "role": "member",
+    "term_id": "term_9",
+    "start_date": "2011-12-19",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mamiri-2011-2016",
+        "title": "Chambre des représentants – Mimoune Amiri (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0536",
+    "organization_id": "org_committee_secteurs_productifs",
+    "role": "member",
+    "term_id": "term_9",
+    "start_date": "2011-12-19",
+    "end_date": "2016-10-06",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mamiri-2011-2016",
+        "title": "Chambre des représentants – Mimoune Amiri (2011-2016)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0536",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_zagora",
     "term_id": "term_11",
     "start_date": "2021-09-08",
     "end_date": "2026-09-22",

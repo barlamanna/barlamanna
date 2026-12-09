@@ -1,0 +1,26 @@
+{
+  "id": "per_1103",
+  "name": {
+    "ar": "حدو قسو",
+    "fr": "Haddou Kassou"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-459-1447157132.png?itok=JD8T0w6v",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/shaghr-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "shaghr-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/shaghr-2011-2016",
+      "title": "Chambre des représentants – Haddou Kassou (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

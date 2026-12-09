@@ -1,0 +1,26 @@
+{
+  "id": "per_0642",
+  "name": {
+    "ar": "محمد اجبيل",
+    "fr": "Mohamed Jbil"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/179_new_0.jpg?itok=csLYm3q4",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mjbil20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mjbil20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mjbil20162021",
+      "title": "Chambre des représentants – Mohamed Jbil (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

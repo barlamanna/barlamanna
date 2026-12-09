@@ -1,0 +1,26 @@
+{
+  "id": "per_1089",
+  "name": {
+    "ar": "عرفات عتمون",
+    "fr": "Arafat Atmoun"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_178.jpg?itok=1D-_bbS5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aarafat-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aarafat-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aarafat-2011-2016",
+      "title": "Chambre des représentants – Arafat Atmoun (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

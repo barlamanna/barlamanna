@@ -1,0 +1,26 @@
+{
+  "id": "per_0997",
+  "name": {
+    "ar": "لبنى امحير",
+    "fr": "Loubna Amhair"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_70.jpg?itok=E6oso421",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lamhair-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lamhair-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lamhair-2011-2016",
+      "title": "Chambre des représentants – Loubna Amhair (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

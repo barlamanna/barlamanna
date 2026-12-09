@@ -1,0 +1,26 @@
+{
+  "id": "per_0696",
+  "name": {
+    "ar": "محمد الطويل",
+    "fr": "Mohamed Touil"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/373_new_1.jpg?itok=YGHlF55m",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mtouil20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mtouil20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mtouil20162021",
+      "title": "Chambre des représentants – Mohamed Touil (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

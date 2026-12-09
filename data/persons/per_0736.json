@@ -1,0 +1,26 @@
+{
+  "id": "per_0736",
+  "name": {
+    "ar": "السعيد امسكان",
+    "fr": "Essaid Ameskane"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/252_new_1.jpg?itok=9Ta2fbje",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/eameskane-20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "eameskane-20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/eameskane-20162021",
+      "title": "Chambre des représentants – Essaid Ameskane (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

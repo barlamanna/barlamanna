@@ -1,0 +1,26 @@
+{
+  "id": "per_1086",
+  "name": {
+    "ar": "مهدي عباد",
+    "fr": "Mehdi Abbad"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_47.jpg?itok=sITdIrJ8",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mabbad-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mabbad-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mabbad-2011-2016",
+      "title": "Chambre des représentants – Mehdi Abbad (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

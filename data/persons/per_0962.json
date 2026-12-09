@@ -1,0 +1,26 @@
+{
+  "id": "per_0962",
+  "name": {
+    "ar": "نزهة الصقلي",
+    "fr": "Nouzha Skalli"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_85.jpg?itok=DJ6u6OG_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nskalli-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nskalli-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nskalli-2011-2016",
+      "title": "Chambre des représentants – Nouzha Skalli (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

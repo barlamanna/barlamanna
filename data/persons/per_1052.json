@@ -1,0 +1,26 @@
+{
+  "id": "per_1052",
+  "name": {
+    "ar": "محمد حنين",
+    "fr": "Mohamed Hanine"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_201.jpg?itok=uF7MnrpO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mohamedhanine-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mohamedhanine-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mohamedhanine-2011-2016",
+      "title": "Chambre des représentants – Mohamed Hanine (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

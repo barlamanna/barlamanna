@@ -1,0 +1,26 @@
+{
+  "id": "per_0881",
+  "name": {
+    "ar": "عبدالجليل مسكين",
+    "fr": "Abdeljalil Meskine"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/275_new_1.jpg?itok=ZeGL78U8",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ameskine20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ameskine20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ameskine20162021",
+      "title": "Chambre des représentants – Abdeljalil Meskine (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

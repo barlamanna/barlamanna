@@ -1,0 +1,66 @@
+[
+  {
+    "person_id": "per_0867",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_skhirate_temara",
+    "term_id": "term_10",
+    "start_date": "2016-10-07",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/alayad20162021",
+        "title": "Chambre des représentants – Abdelaziz Layad (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0867",
+    "organization_id": "org_party_pjd",
+    "role": "member",
+    "start_date": "2016-10-07",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/alayad20162021",
+        "title": "Chambre des représentants – Abdelaziz Layad (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0867",
+    "organization_id": "org_group_pjd",
+    "role": "member",
+    "term_id": "term_10",
+    "start_date": "2016-10-14",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/alayad20162021",
+        "title": "Chambre des représentants – Abdelaziz Layad (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0867",
+    "organization_id": "org_committee_infrastructures",
+    "role": "member",
+    "term_id": "term_10",
+    "start_date": "2016-10-14",
+    "end_date": "2021-09-07",
+    "end_reason": "term_end",
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/alayad20162021",
+        "title": "Chambre des représentants – Abdelaziz Layad (2016-2021)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+]

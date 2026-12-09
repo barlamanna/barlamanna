@@ -1,0 +1,26 @@
+{
+  "id": "per_0904",
+  "name": {
+    "ar": "عبد الله ابرني",
+    "fr": "Abdallah Aberni"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_258.jpg?itok=YOEpDGIs",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aaberni-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aaberni-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aaberni-2011-2016",
+      "title": "Chambre des représentants – Abdallah Aberni (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

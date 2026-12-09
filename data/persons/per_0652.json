@@ -1,0 +1,26 @@
+{
+  "id": "per_0652",
+  "name": {
+    "ar": "سيدي حسن البحراوي",
+    "fr": "Sidihassan El Bahraoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/112_new_1.jpg?itok=15KtEGA6",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/helbahraoui20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "helbahraoui20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/helbahraoui20162021",
+      "title": "Chambre des représentants – Sidihassan El Bahraoui (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

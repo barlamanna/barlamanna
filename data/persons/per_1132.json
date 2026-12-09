@@ -1,0 +1,26 @@
+{
+  "id": "per_1132",
+  "name": {
+    "ar": "عبد الله وكاك",
+    "fr": "Abdellah Ouekkak"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_275.jpg?itok=fkVGAXaI",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aouekkak-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aouekkak-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aouekkak-2011-2016",
+      "title": "Chambre des représentants – Abdellah Ouekkak (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

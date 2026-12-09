@@ -1,0 +1,31 @@
+{
+  "id": "per_0645",
+  "name": {
+    "ar": "محمد ادعمار",
+    "fr": "Mohamed Id Aomar"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/8_new_2.jpg?itok=8b2RmudA",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/midaomar20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "midaomar20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/midaomar20162021",
+      "title": "Chambre des représentants – Mohamed Id Aomar (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/midaomar-2011-2016",
+      "title": "Chambre des représentants – Mohamed Idaomar (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

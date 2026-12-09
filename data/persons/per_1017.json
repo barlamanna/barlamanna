@@ -1,0 +1,26 @@
+{
+  "id": "per_1017",
+  "name": {
+    "ar": "عبد الله بنحمو",
+    "fr": "Abdellah Benhammou"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_145.jpg?itok=yYjdxk0N",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abenhammou-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abenhammou-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abenhammou-2011-2016",
+      "title": "Chambre des représentants – Abdellah Benhammou (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

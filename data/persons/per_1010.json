@@ -1,0 +1,26 @@
+{
+  "id": "per_1010",
+  "name": {
+    "ar": "عبد السلام بلاجي",
+    "fr": "Abdeslam Ballaji"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_149.jpg?itok=RsfJQiFC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aballaji-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aballaji-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aballaji-2011-2016",
+      "title": "Chambre des représentants – Abdeslam Ballaji (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

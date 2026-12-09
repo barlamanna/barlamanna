@@ -1,0 +1,26 @@
+{
+  "id": "per_1094",
+  "name": {
+    "ar": "كريم غلاب",
+    "fr": "Karim Ghellab"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_117.jpg?itok=pSxRUrtU",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kghellab-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kghellab-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kghellab-2011-2016",
+      "title": "Chambre des représentants – Karim Ghellab (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

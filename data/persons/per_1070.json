@@ -1,0 +1,26 @@
+{
+  "id": "per_1070",
+  "name": {
+    "ar": "محمد سالم البيهي",
+    "fr": "Mohamed Salem El Baihi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_187.jpg?itok=RSMK0Y9J",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/melbaihi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "melbaihi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/melbaihi-2011-2016",
+      "title": "Chambre des représentants – Mohamed Salem El Baihi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

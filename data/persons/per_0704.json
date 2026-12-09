@@ -1,0 +1,26 @@
+{
+  "id": "per_0704",
+  "name": {
+    "ar": "كمال العمري",
+    "fr": "Kamal El-Omary"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/394_new_1.jpg?itok=p29DcjFJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kelomary20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kelomary20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kelomary20162021",
+      "title": "Chambre des représentants – Kamal El-Omary (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

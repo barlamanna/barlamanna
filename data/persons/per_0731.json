@@ -1,0 +1,26 @@
+{
+  "id": "per_0731",
+  "name": {
+    "ar": "نزهة اليزيدي",
+    "fr": "Nazha Elyazidi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/331_new_1.jpg?itok=o2YnsOkW",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nelyazidi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nelyazidi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nelyazidi20162021",
+      "title": "Chambre des représentants – Nazha Elyazidi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

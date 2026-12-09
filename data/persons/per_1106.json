@@ -1,0 +1,26 @@
+{
+  "id": "per_1106",
+  "name": {
+    "ar": "علي كبيري",
+    "fr": "Ali Kebiri"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_403.jpg?itok=TyI8hE3c",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/akebiri-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "akebiri-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/akebiri-2011-2016",
+      "title": "Chambre des représentants – Ali Kebiri (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

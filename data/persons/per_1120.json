@@ -1,0 +1,26 @@
+{
+  "id": "per_1120",
+  "name": {
+    "ar": "جليلة مرسلي",
+    "fr": "Jalila Morsli"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-100-1426159693.jpg?itok=OFqPZqr2",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/jmorsli-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "jmorsli-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/jmorsli-2011-2016",
+      "title": "Chambre des représentants – Jalila Morsli (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_1099",
+  "name": {
+    "ar": "حكيمة فصلي",
+    "fr": "Hakima Fasly"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_3.jpg?itok=5vLaTTBn",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hfasly-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hfasly-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hfasly-2011-2016",
+      "title": "Chambre des représentants – Hakima Fasly (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

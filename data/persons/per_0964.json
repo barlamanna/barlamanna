@@ -1,0 +1,26 @@
+{
+  "id": "per_0964",
+  "name": {
+    "ar": "فاطمة الضعيف",
+    "fr": "Fatima Daaif"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_71.jpg?itok=RUWuH_QQ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fdaaif-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fdaaif-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fdaaif-2011-2016",
+      "title": "Chambre des représentants – Fatima Daaif (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

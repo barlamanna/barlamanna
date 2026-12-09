@@ -1,0 +1,26 @@
+{
+  "id": "per_0799",
+  "name": {
+    "ar": "ياسين دغو",
+    "fr": "Yassine Darhou"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/42_new_2.jpg?itok=lM85TmYY",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ydarhou20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ydarhou20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ydarhou20162021",
+      "title": "Chambre des représentants – Yassine Darhou (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

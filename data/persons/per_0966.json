@@ -1,0 +1,26 @@
+{
+  "id": "per_0966",
+  "name": {
+    "ar": "رشيدة الطاهري",
+    "fr": "Rachida Tahri"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_83.jpg?itok=i9kPB1Y5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rtahri-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rtahri-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rtahri-2011-2016",
+      "title": "Chambre des représentants – Rachida Tahri (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

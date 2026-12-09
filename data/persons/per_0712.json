@@ -1,0 +1,26 @@
+{
+  "id": "per_0712",
+  "name": {
+    "ar": "نوال المتوكل",
+    "fr": "Nawal El Moutawakel"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/360_new_1.jpg?itok=Qn6mdrek",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nelmoutawakel20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nelmoutawakel20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nelmoutawakel20162021",
+      "title": "Chambre des représentants – Nawal El Moutawakel (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

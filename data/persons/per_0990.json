@@ -1,0 +1,26 @@
+{
+  "id": "per_0990",
+  "name": {
+    "ar": "عبد الحق الناجي",
+    "fr": "Abdelhak Ennaji"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_251.jpg?itok=Z1Vz-Sxd",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aennaji-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aennaji-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aennaji-2011-2016",
+      "title": "Chambre des représentants – Abdelhak Ennaji (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

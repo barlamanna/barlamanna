@@ -1,0 +1,26 @@
+{
+  "id": "per_0733",
+  "name": {
+    "ar": "عبد السلام اليوسفي",
+    "fr": "Abdeslam El Yousofi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/402_new_1.jpg?itok=onomfZ_U",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelyousofi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelyousofi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelyousofi20162021",
+      "title": "Chambre des représentants – Abdeslam El Yousofi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

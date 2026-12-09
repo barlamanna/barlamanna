@@ -1,0 +1,26 @@
+{
+  "id": "per_0978",
+  "name": {
+    "ar": "عبد الخالق القروطي",
+    "fr": "Abdelkhalak Quarrouti"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_227.jpg?itok=9KseEK7h",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aquarrouti-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aquarrouti-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aquarrouti-2011-2016",
+      "title": "Chambre des représentants – Abdelkhalak Quarrouti (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

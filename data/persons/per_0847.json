@@ -1,0 +1,26 @@
+{
+  "id": "per_0847",
+  "name": {
+    "ar": "ردوان غانم",
+    "fr": "Redouane Ghanem"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/257_new_1.jpg?itok=GM8-HMkE",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rghanem20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rghanem20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rghanem20162021",
+      "title": "Chambre des représentants – Redouane Ghanem (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

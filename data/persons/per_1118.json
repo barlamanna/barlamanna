@@ -1,0 +1,26 @@
+{
+  "id": "per_1118",
+  "name": {
+    "ar": "منصور لمباركي",
+    "fr": "Mansour Lambarki"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_34.jpg?itok=I8HocXqa",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mlambarki-2011-2016-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mlambarki-2011-2016-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mlambarki-2011-2016-2011-2016",
+      "title": "Chambre des représentants – Mansour Lambarki (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

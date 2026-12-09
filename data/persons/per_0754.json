@@ -1,0 +1,31 @@
+{
+  "id": "per_0754",
+  "name": {
+    "ar": "سعيد بعزيز",
+    "fr": "said Baaziz"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2271-1598570818.jpg?itok=jVeLY5qf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sbaaziz20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sbaaziz20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sbaaziz20162021",
+      "title": "Chambre des représentants – said Baaziz (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sbaaziz-2011-2016",
+      "title": "Chambre des représentants – Said Baaziz (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

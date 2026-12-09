@@ -1,0 +1,26 @@
+{
+  "id": "per_0932",
+  "name": {
+    "ar": "نور الدين البركاني",
+    "fr": "Nour-eddine El Barkani"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_91.jpg?itok=EdwVam28",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nelbarkani-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nelbarkani-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nelbarkani-2011-2016",
+      "title": "Chambre des représentants – Nour-eddine El Barkani (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

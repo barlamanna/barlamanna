@@ -1,0 +1,26 @@
+{
+  "id": "per_0688",
+  "name": {
+    "ar": "السعيد الصادق",
+    "fr": "Said Es-Sadek"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/254_new_1.jpg?itok=3d2AXW4r",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sessadek20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sessadek20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sessadek20162021",
+      "title": "Chambre des représentants – Said Es-Sadek (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

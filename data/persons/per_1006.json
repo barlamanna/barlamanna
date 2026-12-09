@@ -1,0 +1,26 @@
+{
+  "id": "per_1006",
+  "name": {
+    "ar": "احمد ايتونة",
+    "fr": "Ahmed Aitouna"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_300.jpg?itok=tgl_uGDo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aaitouna-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aaitouna-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aaitouna-2011-2016",
+      "title": "Chambre des représentants – Ahmed Aitouna (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

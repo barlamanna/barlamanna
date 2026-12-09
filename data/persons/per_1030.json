@@ -1,0 +1,26 @@
+{
+  "id": "per_1030",
+  "name": {
+    "ar": "نعيمة بوشارب",
+    "fr": "Naima Boucharab"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_84.jpg?itok=X92XFAQb",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nboucharab-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nboucharab-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nboucharab-2011-2016",
+      "title": "Chambre des représentants – Naima Boucharab (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

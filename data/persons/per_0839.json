@@ -1,0 +1,26 @@
+{
+  "id": "per_0839",
+  "name": {
+    "ar": "حسن عديلي",
+    "fr": "Hassan Aadili"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/244_new_1.jpg?itok=pP4yJR_y",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/haadili20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "haadili20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/haadili20162021",
+      "title": "Chambre des représentants – Hassan Aadili (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

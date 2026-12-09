@@ -1,0 +1,26 @@
+{
+  "id": "per_0811",
+  "name": {
+    "ar": "نعيمة زيدان",
+    "fr": "Naima Zidane"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/362_new_1.jpg?itok=D6Ith_M_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nzidane20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nzidane20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nzidane20162021",
+      "title": "Chambre des représentants – Naima Zidane (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

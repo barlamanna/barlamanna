@@ -1,0 +1,26 @@
+{
+  "id": "per_0949",
+  "name": {
+    "ar": "رقية الرميد",
+    "fr": "Rkia Ramid"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_11.jpg?itok=_5m_ydkO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rramid-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rramid-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rramid-2011-2016",
+      "title": "Chambre des représentants – Rkia Ramid (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

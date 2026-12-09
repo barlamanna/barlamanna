@@ -1,0 +1,31 @@
+{
+  "id": "per_0802",
+  "name": {
+    "ar": "موح رجدالي",
+    "fr": "Moh Rejdali"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/105_new_1.jpg?itok=DTCGqPrH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mrejdali20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mrejdali20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mrejdali20162021",
+      "title": "Chambre des représentants – Moh Rejdali (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mrejdali-2011-2016",
+      "title": "Chambre des représentants – Moh Rejdali (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

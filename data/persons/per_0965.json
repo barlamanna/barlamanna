@@ -1,0 +1,26 @@
+{
+  "id": "per_0965",
+  "name": {
+    "ar": "اليزيد الطاغي",
+    "fr": "El Yazid Taghi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_299.jpg?itok=dDViyk_I",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/etaghi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "etaghi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/etaghi-2011-2016",
+      "title": "Chambre des représentants – El Yazid Taghi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

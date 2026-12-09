@@ -1,0 +1,26 @@
+{
+  "id": "per_0858",
+  "name": {
+    "ar": "نور الدين قربال",
+    "fr": "Noureddine Karbal"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1465-1494416327.jpg?itok=WHUQ-BGu",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nkarbal20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nkarbal20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nkarbal20162021",
+      "title": "Chambre des représentants – Noureddine Karbal (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

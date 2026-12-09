@@ -1,0 +1,26 @@
+{
+  "id": "per_0941",
+  "name": {
+    "ar": "محمد الحجوجي",
+    "fr": "Mohamed Hajjouji"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_307.jpg?itok=ma47dNmL",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mhajjouji-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mhajjouji-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mhajjouji-2011-2016",
+      "title": "Chambre des représentants – Mohamed Hajjouji (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

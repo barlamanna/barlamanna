@@ -1,0 +1,26 @@
+{
+  "id": "per_1014",
+  "name": {
+    "ar": "السعدية بن العساوية",
+    "fr": "Saadia Ben El Aissaouya"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-186-1436963372.jpg?itok=fET4rkIo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sbenalissouya-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sbenalissouya-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sbenalissouya-2011-2016",
+      "title": "Chambre des représentants – Saadia Ben El Aissaouya (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_1076",
+  "name": {
+    "ar": "احمد رضى شامي",
+    "fr": "Ahmed Reda Chami"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_321.jpg?itok=I0P2MTac",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/achami-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "achami-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/achami-2011-2016",
+      "title": "Chambre des représentants – Ahmed Reda Chami (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

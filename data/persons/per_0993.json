@@ -1,0 +1,26 @@
+{
+  "id": "per_0993",
+  "name": {
+    "ar": "نزهة الوفي",
+    "fr": "Nezha El Ouafi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_1.jpg?itok=hgw6cJ2h",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nelouafi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nelouafi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nelouafi-2011-2016",
+      "title": "Chambre des représentants – Nezha El Ouafi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

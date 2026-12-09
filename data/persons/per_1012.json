@@ -1,0 +1,26 @@
+{
+  "id": "per_1012",
+  "name": {
+    "ar": "سمير بلفقيه",
+    "fr": "Samir Belfkih"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_408.jpg?itok=5xAt1k50",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sbelfkih-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sbelfkih-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sbelfkih-2011-2016",
+      "title": "Chambre des représentants – Samir Belfkih (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

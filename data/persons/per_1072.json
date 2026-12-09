@@ -1,0 +1,26 @@
+{
+  "id": "per_1072",
+  "name": {
+    "ar": "مولاي رشيد سليماني",
+    "fr": "Moulay Rachid Slimani"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_391.jpg?itok=uYtVGTO8",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rslimani-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rslimani-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rslimani-2011-2016",
+      "title": "Chambre des représentants – Moulay Rachid Slimani (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

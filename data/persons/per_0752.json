@@ -1,0 +1,31 @@
+{
+  "id": "per_0752",
+  "name": {
+    "ar": "عبد اللطيف بروحو",
+    "fr": "Abdellatif Berroho"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/406_new_1.jpg?itok=sN3ObI1M",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aberroho20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aberroho20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aberroho20162021",
+      "title": "Chambre des représentants – Abdellatif Berroho (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aberroho-2011-2016",
+      "title": "Chambre des représentants – Abdellatif Berroho (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0660",
+  "name": {
+    "ar": "احمد التومي",
+    "fr": "Ahmed Toumi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/229_new_1.jpg?itok=tnA9L3iw",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/atoumi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "atoumi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/atoumi20162021",
+      "title": "Chambre des représentants – Ahmed Toumi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

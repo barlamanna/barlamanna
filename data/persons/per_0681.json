@@ -1,0 +1,26 @@
+{
+  "id": "per_0681",
+  "name": {
+    "ar": "محمد السطيع",
+    "fr": "Essati Mohammed"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2470-1614086646.jpg?itok=AZot8973",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/messati2016202120162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "messati2016202120162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/messati2016202120162021",
+      "title": "Chambre des représentants – Essati Mohammed (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_0689",
+  "name": {
+    "ar": "محمد الصديق",
+    "fr": "Seddik Mohammed"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-2263-1513943819.jpg?itok=WT354O6C",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mseddik20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mseddik20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mseddik20162021",
+      "title": "Chambre des représentants – Seddik Mohammed (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

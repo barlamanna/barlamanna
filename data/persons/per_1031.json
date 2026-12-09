@@ -1,0 +1,26 @@
+{
+  "id": "per_1031",
+  "name": {
+    "ar": "صباح بوشام",
+    "fr": "Sabah Boucham"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_4.jpg?itok=g6FMzZrd",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sboucham-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sboucham-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sboucham-2011-2016",
+      "title": "Chambre des représentants – Sabah Boucham (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

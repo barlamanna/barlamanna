@@ -1,0 +1,26 @@
+{
+  "id": "per_1005",
+  "name": {
+    "ar": "عبد الله ايت شعيب",
+    "fr": "Abdellah Ait Chaib"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_281.jpg?itok=gnrxUCBM",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/achaib-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "achaib-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/achaib-2011-2016",
+      "title": "Chambre des représentants – Abdellah Ait Chaib (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

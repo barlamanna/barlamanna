@@ -1,0 +1,26 @@
+{
+  "id": "per_0947",
+  "name": {
+    "ar": "إدريس الرضواني",
+    "fr": "Driss Redouani"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-807-1426763604.jpg?itok=cgX6CQ2b",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/dredouani-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "dredouani-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dredouani-2011-2016",
+      "title": "Chambre des représentants – Driss Redouani (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

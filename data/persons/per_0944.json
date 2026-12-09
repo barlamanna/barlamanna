@@ -1,0 +1,26 @@
+{
+  "id": "per_0944",
+  "name": {
+    "ar": "ارقية الدرهم",
+    "fr": "Rquiya Eddarhem"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_62.jpg?itok=HZJIYtKN",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/reddarhem-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "reddarhem-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/reddarhem-2011-2016",
+      "title": "Chambre des représentants – Rquiya Eddarhem (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

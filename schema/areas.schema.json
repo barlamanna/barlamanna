@@ -23,7 +23,8 @@
           "province",
           "prefecture",
           "constituency_local",
-          "constituency_regional"
+          "constituency_regional",
+          "constituency_national"
         ]
       },
       "name": {
@@ -122,6 +123,44 @@
               }
             }
           ]
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "type": {
+              "const": "constituency_national"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "seats"
+          ],
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "parent_id"
+                ]
+              },
+              {
+                "required": [
+                  "covers"
+                ]
+              },
+              {
+                "required": [
+                  "part_of"
+                ]
+              },
+              {
+                "required": [
+                  "territory"
+                ]
+              }
+            ]
+          }
         }
       },
       {

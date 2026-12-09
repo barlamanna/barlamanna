@@ -1,0 +1,26 @@
+{
+  "id": "per_0967",
+  "name": {
+    "ar": "عبد العزيز العبودي",
+    "fr": "Abdelaziz Laaboudi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_232.jpg?itok=iAL-zWwE",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/alaaboudi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "alaaboudi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/alaaboudi-2011-2016",
+      "title": "Chambre des représentants – Abdelaziz Laaboudi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

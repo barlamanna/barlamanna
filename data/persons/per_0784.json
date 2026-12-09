@@ -1,0 +1,26 @@
+{
+  "id": "per_0784",
+  "name": {
+    "ar": "ادريس جدي",
+    "fr": "Driss Jeddi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/46_new_2.jpg?itok=ZXpZ7qS2",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/djeddi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "djeddi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/djeddi20162021",
+      "title": "Chambre des représentants – Driss Jeddi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

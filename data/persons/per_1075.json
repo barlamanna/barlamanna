@@ -1,0 +1,26 @@
+{
+  "id": "per_1075",
+  "name": {
+    "ar": "سعيدة شاكر مطالسي",
+    "fr": "Saida Chaker Metalssi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_304.jpg?itok=nv8XEd5E",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/schaker-metalssi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "schaker-metalssi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/schaker-metalssi-2011-2016",
+      "title": "Chambre des représentants – Saida Chaker Metalssi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

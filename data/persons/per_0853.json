@@ -1,0 +1,31 @@
+{
+  "id": "per_0853",
+  "name": {
+    "ar": "عمر فاسي فهري",
+    "fr": "Omar Fassi Fihri"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/55_new_2.jpg?itok=LtMjKFLR",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ofassi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ofassi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ofassi20162021",
+      "title": "Chambre des représentants – Omar Fassi Fihri (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ofassi-2011-2016",
+      "title": "Chambre des représentants – Omar Fassi Fihri (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

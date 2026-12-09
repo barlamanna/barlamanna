@@ -1,0 +1,26 @@
+{
+  "id": "per_0876",
+  "name": {
+    "ar": "محمد مرزوق",
+    "fr": "Mohamed Marzouk"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/130_new_1.jpg?itok=wJJfrB61",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmarzouk20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mmarzouk20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmarzouk20162021",
+      "title": "Chambre des représentants – Mohamed Marzouk (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

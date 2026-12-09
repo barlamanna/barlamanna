@@ -1,0 +1,26 @@
+{
+  "id": "per_1001",
+  "name": {
+    "ar": "عبد الله اوباري",
+    "fr": "Abdallah Oubari"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_256.jpg?itok=4RmEIaur",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aoubari-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aoubari-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aoubari-2011-2016",
+      "title": "Chambre des représentants – Abdallah Oubari (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

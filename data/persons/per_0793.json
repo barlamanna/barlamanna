@@ -1,0 +1,26 @@
+{
+  "id": "per_0793",
+  "name": {
+    "ar": "عز العرب حليمي",
+    "fr": "Azelarab Halimi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture-1457-1496056751.jpg?itok=qGAW2lPR",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ahalimi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ahalimi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ahalimi20162021",
+      "title": "Chambre des représentants – Azelarab Halimi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

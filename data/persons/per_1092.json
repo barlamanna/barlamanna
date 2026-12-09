@@ -1,0 +1,26 @@
+{
+  "id": "per_1092",
+  "name": {
+    "ar": "مولود علوات",
+    "fr": "Mouloud Alouat"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_186.jpg?itok=tU7bYe4M",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/malouat-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "malouat-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/malouat-2011-2016",
+      "title": "Chambre des représentants – Mouloud Alouat (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

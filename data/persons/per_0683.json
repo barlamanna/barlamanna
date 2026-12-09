@@ -1,0 +1,26 @@
+{
+  "id": "per_0683",
+  "name": {
+    "ar": "فوزي الشعبي",
+    "fr": "Faouzi Chaabi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/110_new_0.jpg?itok=z1amY-mc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fchaabi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fchaabi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fchaabi20162021",
+      "title": "Chambre des représentants – Faouzi Chaabi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

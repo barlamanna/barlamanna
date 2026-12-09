@@ -1,0 +1,31 @@
+{
+  "id": "per_0744",
+  "name": {
+    "ar": "عبد المجيد ايت العديلة",
+    "fr": "Abdelmjid Ait Laadila"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/172_new_1.jpg?itok=NifxL1V1",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aaitlaadila20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aaitlaadila20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aaitlaadila20162021",
+      "title": "Chambre des représentants – Abdelmjid Ait Laadila (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aaitlaadila-2011-2016",
+      "title": "Chambre des représentants – Abdelmajid Ait Laadila (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

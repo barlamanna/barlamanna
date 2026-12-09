@@ -1,0 +1,31 @@
+{
+  "id": "per_0823",
+  "name": {
+    "ar": "عبدالكريم شكري",
+    "fr": "Abdelkrim Choukri"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/189_new_1.jpg?itok=oarE6Ca4",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/achoukri20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "achoukri20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/achoukri20162021",
+      "title": "Chambre des représentants – Abdelkrim Choukri (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/achoukri-2011-2016",
+      "title": "Chambre des représentants – Abdelkarim Choukri (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

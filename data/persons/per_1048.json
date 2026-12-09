@@ -1,0 +1,26 @@
+{
+  "id": "per_1048",
+  "name": {
+    "ar": "ابراهيم حسناوي",
+    "fr": "Brahim Hasnaoui"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_209.jpg?itok=LOns2s7s",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bhasnaoui-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bhasnaoui-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bhasnaoui-2011-2016",
+      "title": "Chambre des représentants – Brahim Hasnaoui (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

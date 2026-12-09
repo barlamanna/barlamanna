@@ -1,0 +1,26 @@
+{
+  "id": "per_0746",
+  "name": {
+    "ar": "سعيدة ايت بوعلي",
+    "fr": "Saida Aitbouali"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/338_new_1.jpg?itok=k7xAF9vc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/saitbouali20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "saitbouali20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/saitbouali20162021",
+      "title": "Chambre des représentants – Saida Aitbouali (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

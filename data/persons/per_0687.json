@@ -1,0 +1,31 @@
+{
+  "id": "per_0687",
+  "name": {
+    "ar": "سيدي حمد الشيكر",
+    "fr": "Sidi Hammad Cheiguer"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/301_new_1.jpg?itok=TQ8PP_Fa",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/scheiguer20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "scheiguer20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/scheiguer20162021",
+      "title": "Chambre des représentants – Sidi Hammad Cheiguer (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/scheiguer-2011-2016",
+      "title": "Chambre des représentants – Sidi Hammad Cheiguer (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

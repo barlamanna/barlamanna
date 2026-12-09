@@ -1,0 +1,31 @@
+{
+  "id": "per_0805",
+  "name": {
+    "ar": "البهلول رشيد",
+    "fr": "Rachid Bahloul"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/204_new_1.jpg?itok=jd36RQoF",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/brachid20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "brachid20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/brachid20162021",
+      "title": "Chambre des représentants – Rachid Bahloul (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/brachid-2011-2016",
+      "title": "Chambre des représentants – Bahloul Rachid (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

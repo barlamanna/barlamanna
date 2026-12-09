@@ -1,0 +1,26 @@
+{
+  "id": "per_0977",
+  "name": {
+    "ar": "سميرة القاسمي",
+    "fr": "Samira Kasimi"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_40.jpg?itok=Mzb62UN8",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/skasimi-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "skasimi-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/skasimi-2011-2016",
+      "title": "Chambre des représentants – Samira Kasimi (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

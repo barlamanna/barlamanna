@@ -1,0 +1,26 @@
+{
+  "id": "per_0985",
+  "name": {
+    "ar": "بوشرة المالكي",
+    "fr": "Bouchra Elmaliki"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_50.jpg?itok=83L5-de6",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/belmaliki-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "belmaliki-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/belmaliki-2011-2016",
+      "title": "Chambre des représentants – Bouchra Elmaliki (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

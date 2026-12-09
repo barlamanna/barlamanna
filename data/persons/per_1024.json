@@ -1,0 +1,26 @@
+{
+  "id": "per_1024",
+  "name": {
+    "ar": "لحسن بنواري",
+    "fr": "Lahcen Benouari"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_276.jpg?itok=aIIkvKCD",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lbenouari-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lbenouari-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lbenouari-2011-2016",
+      "title": "Chambre des représentants – Lahcen Benouari (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

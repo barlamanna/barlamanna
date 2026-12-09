@@ -1,0 +1,26 @@
+{
+  "id": "per_0981",
+  "name": {
+    "ar": "عزيز الكرماط",
+    "fr": "Aziz El Guermat"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/picture_196.jpg?itok=18QMUkWL",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelguermat-2011-2016",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelguermat-2011-2016"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelguermat-2011-2016",
+      "title": "Chambre des représentants – Aziz El Guermat (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

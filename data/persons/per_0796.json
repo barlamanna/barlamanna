@@ -1,0 +1,31 @@
+{
+  "id": "per_0796",
+  "name": {
+    "ar": "عمر خفيف",
+    "fr": "Aomar Khafif"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/219_new_1.jpg?itok=6q1rcAq0",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/okhafif20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "okhafif20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/okhafif20162021",
+      "title": "Chambre des représentants – Aomar Khafif (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/okhafif-2011-2016",
+      "title": "Chambre des représentants – Omar Khafif (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

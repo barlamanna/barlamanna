@@ -1,0 +1,26 @@
+{
+  "id": "per_0840",
+  "name": {
+    "ar": "جواد عراقي",
+    "fr": "Jaouad Iraqi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/159_new_1.jpg?itok=FwQaejto",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/jiraqi20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "jiraqi20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/jiraqi20162021",
+      "title": "Chambre des représentants – Jaouad Iraqi (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "per_0812",
+  "name": {
+    "ar": "عبد الحكيم سجدة",
+    "fr": "Abdelhakim Soujda"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/186_new_1.jpg?itok=ZWVknbp8",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/asoujda20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "asoujda20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/asoujda20162021",
+      "title": "Chambre des représentants – Abdelhakim Soujda (2016-2021)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/asoujda-2011-2016",
+      "title": "Chambre des représentants – Abdelhakim Soujda (2011-2016)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

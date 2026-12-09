@@ -1,0 +1,26 @@
+{
+  "id": "per_0779",
+  "name": {
+    "ar": "امال بوكير",
+    "fr": "Amal Boukir"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/15_new_2.jpg?itok=dgrUVvql",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aboukir20162021",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aboukir20162021"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aboukir20162021",
+      "title": "Chambre des représentants – Amal Boukir (2016-2021)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}
