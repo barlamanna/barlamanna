@@ -4,12 +4,18 @@
     "ar": "نزار بركة",
     "fr": "Nizar Baraka"
   },
+  "gender": "male",
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3234",
       "title": "Hespress – Élections 2026, Nizar Baraka",
       "accessed": "2026-12-08",
       "provisional": true
+    },
+    {
+      "url": "https://www.cour-constitutionnelle.ma/Decision?id=2157&Page=Decision",
+      "title": "المحكمة الدستورية – قرار رقم 293/26 و.ب بتاريخ 3 نوفمبر 2026",
+      "accessed": "2026-12-09"
     }
   ]
 }

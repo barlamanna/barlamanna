@@ -4,12 +4,18 @@
     "ar": "محمد المهدي بنسعيد",
     "fr": "Mohamed Mehdi Bensaid"
   },
+  "gender": "male",
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3773",
       "title": "Hespress – Élections 2026, Mohamed Mehdi Bensaid",
       "accessed": "2026-12-08",
       "provisional": true
+    },
+    {
+      "url": "https://www.cour-constitutionnelle.ma/Decision?id=2158&Page=Decision",
+      "title": "المحكمة الدستورية – قرار رقم 294/26 و.ب بتاريخ 4 نوفمبر 2026",
+      "accessed": "2026-12-09"
     }
   ]
 }

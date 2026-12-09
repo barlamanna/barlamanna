@@ -4,12 +4,18 @@
     "ar": "ادريس الازمي الادريسي",
     "fr": "Driss El Azami El Idrissi"
   },
+  "gender": "male",
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3810",
       "title": "Hespress – Élections 2026, Driss El Azami El Idrissi",
       "accessed": "2026-12-08",
       "provisional": true
+    },
+    {
+      "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",
+      "title": "La Chambre des représentants parachève la composition de ses organes (maroc.ma)",
+      "accessed": "2026-12-09"
     }
   ]
 }

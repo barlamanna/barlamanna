@@ -6,15 +6,26 @@
     "area_id": "area_circ_boulemane",
     "term_id": "term_12",
     "start_date": "2026-09-23",
-    "end_date": null,
+    "end_date": "2026-10-16",
     "sources": [
       {
         "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/boulemane",
         "title": "Hespress – Élections 2026, Boulemane (résultats définitifs, Cour constitutionnelle)",
         "accessed": "2026-12-08",
         "provisional": true
+      },
+      {
+        "url": "https://www.cour-constitutionnelle.ma/Decision?id=2158&Page=Decision",
+        "title": "المحكمة الدستورية – قرار رقم 294/26 و.ب بتاريخ 4 نوفمبر 2026",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cour-constitutionnelle.ma/Decision?id=2161&Page=Decision",
+        "title": "المحكمة الدستورية – قرار رقم 297/26 و.ب بتاريخ 5 ديسمبر 2026 (إصلاح خطأ مادي للقرار 294/26)",
+        "accessed": "2026-12-09"
       }
-    ]
+    ],
+    "end_reason": "government_appointment"
   },
   {
     "person_id": "per_0092",
@@ -28,6 +39,56 @@
         "title": "Hespress – Élections 2026, Boulemane (résultats définitifs, Cour constitutionnelle)",
         "accessed": "2026-12-08",
         "provisional": true
+      }
+    ]
+  },
+  {
+    "person_id": "per_0092",
+    "organization_id": "org_group_pps",
+    "role": "president",
+    "start_date": "2026-10-14",
+    "end_date": "2026-10-16",
+    "end_reason": "government_appointment",
+    "sources": [
+      {
+        "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",
+        "title": "La Chambre des représentants parachève la composition de ses organes (maroc.ma)",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cour-constitutionnelle.ma/Decision?id=2158&Page=Decision",
+        "title": "المحكمة الدستورية – قرار رقم 294/26 و.ب بتاريخ 4 نوفمبر 2026",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cour-constitutionnelle.ma/Decision?id=2161&Page=Decision",
+        "title": "المحكمة الدستورية – قرار رقم 297/26 و.ب بتاريخ 5 ديسمبر 2026 (إصلاح خطأ مادي للقرار 294/26)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0092",
+    "organization_id": "org_group_pps",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": "2026-10-16",
+    "end_reason": "government_appointment",
+    "sources": [
+      {
+        "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",
+        "title": "La Chambre des représentants parachève la composition de ses organes (maroc.ma)",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cour-constitutionnelle.ma/Decision?id=2158&Page=Decision",
+        "title": "المحكمة الدستورية – قرار رقم 294/26 و.ب بتاريخ 4 نوفمبر 2026",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://www.cour-constitutionnelle.ma/Decision?id=2161&Page=Decision",
+        "title": "المحكمة الدستورية – قرار رقم 297/26 و.ب بتاريخ 5 ديسمبر 2026 (إصلاح خطأ مادي للقرار 294/26)",
+        "accessed": "2026-12-09"
       }
     ]
   }

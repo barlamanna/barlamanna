@@ -4,12 +4,18 @@
     "ar": "محمد ملال",
     "fr": "Mohamed Malal"
   },
+  "gender": "male",
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4482",
       "title": "Hespress – Élections 2026, Mohamed Malal",
       "accessed": "2026-12-08",
       "provisional": true
+    },
+    {
+      "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",
+      "title": "La Chambre des représentants parachève la composition de ses organes (maroc.ma)",
+      "accessed": "2026-12-09"
     }
   ]
 }

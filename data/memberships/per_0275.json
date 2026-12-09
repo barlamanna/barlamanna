@@ -30,5 +30,24 @@
         "provisional": true
       }
     ]
+  },
+  {
+    "person_id": "per_0275",
+    "organization_id": "org_chamber",
+    "role": "president",
+    "start_date": "2026-10-13",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://maroc.ma/en/news/moroccos-ahmed-touizi-elected-lower-house-speaker",
+        "title": "Morocco’s Ahmed Touizi Elected Lower House Speaker (maroc.ma)",
+        "accessed": "2026-12-09"
+      },
+      {
+        "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",
+        "title": "La Chambre des représentants parachève la composition de ses organes (maroc.ma)",
+        "accessed": "2026-12-09"
+      }
+    ]
   }
 ]

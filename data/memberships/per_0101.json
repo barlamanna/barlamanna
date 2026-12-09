@@ -30,5 +30,35 @@
         "provisional": true
       }
     ]
+  },
+  {
+    "person_id": "per_0101",
+    "organization_id": "org_group_pps",
+    "role": "president",
+    "start_date": "2026-10-18",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://thevoice.ma/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF%D9%8A-%D8%B1%D8%A6%D9%8A%D8%B3%D8%A7-%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%88%D8%A7%D9%84%D8%A7%D8%B4/",
+        "title": "أحمد العبادي رئيسا لفريق التقدم والاشتراكية بمجلس النواب خلفا لرشيد حموني (صوت المغرب)",
+        "accessed": "2026-12-09",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "person_id": "per_0101",
+    "organization_id": "org_group_pps",
+    "role": "member",
+    "start_date": "2026-10-18",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://thevoice.ma/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF%D9%8A-%D8%B1%D8%A6%D9%8A%D8%B3%D8%A7-%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%88%D8%A7%D9%84%D8%A7%D8%B4/",
+        "title": "أحمد العبادي رئيسا لفريق التقدم والاشتراكية بمجلس النواب خلفا لرشيد حموني (صوت المغرب)",
+        "accessed": "2026-12-09",
+        "provisional": true
+      }
+    ]
   }
 ]

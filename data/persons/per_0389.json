@@ -4,12 +4,18 @@
     "ar": "امبارك حمية",
     "fr": "M'barek Hmia"
   },
+  "gender": "male",
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/5026",
       "title": "Hespress – Élections 2026, M'barek Hmia",
       "accessed": "2026-12-08",
       "provisional": true
+    },
+    {
+      "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",
+      "title": "La Chambre des représentants parachève la composition de ses organes (maroc.ma)",
+      "accessed": "2026-12-09"
     }
   ]
 }

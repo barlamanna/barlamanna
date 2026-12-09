@@ -30,5 +30,35 @@
         "provisional": true
       }
     ]
+  },
+  {
+    "person_id": "per_0117",
+    "organization_id": "org_group_usfp",
+    "role": "president",
+    "start_date": "2026-10-18",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.hespress.com/%D9%84%D8%B4%D9%83%D8%B1-%D9%8A%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D9%8A-%D8%A8%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88-1825237.html",
+        "title": "لشكر يقود الفريق الاشتراكي بمجلس النواب (Hespress)",
+        "accessed": "2026-12-09",
+        "provisional": true
+      }
+    ]
+  },
+  {
+    "person_id": "per_0117",
+    "organization_id": "org_group_usfp",
+    "role": "member",
+    "start_date": "2026-10-18",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.hespress.com/%D9%84%D8%B4%D9%83%D8%B1-%D9%8A%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D9%8A-%D8%A8%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88-1825237.html",
+        "title": "لشكر يقود الفريق الاشتراكي بمجلس النواب (Hespress)",
+        "accessed": "2026-12-09",
+        "provisional": true
+      }
+    ]
   }
 ]
