@@ -4,12 +4,23 @@
     "ar": "ايمان لماوي",
     "fr": "Imane Lamaoui"
   },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/253_0.jpg?itok=tvAcTvAm",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ilamaoui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ilamaoui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4677",
-      "title": "Hespress – Élections 2026, Imane Lamaoui",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ilamaoui",
+      "title": "Chambre des représentants – Imane Lamaoui",
+      "accessed": "2026-12-09"
     }
   ]
 }

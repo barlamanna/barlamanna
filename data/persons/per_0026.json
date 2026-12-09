@@ -5,18 +5,26 @@
     "fr": "Abdelhak Amghar"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/021.jpg?itok=dlFGz6_g",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aamghar",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q20666274"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "aamghar"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3219",
-      "title": "Hespress – Élections 2026, Abdelhak Amghar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aamghar",
+      "title": "Chambre des représentants – Abdelhak Amghar",
+      "accessed": "2026-12-09"
     }
   ]
 }

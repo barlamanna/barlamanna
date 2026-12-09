@@ -4,12 +4,23 @@
     "ar": "عبد العزيز بوحسيني",
     "fr": "Abdelaziz Bouhsini"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/113.jpg?itok=N7KGD7Bq",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abouhsini",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abouhsini"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3852",
-      "title": "Hespress – Élections 2026, Abdelaziz Bouhsini",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abouhsini",
+      "title": "Chambre des représentants – Abdelaziz Bouhsini",
+      "accessed": "2026-12-09"
     }
   ]
 }

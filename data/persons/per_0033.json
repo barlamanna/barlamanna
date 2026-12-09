@@ -5,12 +5,22 @@
     "fr": "Wiam El Jallouli"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/309.JPG?itok=2u7IwoJ-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/wel-jellouli",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "wel-jellouli"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3355",
-      "title": "Hespress – Élections 2026, Wiam El Jallouli",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/wel-jellouli",
+      "title": "Chambre des représentants – Wiam El Jellouli",
+      "accessed": "2026-12-09"
     }
   ]
 }

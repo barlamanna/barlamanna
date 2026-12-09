@@ -4,12 +4,23 @@
     "ar": "اناس الانصاري",
     "fr": "Anas Ansari"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/062.jpg?itok=9ibIzWsf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-ansari",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ael-ansari"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3681",
-      "title": "Hespress – Élections 2026, Anas Ansari",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-ansari",
+      "title": "Chambre des représentants – Anass El Ansari",
+      "accessed": "2026-12-09"
     }
   ]
 }

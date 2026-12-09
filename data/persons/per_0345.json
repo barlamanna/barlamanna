@@ -4,12 +4,23 @@
     "ar": "عبد الغاني ليمون",
     "fr": "Abdelghani Limoun"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/274.jpg?itok=aGeYMB19",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/alimoune",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "alimoune"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4776",
-      "title": "Hespress – Élections 2026, Abdelghani Limoun",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/alimoune",
+      "title": "Chambre des représentants – Abdelghani Limoune",
+      "accessed": "2026-12-09"
     }
   ]
 }

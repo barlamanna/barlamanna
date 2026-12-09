@@ -4,12 +4,23 @@
     "ar": "محمد ودمين",
     "fr": "Mohamed Oudmine"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/268.jpg?itok=IVQS69Sj",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/moudmine",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "moudmine"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4736",
-      "title": "Hespress – Élections 2026, Mohamed Oudmine",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/moudmine",
+      "title": "Chambre des représentants – Mohammed Oudmine",
+      "accessed": "2026-12-09"
     }
   ]
 }

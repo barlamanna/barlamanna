@@ -5,12 +5,22 @@
     "fr": "Abdellatif Ghalbzouri"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/003.JPG?itok=4bp3uh9j",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-ghalbzouri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ael-ghalbzouri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3301",
-      "title": "Hespress – Élections 2026, Abdellatif Ghalbzouri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-ghalbzouri",
+      "title": "Chambre des représentants – Abdellatif El Ghalbzouri",
+      "accessed": "2026-12-09"
     }
   ]
 }

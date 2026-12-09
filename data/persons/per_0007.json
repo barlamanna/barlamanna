@@ -5,12 +5,22 @@
     "fr": "Abdeslam Chelaf"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/014.jpg?itok=AgimsU1l",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/achellaf-hamud",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "achellaf-hamud"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3323",
-      "title": "Hespress – Élections 2026, Abdeslam Chelaf",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/achellaf-hamud",
+      "title": "Chambre des représentants – Abdeslam Chellaf Hamud",
+      "accessed": "2026-12-09"
     }
   ]
 }

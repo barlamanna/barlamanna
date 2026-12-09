@@ -31,7 +31,13 @@ export function buildOutputs(dataset, { version, generatedAt, today }) {
   const orgSummary = (id) => {
     const org = orgIndex.get(id);
     return org
-      ? { id: org.id, classification: org.classification, name: org.name, ...(org.abbreviation && { abbreviation: org.abbreviation }) }
+      ? {
+          id: org.id,
+          classification: org.classification,
+          name: org.name,
+          ...(org.abbreviation && { abbreviation: org.abbreviation }),
+          ...(org.image && { image: org.image }),
+        }
       : null;
   };
   const areaSummary = (id) => {

@@ -5,12 +5,22 @@
     "fr": "Leila Bilgha"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-12/336.JPG?itok=VoXSI6qj",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lbilrha",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lbilrha"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3945",
-      "title": "Hespress – Élections 2026, Leila Bilgha",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lbilrha",
+      "title": "Chambre des représentants – Leila Bilrha",
+      "accessed": "2026-12-09"
     }
   ]
 }

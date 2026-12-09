@@ -4,12 +4,23 @@
     "ar": "الحسن لشكر",
     "fr": "El Hassan Lachguar"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/095.jpg?itok=85smYaiK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/elachguar",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "elachguar"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3793",
-      "title": "Hespress – Élections 2026, El Hassan Lachguar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/elachguar",
+      "title": "Chambre des représentants – El Hassan Lachguar",
+      "accessed": "2026-12-09"
     }
   ]
 }

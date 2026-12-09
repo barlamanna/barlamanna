@@ -4,12 +4,23 @@
     "ar": "محمد شفيق ابن كيران",
     "fr": "Mohamed Chafik Benkiran"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/170.JPG?itok=jigE47hD",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbenkiran",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbenkiran"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4373",
-      "title": "Hespress – Élections 2026, Mohamed Chafik Benkiran",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbenkiran",
+      "title": "Chambre des représentants – Mohamed Chafik Benkiran",
+      "accessed": "2026-12-09"
     }
   ]
 }

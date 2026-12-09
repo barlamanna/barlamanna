@@ -4,18 +4,27 @@
     "ar": "عزيز اللبار",
     "fr": "Aziz Lebbar"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/060.jpg?itok=EuD7RhNy",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/alebbar",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96759022"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "alebbar"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3638",
-      "title": "Hespress – Élections 2026, Aziz Lebbar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/alebbar",
+      "title": "Chambre des représentants – Aziz Lebbar",
+      "accessed": "2026-12-09"
     }
   ]
 }

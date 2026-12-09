@@ -1,15 +1,26 @@
 {
   "id": "per_0161",
   "name": {
-    "ar": "خديجة كنين"
+    "ar": "خديجة كنين",
+    "fr": "Khadija Ganyane"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/337.JPG?itok=Lq1gdSbu",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kganyane",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kganyane"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3952",
-      "title": "Hespress – Élections 2026, خديجة كنين",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kganyane",
+      "title": "Chambre des représentants – Khadija Ganyane",
+      "accessed": "2026-12-09"
     }
   ]
 }

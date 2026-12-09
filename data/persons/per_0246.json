@@ -4,18 +4,27 @@
     "ar": "عبد الغني مخداد",
     "fr": "Abdelghani Makhdad"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/210.JPG?itok=n_Lo-olv",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/amakhdad",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96759009"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "amakhdad"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4219",
-      "title": "Hespress – Élections 2026, Abdelghani Makhdad",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/amakhdad",
+      "title": "Chambre des représentants – Abdelghani Makhdad",
+      "accessed": "2026-12-09"
     }
   ]
 }

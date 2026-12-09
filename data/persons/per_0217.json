@@ -4,12 +4,23 @@
     "ar": "انس حدادي",
     "fr": "Anas El Haddadi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/177.jpg?itok=Df8nAJpj",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ahaddadi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ahaddadi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4317",
-      "title": "Hespress – Élections 2026, Anas El Haddadi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ahaddadi",
+      "title": "Chambre des représentants – Anass Haddadi",
+      "accessed": "2026-12-09"
     }
   ]
 }

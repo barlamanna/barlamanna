@@ -4,12 +4,23 @@
     "ar": "خالد العجلي",
     "fr": "Khalil Ajli"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/057.JPG?itok=3I34Mg6M",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kel-ajli",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kel-ajli"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3637",
-      "title": "Hespress – Élections 2026, Khalil Ajli",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kel-ajli",
+      "title": "Chambre des représentants – Khalid El Ajli",
+      "accessed": "2026-12-09"
     }
   ]
 }

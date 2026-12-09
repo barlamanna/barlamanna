@@ -9,6 +9,11 @@
     "end_date": null,
     "sources": [
       {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/sfrikech",
+        "title": "Chambre des représentants – Soad Frikech",
+        "accessed": "2026-12-09"
+      },
+      {
         "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/regionale-rabat-sale-kenitra",
         "title": "Hespress – Élections 2026, Circonscription régionale Rabat-Salé-Kénitra (résultats définitifs, Cour constitutionnelle)",
         "accessed": "2026-12-08",
@@ -24,10 +29,37 @@
     "end_date": null,
     "sources": [
       {
-        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/regionale-rabat-sale-kenitra",
-        "title": "Hespress – Élections 2026, Circonscription régionale Rabat-Salé-Kénitra (résultats définitifs, Cour constitutionnelle)",
-        "accessed": "2026-12-08",
-        "provisional": true
+        "url": "https://www.chambredesrepresentants.ma/fr/m/sfrikech",
+        "title": "Chambre des représentants – Soad Frikech",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0163",
+    "organization_id": "org_group_gauche",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/sfrikech",
+        "title": "Chambre des représentants – Soad Frikech",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0163",
+    "organization_id": "org_committee_affaires_etrangeres",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/sfrikech",
+        "title": "Chambre des représentants – Soad Frikech",
+        "accessed": "2026-12-09"
       }
     ]
   }

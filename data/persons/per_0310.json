@@ -1,15 +1,26 @@
 {
   "id": "per_0310",
   "name": {
-    "ar": "فاطمة الزهراء عبدون"
+    "ar": "فاطمة الزهراء عبدون",
+    "fr": "Fatima Zahra Abdoune"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/362.JPG?itok=18QkYgyR",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fabdoune",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fabdoune"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4595",
-      "title": "Hespress – Élections 2026, فاطمة الزهراء عبدون",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fabdoune",
+      "title": "Chambre des représentants – Fatima Zahra Abdoune",
+      "accessed": "2026-12-09"
     }
   ]
 }

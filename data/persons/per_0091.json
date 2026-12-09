@@ -5,18 +5,26 @@
     "fr": "Mohamed Chouki"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/077.JPG?itok=VpQrAgyQ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mchaouki",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q138307248"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mchaouki"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3558",
-      "title": "Hespress – Élections 2026, Mohamed Chouki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mchaouki",
+      "title": "Chambre des représentants – Mohamed Chaouki",
+      "accessed": "2026-12-09"
     }
   ]
 }

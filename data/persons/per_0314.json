@@ -4,12 +4,23 @@
     "ar": "محمد كراوي",
     "fr": "Moha Karaoui"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/250.jpg?itok=ZN5kZzp5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mkarraoui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mkarraoui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4606",
-      "title": "Hespress – Élections 2026, Moha Karaoui",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mkarraoui",
+      "title": "Chambre des représentants – Mohamed Karraoui",
+      "accessed": "2026-12-09"
     }
   ]
 }

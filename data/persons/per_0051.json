@@ -5,18 +5,26 @@
     "fr": "Mohamed Sadiki"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/045.jpg?itok=-yibiA8f",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/msadiki",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q108839550"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "msadiki"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3402",
-      "title": "Hespress – Élections 2026, Mohamed Sadiki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/msadiki",
+      "title": "Chambre des représentants – Mohammed Sadiki",
+      "accessed": "2026-12-09"
     }
   ]
 }

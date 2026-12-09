@@ -4,12 +4,23 @@
     "ar": "زينب السيمو",
     "fr": "Zineb Simou"
   },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/016.jpg?itok=gObKTgbX",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/zsimou",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "zsimou"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3233",
-      "title": "Hespress – Élections 2026, Zineb Simou",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/zsimou",
+      "title": "Chambre des représentants – Zineb Simou",
+      "accessed": "2026-12-09"
     }
   ]
 }

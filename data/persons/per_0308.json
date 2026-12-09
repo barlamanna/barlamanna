@@ -1,15 +1,26 @@
 {
   "id": "per_0308",
   "name": {
-    "ar": "فاطمة الزهراء البروفي"
+    "ar": "فاطمة الزهراء البروفي",
+    "fr": "Fatima-Ezzahra Labroufi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/361.JPG?itok=sgO13reI",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/flabroufi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "flabroufi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4593",
-      "title": "Hespress – Élections 2026, فاطمة الزهراء البروفي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/flabroufi",
+      "title": "Chambre des représentants – Fatima-Ezzahra Labroufi",
+      "accessed": "2026-12-09"
     }
   ]
 }

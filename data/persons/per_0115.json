@@ -4,12 +4,23 @@
     "ar": "اديب ابن ابراهيم",
     "fr": "Adib Ben Brahim"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/094.JPG?itok=Y7zWwVLf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aben-brahim",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aben-brahim"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3791",
-      "title": "Hespress – Élections 2026, Adib Ben Brahim",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aben-brahim",
+      "title": "Chambre des représentants – Adib Ben-Brahim",
+      "accessed": "2026-12-09"
     }
   ]
 }

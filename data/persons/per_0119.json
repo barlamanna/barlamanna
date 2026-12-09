@@ -4,18 +4,27 @@
     "ar": "مصطفى الخلفي",
     "fr": "Mustapha El Khalfi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/091.JPG?itok=HU9y4JjK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mkhalfi",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q3328944"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mkhalfi"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3774",
-      "title": "Hespress – Élections 2026, Mustapha El Khalfi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mkhalfi",
+      "title": "Chambre des représentants – Mustapha Khalfi",
+      "accessed": "2026-12-09"
     }
   ]
 }

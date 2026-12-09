@@ -5,12 +5,22 @@
     "fr": "Abdellah Drissi El-bouzaidi"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/081.JPG?itok=Hu6Bv3H2",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/adrissi-el-bouzaidi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "adrissi-el-bouzaidi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3594",
-      "title": "Hespress – Élections 2026, Abdellah Drissi El-bouzaidi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/adrissi-el-bouzaidi",
+      "title": "Chambre des représentants – Abdellah Drissi El-Bouzaidi",
+      "accessed": "2026-12-09"
     }
   ]
 }

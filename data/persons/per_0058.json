@@ -1,15 +1,26 @@
 {
   "id": "per_0058",
   "name": {
-    "ar": "عبدالقادر كاكة"
+    "ar": "عبدالقادر كاكة",
+    "fr": "Abdelkader Gaga"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/050.jpg?itok=m8voTIJh",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/agaga",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "agaga"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3463",
-      "title": "Hespress – Élections 2026, عبدالقادر كاكة",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/agaga",
+      "title": "Chambre des représentants – Abdelkader Gaga",
+      "accessed": "2026-12-09"
     }
   ]
 }

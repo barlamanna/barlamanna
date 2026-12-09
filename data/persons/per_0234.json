@@ -4,12 +4,23 @@
     "ar": "خليد ابراهيمي",
     "fr": "Khalid Ibrahimi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/198.jpg?itok=rwlM6GV-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kibrahimi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kibrahimi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4155",
-      "title": "Hespress – Élections 2026, Khalid Ibrahimi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kibrahimi",
+      "title": "Chambre des représentants – Khalid Ibrahimi",
+      "accessed": "2026-12-09"
     }
   ]
 }

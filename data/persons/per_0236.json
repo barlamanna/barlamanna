@@ -4,18 +4,27 @@
     "ar": "صابر الكياف",
     "fr": "Saber Kiaf"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/197.jpg?itok=-Ods2oBp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/skiaf",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758738"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "skiaf"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4157",
-      "title": "Hespress – Élections 2026, Saber Kiaf",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/skiaf",
+      "title": "Chambre des représentants – Saber Kiaf",
+      "accessed": "2026-12-09"
     }
   ]
 }

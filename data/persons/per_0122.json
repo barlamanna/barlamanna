@@ -4,12 +4,23 @@
     "ar": "كمال الكوشي",
     "fr": "Kamal Kouchi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/100.JPG?itok=pdde2sLe",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kel-gauchi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kel-gauchi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3865",
-      "title": "Hespress – Élections 2026, Kamal Kouchi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kel-gauchi",
+      "title": "Chambre des représentants – Kamal El Gauchi",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "عبد العزيز درويش",
     "fr": "Abdelaziz Darouich"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/213.JPG?itok=vgNtVdS6",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/adarouich",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "adarouich"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4577",
-      "title": "Hespress – Élections 2026, Abdelaziz Darouich",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/adarouich",
+      "title": "Chambre des représentants – Abdelaziz Darouich",
+      "accessed": "2026-12-09"
     }
   ]
 }

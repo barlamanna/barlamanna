@@ -4,12 +4,23 @@
     "ar": "بوعبيد كبوري",
     "fr": "Bouabid Kabouri"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/152.jpg?itok=9HdkUmfH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bkabbori",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bkabbori"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4037",
-      "title": "Hespress – Élections 2026, Bouabid Kabouri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bkabbori",
+      "title": "Chambre des représentants – Bouabid Kabbori",
+      "accessed": "2026-12-09"
     }
   ]
 }

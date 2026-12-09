@@ -5,12 +5,22 @@
     "fr": "Dounia Essakli"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/317.jpg?itok=PUem0L6K",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/dessekelli",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "dessekelli"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3503",
-      "title": "Hespress – Élections 2026, Dounia Essakli",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dessekelli",
+      "title": "Chambre des représentants – Dounia Essekelli",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -68,3 +68,11 @@ test('le build est déterministe', () => {
   const b = buildOutputs(toDataset(fixtureDataset()), options);
   assert.deepEqual([...a.entries()], [...b.entries()]);
 });
+
+test('le logo d’un parti est exposé dans current/deputies.json', () => {
+  const data = fixtureDataset();
+  const logo = { url: 'https://example.org/logo.png', source: 'https://example.org/wiki', license: 'CC-BY-SA-4.0' };
+  data.organizations.find((o) => o.id === 'org_party_a').image = logo;
+  const { deputies } = read(buildOutputs(toDataset(data), options), 'current/deputies.json');
+  assert.deepEqual(deputies.find((d) => d.id === 'per_0001').party.image, logo);
+});

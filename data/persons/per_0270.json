@@ -4,12 +4,23 @@
     "ar": "انس الهواجي",
     "fr": "Anas Haouaji"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/215.jpg?itok=ydLVWqt1",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelhaouaji",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aelhaouaji"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4565",
-      "title": "Hespress – Élections 2026, Anas Haouaji",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelhaouaji",
+      "title": "Chambre des représentants – Anas Elhaouaji",
+      "accessed": "2026-12-09"
     }
   ]
 }

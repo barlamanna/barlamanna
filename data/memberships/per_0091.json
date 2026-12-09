@@ -9,6 +9,11 @@
     "end_date": null,
     "sources": [
       {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mchaouki",
+        "title": "Chambre des représentants – Mohamed Chaouki",
+        "accessed": "2026-12-09"
+      },
+      {
         "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/boulemane",
         "title": "Hespress – Élections 2026, Boulemane (résultats définitifs, Cour constitutionnelle)",
         "accessed": "2026-12-08",
@@ -24,10 +29,37 @@
     "end_date": null,
     "sources": [
       {
-        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/boulemane",
-        "title": "Hespress – Élections 2026, Boulemane (résultats définitifs, Cour constitutionnelle)",
-        "accessed": "2026-12-08",
-        "provisional": true
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mchaouki",
+        "title": "Chambre des représentants – Mohamed Chaouki",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0091",
+    "organization_id": "org_group_rni",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mchaouki",
+        "title": "Chambre des représentants – Mohamed Chaouki",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0091",
+    "organization_id": "org_committee_finances",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mchaouki",
+        "title": "Chambre des représentants – Mohamed Chaouki",
+        "accessed": "2026-12-09"
       }
     ]
   }

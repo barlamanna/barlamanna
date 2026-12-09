@@ -1,14 +1,26 @@
 {
   "id": "per_0239",
   "name": {
-    "ar": "المصطفى مرشيد"
+    "ar": "المصطفى مرشيد",
+    "fr": "Mustapha Morchid"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/183.JPG?itok=2CJkXiPA",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmorchid",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mmorchid"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4096",
-      "title": "Hespress – Élections 2026, المصطفى مرشيد",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmorchid",
+      "title": "Chambre des représentants – Mustapha Morchid",
+      "accessed": "2026-12-09"
     }
   ]
 }

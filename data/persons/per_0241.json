@@ -4,12 +4,18 @@
     "ar": "ايمن بيزيد",
     "fr": "Aymane Bayazid"
   },
+  "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abayazid"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4098",
-      "title": "Hespress – Élections 2026, Aymane Bayazid",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abayazid",
+      "title": "Chambre des représentants – Aymane Bayazid",
+      "accessed": "2026-12-09"
     }
   ]
 }

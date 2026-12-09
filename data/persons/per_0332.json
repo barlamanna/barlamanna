@@ -5,12 +5,22 @@
     "fr": "Ibtissam Tarik"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/373.jpg?itok=S3o55o3h",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/btarik",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "btarik"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4700",
-      "title": "Hespress – Élections 2026, Ibtissam Tarik",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/btarik",
+      "title": "Chambre des représentants – Btissame Tarik",
+      "accessed": "2026-12-09"
     }
   ]
 }

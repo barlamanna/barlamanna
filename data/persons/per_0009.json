@@ -1,15 +1,26 @@
 {
   "id": "per_0009",
   "name": {
-    "ar": "عصام فراسي"
+    "ar": "عصام فراسي",
+    "fr": "Issam Ferrassi"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/007.JPG?itok=NJyuyPsI",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/iferrassi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "iferrassi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3253",
-      "title": "Hespress – Élections 2026, عصام فراسي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/iferrassi",
+      "title": "Chambre des représentants – Issam Ferrassi",
+      "accessed": "2026-12-09"
     }
   ]
 }

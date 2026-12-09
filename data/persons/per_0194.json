@@ -1,15 +1,26 @@
 {
   "id": "per_0194",
   "name": {
-    "ar": "ريم سرار"
+    "ar": "ريم سرار",
+    "fr": "Rim Serrar"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/347.JPG?itok=ep1tC5OG",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rserrar",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rserrar"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4080",
-      "title": "Hespress – Élections 2026, ريم سرار",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rserrar",
+      "title": "Chambre des représentants – Rim Serrar",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,18 +5,26 @@
     "fr": "Mohamed El Aaraj"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/019.JPG?itok=CLaZudz4",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-aaraj",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q52827075"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mel-aaraj"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3222",
-      "title": "Hespress – Élections 2026, Mohamed El Aaraj",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-aaraj",
+      "title": "Chambre des représentants – Mohamed El Aaraj",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "خليفة مجيدي",
     "fr": "Khalifa Majidi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/153.JPG?itok=Hg8cGE2-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kmajidi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kmajidi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4034",
-      "title": "Hespress – Élections 2026, Khalifa Majidi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kmajidi",
+      "title": "Chambre des représentants – Khalifa Majidi",
+      "accessed": "2026-12-09"
     }
   ]
 }

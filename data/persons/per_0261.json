@@ -5,12 +5,22 @@
     "fr": "Khadra Daoudi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/350.jpg?itok=VFXmK7Ul",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kdaoudi-rrhioui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kdaoudi-rrhioui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4416",
-      "title": "Hespress – Élections 2026, Khadra Daoudi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kdaoudi-rrhioui",
+      "title": "Chambre des représentants – Khadraa Daoudi Rrhioui",
+      "accessed": "2026-12-09"
     }
   ]
 }

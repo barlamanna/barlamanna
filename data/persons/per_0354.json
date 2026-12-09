@@ -4,18 +4,27 @@
     "ar": "الحسين بوزحاي",
     "fr": "Lahoucine Bouzihay"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/284.jpg?itok=txybQuxw",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lbouzihay",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758880"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "lbouzihay"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4816",
-      "title": "Hespress – Élections 2026, Lahoucine Bouzihay",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lbouzihay",
+      "title": "Chambre des représentants – Lahoucine Bouzihay",
+      "accessed": "2026-12-09"
     }
   ]
 }

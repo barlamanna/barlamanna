@@ -4,12 +4,23 @@
     "ar": "طارق محمد عثماني",
     "fr": "Tarik Ottmani"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/233.JPG?itok=KCjRDku2",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/tottmani",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "tottmani"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4483",
-      "title": "Hespress – Élections 2026, Tarik Ottmani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/tottmani",
+      "title": "Chambre des représentants – Tariq-Mohamed Ottmani",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -1,14 +1,26 @@
 {
   "id": "per_0225",
   "name": {
-    "ar": "عبد الكريم لهوايشري"
+    "ar": "عبد الكريم لهوايشري",
+    "fr": "Abdelkarim Lahouaichri"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/190.JPG?itok=AwY4_xNX",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/alahouaichri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "alahouaichri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4135",
-      "title": "Hespress – Élections 2026, عبد الكريم لهوايشري",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/alahouaichri",
+      "title": "Chambre des représentants – Abdelkarim Lahouaichri",
+      "accessed": "2026-12-09"
     }
   ]
 }

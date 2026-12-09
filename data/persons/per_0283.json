@@ -4,18 +4,27 @@
     "ar": "عبد الرحيم واعمرو",
     "fr": "Abderrahim Ouaamar"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/230.JPG?itok=CmZDldBe",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aouaamar",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758898"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "aouaamar"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4528",
-      "title": "Hespress – Élections 2026, Abderrahim Ouaamar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aouaamar",
+      "title": "Chambre des représentants – Abderrahim Ouaamar",
+      "accessed": "2026-12-09"
     }
   ]
 }

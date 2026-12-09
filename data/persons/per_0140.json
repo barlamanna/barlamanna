@@ -4,18 +4,27 @@
     "ar": "محمد اشرورو",
     "fr": "Mohamed Chrourou"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/115.jpg?itok=YHCFKh_E",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mchrourou",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q28716035"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mchrourou"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3736",
-      "title": "Hespress – Élections 2026, Mohamed Chrourou",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mchrourou",
+      "title": "Chambre des représentants – Mohamed Chrourou",
+      "accessed": "2026-12-09"
     }
   ]
 }

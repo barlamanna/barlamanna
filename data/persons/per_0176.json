@@ -4,12 +4,23 @@
     "ar": "احمد فضلي",
     "fr": "Ahmed Fadli"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/141.JPG?itok=p3m6Gn9Q",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/afadli",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "afadli"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3995",
-      "title": "Hespress – Élections 2026, Ahmed Fadli",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/afadli",
+      "title": "Chambre des représentants – Ahmed Fadli",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,18 +4,27 @@
     "ar": "عبد الفتاح اهل المكي",
     "fr": "Abdelfattah Ahl El Makki"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/305.jpg?itok=Wn2z9Hwk",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aahl-el-makki",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758834"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "aahl-el-makki"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/5012",
-      "title": "Hespress – Élections 2026, Abdelfattah Ahl El Makki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aahl-el-makki",
+      "title": "Chambre des représentants – Abdelfattah Ahl El Makki",
+      "accessed": "2026-12-09"
     }
   ]
 }

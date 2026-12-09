@@ -5,6 +5,12 @@
     "fr": "Fatima Ezzahra El Mansouri"
   },
   "gender": "female",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Fatima_Ezzahra_El_Mansouri_Moscow_2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fatima_Ezzahra_El_Mansouri_Moscow_2026.jpg",
+    "license": "CC-BY-SA-3.0",
+    "author": "Maxim Blinov/RIA Novosti"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",

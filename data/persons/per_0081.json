@@ -4,12 +4,23 @@
     "ar": "احمد طاهري",
     "fr": "Ahmed Tahiri"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/066.JPG?itok=mGhPJQnK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/atahiri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "atahiri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3682",
-      "title": "Hespress – Élections 2026, Ahmed Tahiri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/atahiri",
+      "title": "Chambre des représentants – Ahmed Tahiri",
+      "accessed": "2026-12-09"
     }
   ]
 }

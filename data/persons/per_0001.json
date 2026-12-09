@@ -5,12 +5,22 @@
     "fr": "Mohamed Bouzidane Badri"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/002.JPG?itok=4sMqKGoG",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbouzidane-yedri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbouzidane-yedri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3300",
-      "title": "Hespress – Élections 2026, Mohamed Bouzidane Badri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbouzidane-yedri",
+      "title": "Chambre des représentants – Mohammed Bouzidane Yedri",
+      "accessed": "2026-12-09"
     }
   ]
 }

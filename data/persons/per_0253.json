@@ -5,12 +5,22 @@
     "fr": "Malika Mezzour"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/354.jpg?itok=YdRjOD0G",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmezzour",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mmezzour"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4408",
-      "title": "Hespress – Élections 2026, Malika Mezzour",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmezzour",
+      "title": "Chambre des représentants – Malika Mezzour",
+      "accessed": "2026-12-09"
     }
   ]
 }

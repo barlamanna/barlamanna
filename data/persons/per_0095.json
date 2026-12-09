@@ -5,12 +5,22 @@
     "fr": "Mohammed Slassi"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/079.JPG?itok=y63CDi4n",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mslassi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mslassi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3593",
-      "title": "Hespress – Élections 2026, Mohammed Slassi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mslassi",
+      "title": "Chambre des représentants – Mohammed Slassi",
+      "accessed": "2026-12-09"
     }
   ]
 }

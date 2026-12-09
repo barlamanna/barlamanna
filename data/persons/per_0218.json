@@ -4,12 +4,23 @@
     "ar": "محمد حماما",
     "fr": "Mohamed Hamama"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/178.jpg?itok=io5iAJfT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mhamama",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mhamama"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4318",
-      "title": "Hespress – Élections 2026, Mohamed Hamama",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mhamama",
+      "title": "Chambre des représentants – Mohamed Hamama",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,18 +4,27 @@
     "ar": "محمد لحموش",
     "fr": "Mohamed Lahmouch"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/117.jpg?itok=mI61Uk6X",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mlahmouch",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758882"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mlahmouch"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3738",
-      "title": "Hespress – Élections 2026, Mohamed Lahmouch",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mlahmouch",
+      "title": "Chambre des représentants – Mohamed Lahmouch",
+      "accessed": "2026-12-09"
     }
   ]
 }

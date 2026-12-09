@@ -5,18 +5,26 @@
     "fr": "Tahri M'feddal"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/082.jpeg?itok=n2s3GOCL",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mtahri",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758597"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mtahri"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3608",
-      "title": "Hespress – Élections 2026, Tahri M'feddal",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mtahri",
+      "title": "Chambre des représentants – Mfeddal Tahri",
+      "accessed": "2026-12-09"
     }
   ]
 }

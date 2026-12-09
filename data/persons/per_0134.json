@@ -5,18 +5,26 @@
     "fr": "Mohamed El Gharras"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/111.jpg?itok=CTwd1Hsn",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mrherras",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96475647"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mrherras"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3831",
-      "title": "Hespress – Élections 2026, محمد الغراس",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mrherras",
+      "title": "Chambre des représentants – Mohammed Rherras",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

@@ -1,15 +1,26 @@
 {
   "id": "per_0329",
   "name": {
-    "ar": "مريم بايا"
+    "ar": "مريم بايا",
+    "fr": "Mariam Baya"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/372.jpg?itok=_f4CFM49",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbaya",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbaya"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4697",
-      "title": "Hespress – Élections 2026, مريم بايا",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbaya",
+      "title": "Chambre des représentants – Mariam Baya",
+      "accessed": "2026-12-09"
     }
   ]
 }

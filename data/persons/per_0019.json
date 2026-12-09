@@ -5,12 +5,22 @@
     "fr": "Ahmed Amine Mtioui"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/026.jpg?itok=qrZHDNoK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/almtioui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "almtioui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3283",
-      "title": "Hespress – Élections 2026, Ahmed Amine Mtioui",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/almtioui",
+      "title": "Chambre des représentants – Ahmed.Amin L'Mtioui",
+      "accessed": "2026-12-09"
     }
   ]
 }

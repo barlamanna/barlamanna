@@ -4,18 +4,27 @@
     "ar": "مصطفى تضومانت",
     "fr": "Mustapha Tadoumant"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/283.JPG?itok=Vc_vACXc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mtadoumant",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758671"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mtadoumant"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4815",
-      "title": "Hespress – Élections 2026, Mustapha Tadoumant",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mtadoumant",
+      "title": "Chambre des représentants – Mustapha Tadoumant",
+      "accessed": "2026-12-09"
     }
   ]
 }

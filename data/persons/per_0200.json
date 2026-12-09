@@ -5,18 +5,26 @@
     "fr": "Amina Maelainine"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/169.jpg?itok=A4QFw1m3",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/amaelainine",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q55686763"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "amaelainine"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4371",
-      "title": "Hespress – Élections 2026, Amina Maelainine",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/amaelainine",
+      "title": "Chambre des représentants – Amina Maelainine",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

@@ -5,12 +5,22 @@
     "fr": "Nabila Jalal"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/352.JPG?itok=bu3E8mcO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/njalal",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "njalal"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4415",
-      "title": "Hespress – Élections 2026, نبيلة جلال",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/njalal",
+      "title": "Chambre des représentants – Nabila Jalal",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

@@ -4,12 +4,23 @@
     "ar": "آمين نقطى",
     "fr": "Amine Nokta"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/193.JPG?itok=C_S7gEXp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/anokta",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "anokta"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4394",
-      "title": "Hespress – Élections 2026, Amine Nokta",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/anokta",
+      "title": "Chambre des représentants – Amine Nokta",
+      "accessed": "2026-12-09"
     }
   ]
 }

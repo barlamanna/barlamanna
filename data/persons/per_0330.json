@@ -5,12 +5,22 @@
     "fr": "Lalla Zhour Maliki"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/374.JPG?itok=8nTwpi96",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lmaliki",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lmaliki"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4698",
-      "title": "Hespress – Élections 2026, Lalla Zhour Maliki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lmaliki",
+      "title": "Chambre des représentants – Lalla Zhor Maliki",
+      "accessed": "2026-12-09"
     }
   ]
 }

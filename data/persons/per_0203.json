@@ -4,12 +4,23 @@
     "ar": "سمير شوقي",
     "fr": "Samir Chouki"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/167_0.jpg?itok=uvfAWyD4",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/schaouki",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "schaouki"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4336",
-      "title": "Hespress – Élections 2026, Samir Chouki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/schaouki",
+      "title": "Chambre des représentants – Samir Chaouki",
+      "accessed": "2026-12-09"
     }
   ]
 }

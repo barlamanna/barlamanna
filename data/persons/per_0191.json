@@ -1,15 +1,26 @@
 {
   "id": "per_0191",
   "name": {
-    "ar": "أية عدال"
+    "ar": "أية عدال",
+    "fr": "Aya Addal"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/344.JPG?itok=4aCiOpuV",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aaddal",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aaddal"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4077",
-      "title": "Hespress – Élections 2026, أية عدال",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aaddal",
+      "title": "Chambre des représentants – Aya Addal",
+      "accessed": "2026-12-09"
     }
   ]
 }

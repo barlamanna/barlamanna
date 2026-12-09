@@ -4,18 +4,27 @@
     "ar": "محمد توفلة",
     "fr": "Mohamed Toufalla"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/218.JPG?itok=7A_he4q7",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mtoufalla",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758905"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mtoufalla"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4544",
-      "title": "Hespress – Élections 2026, Mohamed Toufalla",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mtoufalla",
+      "title": "Chambre des représentants – Mohamed Toufalla",
+      "accessed": "2026-12-09"
     }
   ]
 }

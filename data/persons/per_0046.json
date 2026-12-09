@@ -5,18 +5,26 @@
     "fr": "Abdellah El Boukili"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/040.JPG?itok=ytS4Jgj1",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-boukili",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758728"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "ael-boukili"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3371",
-      "title": "Hespress – Élections 2026, Abdellah El Boukili",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-boukili",
+      "title": "Chambre des représentants – Abdellah El Boukili",
+      "accessed": "2026-12-09"
     }
   ]
 }

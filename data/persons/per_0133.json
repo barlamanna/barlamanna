@@ -5,18 +5,26 @@
     "fr": "Mostafa Brahimi"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/110.JPG?itok=t3h7wf8u",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbrahimi",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758719"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mbrahimi"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3830",
-      "title": "Hespress – Élections 2026, Mostafa Brahimi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbrahimi",
+      "title": "Chambre des représentants – Mostafa Brahimi",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

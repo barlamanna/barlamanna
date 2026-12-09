@@ -1,15 +1,26 @@
 {
   "id": "per_0374",
   "name": {
-    "ar": "النعمة عيلة"
+    "ar": "النعمة عيلة",
+    "fr": "Enaama Ailla"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/383.jpg?itok=e6Y01su6",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/eailla",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "eailla"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4916",
-      "title": "Hespress – Élections 2026, النعمة عيلة",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/eailla",
+      "title": "Chambre des représentants – Enaama Ailla",
+      "accessed": "2026-12-09"
     }
   ]
 }

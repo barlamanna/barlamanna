@@ -4,12 +4,23 @@
     "ar": "عبد اللطيف حرشيش",
     "fr": "Abdellatif Harchich"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/164.JPG?itok=noKBCeMX",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aharchich",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aharchich"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4295",
-      "title": "Hespress – Élections 2026, Abdellatif Harchich",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aharchich",
+      "title": "Chambre des représentants – Abdellatif Harchich",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,12 +5,22 @@
     "fr": "Meryem Bouaida"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/385.JPG?itok=mIxURSeZ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbouaida",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbouaida"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4913",
-      "title": "Hespress – Élections 2026, Meryem Bouaida",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbouaida",
+      "title": "Chambre des représentants – Myriam Bouaida",
+      "accessed": "2026-12-09"
     }
   ]
 }

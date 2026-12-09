@@ -4,12 +4,23 @@
     "ar": "اسماعيل كرام",
     "fr": "Ismail Karam"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/272.jpg?itok=sHeqcPiq",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ikaram",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ikaram"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4756",
-      "title": "Hespress – Élections 2026, Ismail Karam",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ikaram",
+      "title": "Chambre des représentants – Ismail Karam",
+      "accessed": "2026-12-09"
     }
   ]
 }

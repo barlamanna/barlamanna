@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "ND"
   },
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/%D8%B4%D8%B9%D8%A7%D8%B1_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86_%D8%A7%D9%84%D8%AC%D8%AF%D8%AF.png",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%B9%D8%A7%D8%B1_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86_%D8%A7%D9%84%D8%AC%D8%AF%D8%AF.png",
+    "license": "CC-BY-SA-4.0",
+    "author": "الديمقراطيين الجدد"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",

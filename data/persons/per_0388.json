@@ -5,12 +5,17 @@
     "fr": "Asmae Ouba"
   },
   "gender": "female",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aaoubba"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4994",
-      "title": "Hespress – Élections 2026, Asmae Ouba",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aaoubba",
+      "title": "Chambre des représentants – Asmae Aoubba",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,12 +5,22 @@
     "fr": "Khalil Es-sadiki"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/086.jpg?itok=ErThiM4p",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kes-sadiki",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kes-sadiki"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3574",
-      "title": "Hespress – Élections 2026, Khalil Es-sadiki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kes-sadiki",
+      "title": "Chambre des représentants – Khalil Es-Sadiki",
+      "accessed": "2026-12-09"
     }
   ]
 }

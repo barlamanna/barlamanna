@@ -1,20 +1,30 @@
 {
   "id": "per_0198",
   "name": {
-    "ar": "نبيلة منيب"
+    "ar": "نبيلة منيب",
+    "fr": "Nabila Mounib"
+  },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/156.jpg?itok=497FJGiR",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nmounib",
+    "license": "unknown"
   },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q3334717"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "nmounib"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4353",
-      "title": "Hespress – Élections 2026, نبيلة منيب",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nmounib",
+      "title": "Chambre des représentants – Nabila Mounib",
+      "accessed": "2026-12-09"
     }
   ]
 }

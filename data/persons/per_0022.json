@@ -5,12 +5,22 @@
     "fr": "Amin El Bakkali Ettaheri"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/023.jpg?itok=P7SOuKKp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-bakkali-ettaheri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ael-bakkali-ettaheri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3286",
-      "title": "Hespress – Élections 2026, Amin El Bakkali Ettaheri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-bakkali-ettaheri",
+      "title": "Chambre des représentants – Amin El Bakkali Ettaheri",
+      "accessed": "2026-12-09"
     }
   ]
 }

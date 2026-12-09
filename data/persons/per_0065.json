@@ -1,15 +1,26 @@
 {
   "id": "per_0065",
   "name": {
-    "ar": "مليكة حوليش"
+    "ar": "مليكة حوليش",
+    "fr": "Malika Houllich"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/318.JPG?itok=xZAcHxDf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mhoullich",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mhoullich"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3504",
-      "title": "Hespress – Élections 2026, مليكة حوليش",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mhoullich",
+      "title": "Chambre des représentants – Malika Houllich",
+      "accessed": "2026-12-09"
     }
   ]
 }

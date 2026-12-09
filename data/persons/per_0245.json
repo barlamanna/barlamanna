@@ -4,12 +4,23 @@
     "ar": "ياسر قنديل",
     "fr": "Yasser Kandil"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/208.JPG?itok=PHAkJgL3",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ykandil",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ykandil"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4218",
-      "title": "Hespress – Élections 2026, Yasser Kandil",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ykandil",
+      "title": "Chambre des représentants – Yassir Kandil",
+      "accessed": "2026-12-09"
     }
   ]
 }

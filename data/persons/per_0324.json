@@ -4,12 +4,23 @@
     "ar": "لحسن ادعي",
     "fr": "Lahcen Oudai"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/259.jpg?itok=B6C8oTII",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/loudai",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "loudai"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4626",
-      "title": "Hespress – Élections 2026, Lahcen Oudai",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/loudai",
+      "title": "Chambre des représentants – Lahcen Oudai",
+      "accessed": "2026-12-09"
     }
   ]
 }

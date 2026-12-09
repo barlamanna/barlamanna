@@ -4,12 +4,23 @@
     "ar": "عماد الدين الريفي",
     "fr": "Imad Eddine Rifi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/098.jpg?itok=xdB-g5vJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/irifi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "irifi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3866",
-      "title": "Hespress – Élections 2026, Imad Eddine Rifi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/irifi",
+      "title": "Chambre des représentants – Imad Eddine Rifi",
+      "accessed": "2026-12-09"
     }
   ]
 }

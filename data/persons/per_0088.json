@@ -1,15 +1,26 @@
 {
   "id": "per_0088",
   "name": {
-    "ar": "مصطفى لخصم"
+    "ar": "مصطفى لخصم",
+    "fr": "Mustafa Lakhsem"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/073.JPG?itok=bKjpungY",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mlakhsem",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mlakhsem"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3620",
-      "title": "Hespress – Élections 2026, مصطفى لخصم",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mlakhsem",
+      "title": "Chambre des représentants – Mustafa Lakhsem",
+      "accessed": "2026-12-09"
     }
   ]
 }

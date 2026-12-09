@@ -5,12 +5,22 @@
     "fr": "Najat Ouyahya"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/371.JPG?itok=3-yRgdW9",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nouyahia",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nouyahia"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4696",
-      "title": "Hespress – Élections 2026, Najat Ouyahya",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nouyahia",
+      "title": "Chambre des représentants – Najate Ouyahia",
+      "accessed": "2026-12-09"
     }
   ]
 }

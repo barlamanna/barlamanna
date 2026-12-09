@@ -4,12 +4,23 @@
     "ar": "بدر الدين ناجح فوزي",
     "fr": "Badr Faouzi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/135.jpg?itok=mYL7rHc8",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bnajah-fouzi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bnajah-fouzi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3967",
-      "title": "Hespress – Élections 2026, Badr Faouzi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bnajah-fouzi",
+      "title": "Chambre des représentants – Badre-Eddine Najah Fouzi",
+      "accessed": "2026-12-09"
     }
   ]
 }

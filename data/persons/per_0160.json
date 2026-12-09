@@ -1,15 +1,26 @@
 {
   "id": "per_0160",
   "name": {
-    "ar": "فتيحة لحجوجي"
+    "ar": "فتيحة لحجوجي",
+    "fr": "Fatiha Lahjouji"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/339.jpg?itok=KK-bPTGr",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/flahjouji",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "flahjouji"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3951",
-      "title": "Hespress – Élections 2026, فتيحة لحجوجي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/flahjouji",
+      "title": "Chambre des représentants – Fatiha Lahjouji",
+      "accessed": "2026-12-09"
     }
   ]
 }

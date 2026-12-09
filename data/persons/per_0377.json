@@ -4,18 +4,27 @@
     "ar": "سيدي محمد سالم الجماني",
     "fr": "Sidi Mohammed Salem El Joumani"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/294.jpg?itok=wDs8zODc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sel-joumani",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758873"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "sel-joumani"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4944",
-      "title": "Hespress – Élections 2026, Sidi Mohammed Salem El Joumani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sel-joumani",
+      "title": "Chambre des représentants – Sidi Mohammed Salem El Joumani",
+      "accessed": "2026-12-09"
     }
   ]
 }

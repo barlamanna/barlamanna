@@ -4,18 +4,27 @@
     "ar": "الفاطمي رميد",
     "fr": "Elfatmi Ramid"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/159.jpg?itok=RGo1Xh6w",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/eramid",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758877"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "eramid"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4252",
-      "title": "Hespress – Élections 2026, Elfatmi Ramid",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/eramid",
+      "title": "Chambre des représentants – El Fatmi Ramid",
+      "accessed": "2026-12-09"
     }
   ]
 }

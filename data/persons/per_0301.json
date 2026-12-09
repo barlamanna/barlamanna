@@ -5,12 +5,22 @@
     "fr": "Nadia El Idrissi Slitine"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/369.jpg?itok=X6dSAnDu",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nel-idrissi-slitine",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nel-idrissi-slitine"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4586",
-      "title": "Hespress – Élections 2026, Nadia El Idrissi Slitine",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nel-idrissi-slitine",
+      "title": "Chambre des représentants – Nadia El Idrissi Slitine",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "طارق حنيش",
     "fr": "Tarik Hanich"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/219.JPG?itok=Stcvq-a6",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/thanich",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "thanich"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4543",
-      "title": "Hespress – Élections 2026, Tarik Hanich",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/thanich",
+      "title": "Chambre des représentants – Tarik Hanich",
+      "accessed": "2026-12-09"
     }
   ]
 }

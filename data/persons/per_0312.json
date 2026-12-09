@@ -4,18 +4,27 @@
     "ar": "مصطفى العمري",
     "fr": "Mustapha Elomari"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/249.JPG?itok=pc_48WOS",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-omari",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758824"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mel-omari"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4604",
-      "title": "Hespress – Élections 2026, Mustapha Elomari",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-omari",
+      "title": "Chambre des représentants – Mustapha El Omari",
+      "accessed": "2026-12-09"
     }
   ]
 }

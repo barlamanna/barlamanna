@@ -9,6 +9,11 @@
     "end_date": null,
     "sources": [
       {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/kibrahimi",
+        "title": "Chambre des représentants – Khalid Ibrahimi",
+        "accessed": "2026-12-09"
+      },
+      {
         "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/berrechid",
         "title": "Hespress – Élections 2026, Berrechid (résultats définitifs, Cour constitutionnelle)",
         "accessed": "2026-12-08",
@@ -24,10 +29,37 @@
     "end_date": null,
     "sources": [
       {
-        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/berrechid",
-        "title": "Hespress – Élections 2026, Berrechid (résultats définitifs, Cour constitutionnelle)",
-        "accessed": "2026-12-08",
-        "provisional": true
+        "url": "https://www.chambredesrepresentants.ma/fr/m/kibrahimi",
+        "title": "Chambre des représentants – Khalid Ibrahimi",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0234",
+    "organization_id": "org_group_istiqlal",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/kibrahimi",
+        "title": "Chambre des représentants – Khalid Ibrahimi",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0234",
+    "organization_id": "org_committee_interieur",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/kibrahimi",
+        "title": "Chambre des représentants – Khalid Ibrahimi",
+        "accessed": "2026-12-09"
       }
     ]
   }

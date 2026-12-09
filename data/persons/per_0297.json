@@ -4,12 +4,23 @@
     "ar": "فيصل الزرهوني",
     "fr": "Faical Zerhouni"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/243.jpg?itok=Vi7deHZu",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fzerhouni",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fzerhouni"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4435",
-      "title": "Hespress – Élections 2026, Faical Zerhouni",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fzerhouni",
+      "title": "Chambre des représentants – Faical Zerhouni",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "محمد باكيري",
     "fr": "Mohamed Bakiri"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/266.jpg?itok=gQJVimOp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbakiri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbakiri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4714",
-      "title": "Hespress – Élections 2026, Mohamed Bakiri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbakiri",
+      "title": "Chambre des représentants – Mohammed Bakiri",
+      "accessed": "2026-12-09"
     }
   ]
 }

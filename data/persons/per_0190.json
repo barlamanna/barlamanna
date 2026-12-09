@@ -5,12 +5,22 @@
     "fr": "Hala Zakrani"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/346.JPG?itok=zKe057MZ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hzakrani",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hzakrani"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4076",
-      "title": "Hespress – Élections 2026, Hala Zakrani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hzakrani",
+      "title": "Chambre des représentants – Hala Zakrani",
+      "accessed": "2026-12-09"
     }
   ]
 }

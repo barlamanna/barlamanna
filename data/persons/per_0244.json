@@ -4,12 +4,23 @@
     "ar": "عبد الفتاح عمار",
     "fr": "Abdelfattah Ammar"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/209.JPG?itok=T6ElOt9_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aammar",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aammar"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4217",
-      "title": "Hespress – Élections 2026, Abdelfattah Ammar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aammar",
+      "title": "Chambre des représentants – Abdelfattah Ammar",
+      "accessed": "2026-12-09"
     }
   ]
 }

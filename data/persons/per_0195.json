@@ -1,15 +1,26 @@
 {
   "id": "per_0195",
   "name": {
-    "ar": "للاة حفيضة امامي"
+    "ar": "للاة حفيضة امامي",
+    "fr": "Lalla Hafida Imami"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/343.JPG?itok=MiZhKwWg",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/limami",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "limami"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4081",
-      "title": "Hespress – Élections 2026, للاة حفيضة امامي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/limami",
+      "title": "Chambre des représentants – Lalla Hafida Imami",
+      "accessed": "2026-12-09"
     }
   ]
 }

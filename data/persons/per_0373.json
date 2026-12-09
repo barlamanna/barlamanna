@@ -5,12 +5,22 @@
     "fr": "Saloua Karmoun"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/387.JPG?itok=tULAmvZ5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sgarmoune",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sgarmoune"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4915",
-      "title": "Hespress – Élections 2026, Saloua Karmoun",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sgarmoune",
+      "title": "Chambre des représentants – Saloua Garmoune",
+      "accessed": "2026-12-09"
     }
   ]
 }

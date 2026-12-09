@@ -5,12 +5,22 @@
     "fr": "Hanane El Massi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/276.JPG?itok=tR-Y9OTB",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hel-massi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hel-massi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4777",
-      "title": "Hespress – Élections 2026, Hanane El Massi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hel-massi",
+      "title": "Chambre des représentants – Hanane El Massi",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

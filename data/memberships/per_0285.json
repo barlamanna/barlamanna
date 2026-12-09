@@ -9,6 +9,11 @@
     "end_date": null,
     "sources": [
       {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mbenfaida",
+        "title": "Chambre des représentants – Mokhtar Benfaida",
+        "accessed": "2026-12-09"
+      },
+      {
         "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/el-kelaa-des-sraghna",
         "title": "Hespress – Élections 2026, El Kelâa des Sraghna (résultats définitifs, Cour constitutionnelle)",
         "accessed": "2026-12-08",
@@ -24,10 +29,37 @@
     "end_date": null,
     "sources": [
       {
-        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/el-kelaa-des-sraghna",
-        "title": "Hespress – Élections 2026, El Kelâa des Sraghna (résultats définitifs, Cour constitutionnelle)",
-        "accessed": "2026-12-08",
-        "provisional": true
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mbenfaida",
+        "title": "Chambre des représentants – Mokhtar Benfaida",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0285",
+    "organization_id": "org_group_rni",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mbenfaida",
+        "title": "Chambre des représentants – Mokhtar Benfaida",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0285",
+    "organization_id": "org_committee_secteurs_productifs",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mbenfaida",
+        "title": "Chambre des représentants – Mokhtar Benfaida",
+        "accessed": "2026-12-09"
       }
     ]
   }

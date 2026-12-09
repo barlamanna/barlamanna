@@ -4,12 +4,23 @@
     "ar": "نادية بوهدود",
     "fr": "Nadia Bouhdoud"
   },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/277.jpg?itok=mOfrccUm",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nbouhdoud",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nbouhdoud"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4778",
-      "title": "Hespress – Élections 2026, Nadia Bouhdoud",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nbouhdoud",
+      "title": "Chambre des représentants – Nadia Bouhdoud",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,18 +5,26 @@
     "fr": "Mustapha Baitas"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/292.jpg?itok=sZK9wSWN",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbaitas",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758942"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mbaitas"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4858",
-      "title": "Hespress – Élections 2026, Mustapha Baitas",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbaitas",
+      "title": "Chambre des représentants – Mustapha Baitas",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

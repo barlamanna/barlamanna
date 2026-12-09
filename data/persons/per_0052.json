@@ -5,12 +5,22 @@
     "fr": "Mohamed El Horr"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/047.JPG?itok=NJtXZjfH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-hore",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mel-hore"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3415",
-      "title": "Hespress – Élections 2026, Mohamed El Horr",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-hore",
+      "title": "Chambre des représentants – Mohammed El-Hore",
+      "accessed": "2026-12-09"
     }
   ]
 }

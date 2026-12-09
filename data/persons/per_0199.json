@@ -4,12 +4,23 @@
     "ar": "محمد شباك",
     "fr": "Mohamed Chebbak"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/157.JPG?itok=72F06nqR",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mchebbak",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mchebbak"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4354",
-      "title": "Hespress – Élections 2026, Mohamed Chebbak",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mchebbak",
+      "title": "Chambre des représentants – Mohamed Chebbak",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "عبد العالي بروكي",
     "fr": "Abdelaali Barouki"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/138.jpg?itok=RmfgjEMv",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abarouki",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abarouki"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3985",
-      "title": "Hespress – Élections 2026, Abdelaali Barouki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abarouki",
+      "title": "Chambre des représentants – Abdelaali Barouki",
+      "accessed": "2026-12-09"
     }
   ]
 }

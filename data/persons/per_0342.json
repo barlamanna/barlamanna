@@ -4,18 +4,27 @@
     "ar": "الحسين ازوكاغ",
     "fr": "Lahoucine Azougagh"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/273.JPG?itok=SmMKZgUB",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lazougagh",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96954158"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "lazougagh"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4755",
-      "title": "Hespress – Élections 2026, Lahoucine Azougagh",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lazougagh",
+      "title": "Chambre des représentants – Lahoucine Azougagh",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,18 +4,27 @@
     "ar": "عبد العزيز ابا",
     "fr": "Abdelaziz Abba"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/picture-297.jpg?itok=jgtulZt3",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aabba",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758991"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "aabba"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4964",
-      "title": "Hespress – Élections 2026, Abdelaziz Abba",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aabba",
+      "title": "Chambre des représentants – Abdelaziz Abba",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "الحسن الباز",
     "fr": "Lahcen Baz"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/281.JPG?itok=BmyxdWDG",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lel-baze",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lel-baze"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4799",
-      "title": "Hespress – Élections 2026, Lahcen Baz",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lel-baze",
+      "title": "Chambre des représentants – Lahcen El Baze",
+      "accessed": "2026-12-09"
     }
   ]
 }

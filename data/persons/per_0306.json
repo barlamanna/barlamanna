@@ -5,12 +5,22 @@
     "fr": "Meryem El Kanouni"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/366.jpg?itok=gHjGNI6r",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-kanouni",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mel-kanouni"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4591",
-      "title": "Hespress – Élections 2026, Meryem El Kanouni",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-kanouni",
+      "title": "Chambre des représentants – Meryem El Kanouni",
+      "accessed": "2026-12-09"
     }
   ]
 }

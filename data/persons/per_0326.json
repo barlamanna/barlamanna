@@ -4,12 +4,23 @@
     "ar": "الحسين وعلال",
     "fr": "Lhoussaine Ouallal"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/262.jpg?itok=-fFHCrsW",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/louallal",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "louallal"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4641",
-      "title": "Hespress – Élections 2026, Lhoussaine Ouallal",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/louallal",
+      "title": "Chambre des représentants – Lhoussaine Ouallal",
+      "accessed": "2026-12-09"
     }
   ]
 }

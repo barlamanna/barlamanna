@@ -4,18 +4,27 @@
     "ar": "رشيد التامك",
     "fr": "Rachid Tamek"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/287.JPG?itok=2t43gloc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rtamek",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758594"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "rtamek"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4847",
-      "title": "Hespress – Élections 2026, Rachid Tamek",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rtamek",
+      "title": "Chambre des représentants – Rachid Tamek",
+      "accessed": "2026-12-09"
     }
   ]
 }

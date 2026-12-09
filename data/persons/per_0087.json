@@ -4,12 +4,23 @@
     "ar": "الحسن شهبي",
     "fr": "Hassan Chahbi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/071.JPG?itok=aSfl3MDv",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/echahbi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "echahbi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3701",
-      "title": "Hespress – Élections 2026, Hassan Chahbi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/echahbi",
+      "title": "Chambre des représentants – El Hassane Chahbi",
+      "accessed": "2026-12-09"
     }
   ]
 }

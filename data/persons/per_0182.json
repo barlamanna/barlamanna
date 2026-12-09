@@ -4,18 +4,27 @@
     "ar": "صالح اوغبال",
     "fr": "Saleh Aourhebal"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/145.jpg?itok=aQKYznXU",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/saourhebal",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758915"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "saourhebal"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4058",
-      "title": "Hespress – Élections 2026, Saleh Aourhebal",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/saourhebal",
+      "title": "Chambre des représentants – Saleh Aourhebal",
+      "accessed": "2026-12-09"
     }
   ]
 }

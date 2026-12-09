@@ -4,18 +4,27 @@
     "ar": "محمد زكراني",
     "fr": "Mhamed Zakrani"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/149.JPG?itok=HaYoVdeb",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mzakrani",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758929"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mzakrani"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4035",
-      "title": "Hespress – Élections 2026, Mhamed Zakrani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mzakrani",
+      "title": "Chambre des représentants – M'Hamed Zakrani",
+      "accessed": "2026-12-09"
     }
   ]
 }

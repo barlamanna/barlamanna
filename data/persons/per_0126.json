@@ -4,12 +4,23 @@
     "ar": "عزيز هناوي",
     "fr": "Aziz Hannaoui"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/101.JPG?itok=hNOStCL5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ahanaoui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ahanaoui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3886",
-      "title": "Hespress – Élections 2026, Aziz Hannaoui",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ahanaoui",
+      "title": "Chambre des représentants – Aziz Hanaoui",
+      "accessed": "2026-12-09"
     }
   ]
 }

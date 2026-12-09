@@ -5,12 +5,22 @@
     "fr": "Karim Boutahri"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/020.JPG?itok=ABiHyp_L",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kel-boutahiri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kel-boutahiri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3220",
-      "title": "Hespress – Élections 2026, Karim Boutahri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kel-boutahiri",
+      "title": "Chambre des représentants – Karim El Boutahiri",
+      "accessed": "2026-12-09"
     }
   ]
 }

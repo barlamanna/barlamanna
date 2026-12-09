@@ -4,12 +4,23 @@
     "ar": "محمد خي",
     "fr": "Mohamed Khay"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/059.JPG?itok=ufANyfGV",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mkhiyi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mkhiyi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3636",
-      "title": "Hespress – Élections 2026, Mohamed Khay",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mkhiyi",
+      "title": "Chambre des représentants – Mohamed Khiyi",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "المهدي لبتايت",
     "fr": "El Mehdi El Betait"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/285.JPG?itok=n8iHgmox",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ebtaite",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ebtaite"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4893",
-      "title": "Hespress – Élections 2026, El Mehdi El Betait",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ebtaite",
+      "title": "Chambre des représentants – El Mahdi Btaite",
+      "accessed": "2026-12-09"
     }
   ]
 }

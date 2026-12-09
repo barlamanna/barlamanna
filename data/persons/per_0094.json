@@ -5,18 +5,26 @@
     "fr": "Abdellatif El-fouikar"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/080.JPG?itok=SLvtPEHx",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-fouikar",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758748"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "ael-fouikar"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3592",
-      "title": "Hespress – Élections 2026, Abdellatif El-fouikar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-fouikar",
+      "title": "Chambre des représentants – Abdellatif El-Fouikar",
+      "accessed": "2026-12-09"
     }
   ]
 }

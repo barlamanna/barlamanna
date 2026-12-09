@@ -4,12 +4,23 @@
     "ar": "منال بادل",
     "fr": "Manal Badel"
   },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/199.jpg?itok=YdY3l4gS",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbadil",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbadil"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4154",
-      "title": "Hespress – Élections 2026, Manal Badel",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbadil",
+      "title": "Chambre des représentants – Manal Badil",
+      "accessed": "2026-12-09"
     }
   ]
 }

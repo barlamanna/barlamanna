@@ -5,12 +5,17 @@
     "fr": "Houda El Mghari El Mebred"
   },
   "gender": "female",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "llamghari-moubarrad"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3500",
-      "title": "Hespress – Élections 2026, Houda El Mghari El Mebred",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/llamghari-moubarrad",
+      "title": "Chambre des représentants – Lalla Houda Lamghari Moubarrad",
+      "accessed": "2026-12-09"
     }
   ]
 }

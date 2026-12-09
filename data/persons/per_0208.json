@@ -5,18 +5,26 @@
     "fr": "Adil El Bitar"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/163.jpg?itok=N0HM8ffp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aelbitar",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758642"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "aelbitar"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4297",
-      "title": "Hespress – Élections 2026, Adil El Bitar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aelbitar",
+      "title": "Chambre des représentants – Adil Elbitar",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

@@ -4,12 +4,23 @@
     "ar": "كريم الزيادي",
     "fr": "Karim Ziady"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/195.jpg?itok=qpn3U_Vp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kziady",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kziady"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4176",
-      "title": "Hespress – Élections 2026, Karim Ziady",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kziady",
+      "title": "Chambre des représentants – Karim Ziady",
+      "accessed": "2026-12-09"
     }
   ]
 }

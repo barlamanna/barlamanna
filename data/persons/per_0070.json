@@ -4,12 +4,23 @@
     "ar": "محسن أزمي حسني",
     "fr": "Mohcine Azmi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/054.jpg?itok=cDuQUKlo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mazami-hassani",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mazami-hassani"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3658",
-      "title": "Hespress – Élections 2026, Mohcine Azmi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mazami-hassani",
+      "title": "Chambre des représentants – Mouhcine Azami-Hassani",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -1,15 +1,26 @@
 {
   "id": "per_0113",
   "name": {
-    "ar": "صفية اللبار"
+    "ar": "صفية اللبار",
+    "fr": "Sofia Lebbar"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/329.JPG?itok=mMQQQtal",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/slebbar",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "slebbar"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3723",
-      "title": "Hespress – Élections 2026, صفية اللبار",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/slebbar",
+      "title": "Chambre des représentants – Sofia Lebbar",
+      "accessed": "2026-12-09"
     }
   ]
 }

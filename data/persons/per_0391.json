@@ -4,18 +4,27 @@
     "ar": "محمد بوبكر",
     "fr": "Mohammed Boubakr"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/304.JPG?itok=hyhoHyTL",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mboubakr",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758699"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mboubakr"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/5011",
-      "title": "Hespress – Élections 2026, Mohammed Boubakr",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mboubakr",
+      "title": "Chambre des représentants – Mohammed Boubakr",
+      "accessed": "2026-12-09"
     }
   ]
 }

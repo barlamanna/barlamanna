@@ -1,15 +1,26 @@
 {
   "id": "per_0110",
   "name": {
-    "ar": "كنزة الزاهر"
+    "ar": "كنزة الزاهر",
+    "fr": "Kenza Ez-Zaher"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/324.JPG?itok=fUR9IKaC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kzaher",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kzaher"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3720",
-      "title": "Hespress – Élections 2026, كنزة الزاهر",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kzaher",
+      "title": "Chambre des représentants – Kenza Ez-Zaher",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,12 +5,22 @@
     "fr": "Abdelouahed Boulaich"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/001.jpg?itok=QKgZB7eO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aboulaich",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aboulaich"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3304",
-      "title": "Hespress – Élections 2026, Abdelouahed Boulaich",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aboulaich",
+      "title": "Chambre des représentants – Abdelouahid Boulaich",
+      "accessed": "2026-12-09"
     }
   ]
 }

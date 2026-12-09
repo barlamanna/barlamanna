@@ -5,12 +5,22 @@
     "fr": "Sanae Akki"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/377.jpg?itok=Zid1oKPi",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sagga",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sagga"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4832",
-      "title": "Hespress – Élections 2026, Sanae Akki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sagga",
+      "title": "Chambre des représentants – Sana Agga",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "رجاء مسو",
     "fr": "Rajae Massou"
   },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/267.jpg?itok=Zotq8sKU",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rmessou",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rmessou"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4717",
-      "title": "Hespress – Élections 2026, Rajae Massou",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rmessou",
+      "title": "Chambre des représentants – Raja Messou",
+      "accessed": "2026-12-09"
     }
   ]
 }

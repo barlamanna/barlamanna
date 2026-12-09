@@ -5,12 +5,22 @@
     "fr": "Kenza Kayouh"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/378.jpg?itok=fT7i61uu",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kkayouh",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kkayouh"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4829",
-      "title": "Hespress – Élections 2026, Kenza Kayouh",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kkayouh",
+      "title": "Chambre des représentants – Kenza Kayouh",
+      "accessed": "2026-12-09"
     }
   ]
 }

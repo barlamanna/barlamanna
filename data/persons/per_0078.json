@@ -4,18 +4,27 @@
     "ar": "العباس الومغاري",
     "fr": "Elabbes Mrhari"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/065.JPG?itok=5YuXxYdT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/emrhari",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758936"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "emrhari"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3679",
-      "title": "Hespress – Élections 2026, Elabbes Mrhari",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/emrhari",
+      "title": "Chambre des représentants – Elabbes Mrhari",
+      "accessed": "2026-12-09"
     }
   ]
 }

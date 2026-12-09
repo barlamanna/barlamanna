@@ -4,12 +4,23 @@
     "ar": "التهامي محمدي",
     "fr": "Tihami Mohammadi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/180.JPG?itok=rqt3xiWV",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/tmhamdi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "tmhamdi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4113",
-      "title": "Hespress – Élections 2026, Tihami Mohammadi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/tmhamdi",
+      "title": "Chambre des représentants – Touhami M'Hamdi",
+      "accessed": "2026-12-09"
     }
   ]
 }

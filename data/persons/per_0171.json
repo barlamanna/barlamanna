@@ -1,14 +1,26 @@
 {
   "id": "per_0171",
   "name": {
-    "ar": "محمد شوقي"
+    "ar": "محمد شوقي",
+    "fr": "Mohamed Chaouki"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/136.jpg?itok=m2fWhpdz",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mchaouki136",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mchaouki136"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3968",
-      "title": "Hespress – Élections 2026, محمد شوقي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mchaouki136",
+      "title": "Chambre des représentants – Mohamed Chaouki",
+      "accessed": "2026-12-09"
     }
   ]
 }

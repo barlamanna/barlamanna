@@ -5,12 +5,22 @@
     "fr": "Ahmed Dakkaki"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/067.JPG?itok=XeX0csl9",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/adakkaki",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "adakkaki"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3520",
-      "title": "Hespress – Élections 2026, Ahmed Dakkaki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/adakkaki",
+      "title": "Chambre des représentants – Ahmed Dakkaki",
+      "accessed": "2026-12-09"
     }
   ]
 }

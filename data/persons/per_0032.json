@@ -5,12 +5,22 @@
     "fr": "Majdouline Rouzi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/313.jpg?itok=lBFBIz2q",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mrouzi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mrouzi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3354",
-      "title": "Hespress – Élections 2026, Majdouline Rouzi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mrouzi",
+      "title": "Chambre des représentants – Majdouline Rouzi",
+      "accessed": "2026-12-09"
     }
   ]
 }

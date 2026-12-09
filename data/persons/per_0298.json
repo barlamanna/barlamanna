@@ -4,18 +4,27 @@
     "ar": "رشيد صابر",
     "fr": "Rachid Sabir"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/244.JPG?itok=Ke5foQ3K",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rsabir",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q130419668"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "rsabir"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4436",
-      "title": "Hespress – Élections 2026, Rachid Sabir",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rsabir",
+      "title": "Chambre des représentants – Rachid Sabir",
+      "accessed": "2026-12-09"
     }
   ]
 }

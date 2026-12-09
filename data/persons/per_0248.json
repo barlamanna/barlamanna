@@ -1,14 +1,26 @@
 {
   "id": "per_0248",
   "name": {
-    "ar": "العربي شريعي"
+    "ar": "العربي شريعي",
+    "fr": "Larbi Chariai"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/204.JPG?itok=O77MhIjr",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lchariai",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lchariai"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4193",
-      "title": "Hespress – Élections 2026, العربي شريعي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lchariai",
+      "title": "Chambre des représentants – Larbi Chariai",
+      "accessed": "2026-12-09"
     }
   ]
 }

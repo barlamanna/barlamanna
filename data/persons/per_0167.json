@@ -4,12 +4,23 @@
     "ar": "فاضل براس",
     "fr": "Fadil Barrass"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/133.jpg?itok=VspmWZyf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fbarrass",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fbarrass"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4017",
-      "title": "Hespress – Élections 2026, Fadil Barrass",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fbarrass",
+      "title": "Chambre des représentants – Fadil Barrass",
+      "accessed": "2026-12-09"
     }
   ]
 }

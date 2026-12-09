@@ -4,12 +4,23 @@
     "ar": "ابراهيم بنجلول",
     "fr": "Brahim Benjelloun"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/235.JPG?itok=dHZcuRN0",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bbenjelloul",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bbenjelloul"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4481",
-      "title": "Hespress – Élections 2026, Brahim Benjelloun",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bbenjelloul",
+      "title": "Chambre des représentants – Brahim Benjelloul",
+      "accessed": "2026-12-09"
     }
   ]
 }

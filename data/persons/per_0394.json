@@ -5,12 +5,22 @@
     "fr": "Zineb El Kouri"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/393.JPG?itok=ogYkdVZG",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/zelkouri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "zelkouri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/5047",
-      "title": "Hespress – Élections 2026, Zineb El Kouri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/zelkouri",
+      "title": "Chambre des représentants – Zineb Elkouri",
+      "accessed": "2026-12-09"
     }
   ]
 }

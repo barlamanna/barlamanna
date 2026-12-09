@@ -5,6 +5,12 @@
     "fr": "Omar Hejira"
   },
   "gender": "male",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/%28Omar_Hejira%29_Refugiados%2C_LGTBIfobia%2C_racismo_y_violencia_contra_la_infancia%2C_ejes_de_tercera_sesi%C3%B3n_del_Foro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:(Omar_Hejira)_Refugiados,_LGTBIfobia,_racismo_y_violencia_contra_la_infancia,_ejes_de_tercera_sesi%C3%B3n_del_Foro.jpg",
+    "license": "CC-BY-4.0",
+    "author": "Diario de Madrid"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",

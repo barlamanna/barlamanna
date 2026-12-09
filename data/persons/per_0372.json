@@ -5,12 +5,22 @@
     "fr": "Fatima-Zahra Kouiss"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/386.jpg?itok=53oeUrn0",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fkouis",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fkouis"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4914",
-      "title": "Hespress – Élections 2026, Fatima-Zahra Kouiss",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fkouis",
+      "title": "Chambre des représentants – Fatma Zahra Kouis",
+      "accessed": "2026-12-09"
     }
   ]
 }

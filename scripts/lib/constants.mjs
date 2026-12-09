@@ -4,7 +4,7 @@
  * une correction de documentation le dernier (1.0.1). Tout changement
  * cassant (renommer, supprimer, couper un champ) passe par /v2/.
  */
-export const SCHEMA_VERSION = '1.0.0';
+export const SCHEMA_VERSION = '1.1.0';
 
 export const API_PREFIX = 'v1';
 

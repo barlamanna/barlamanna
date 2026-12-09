@@ -4,12 +4,23 @@
     "ar": "لحسن الاجوادي",
     "fr": "Hassan Ajouaji"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/225.JPG?itok=mRVZAQwT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lel-ajouady",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lel-ajouady"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4450",
-      "title": "Hespress – Élections 2026, Hassan Ajouaji",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lel-ajouady",
+      "title": "Chambre des représentants – Lahssen El Ajouady",
+      "accessed": "2026-12-09"
     }
   ]
 }

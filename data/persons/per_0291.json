@@ -4,12 +4,23 @@
     "ar": "عبداللطيف صنديل",
     "fr": "Abdellatif Sandil"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/236.JPG?itok=Zs380WfH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/asandil",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "asandil"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4465",
-      "title": "Hespress – Élections 2026, Abdellatif Sandil",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/asandil",
+      "title": "Chambre des représentants – Abdellatif Sandil",
+      "accessed": "2026-12-09"
     }
   ]
 }
