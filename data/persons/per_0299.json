@@ -4,6 +4,12 @@
     "ar": "يوسف الرويجل",
     "fr": "Youssef Rouijel"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758690"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4499",

@@ -5,6 +5,12 @@
     "fr": "Redouan Nouinou"
   },
   "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758850"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3322",

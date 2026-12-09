@@ -4,6 +4,12 @@
     "ar": "عبد العزيز الوادكي",
     "fr": "Abdelaziz El Ouadgui"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758658"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3235",

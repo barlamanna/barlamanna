@@ -4,6 +4,12 @@
     "ar": "رضا بوكمازي",
     "fr": "Reda Bougemazi"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758922"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4431",

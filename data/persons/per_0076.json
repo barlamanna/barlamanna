@@ -5,6 +5,12 @@
     "fr": "Abdellah Bouanou"
   },
   "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q65499770"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3677",

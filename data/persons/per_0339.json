@@ -5,6 +5,12 @@
     "fr": "Khalid Chennak"
   },
   "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758612"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4735",

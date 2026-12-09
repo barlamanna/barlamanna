@@ -4,6 +4,12 @@
     "ar": "مولاي زبير حبدي",
     "fr": "Moulay Zoubir Habaddi"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758940"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4929",

@@ -4,6 +4,12 @@
     "ar": "عبد الغني مخداد",
     "fr": "Abdelghani Makhdad"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96759009"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4219",

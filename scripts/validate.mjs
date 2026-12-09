@@ -14,10 +14,21 @@ const problems = schemaProblems.some((p) => p.level === 'error')
   ? schemaProblems
   : [...schemaProblems, ...checkConsistency(dataset)];
 
+const allWarnings = process.argv.includes('--all-warnings');
 const errors = problems.filter((p) => p.level === 'error');
 const warnings = problems.filter((p) => p.level === 'warning');
+const provisionalMsg = 'contient une source provisoire (presse) à confirmer';
+const provisionalWarnings = warnings.filter((p) => p.message === provisionalMsg);
+const otherWarnings = warnings.filter((p) => p.message !== provisionalMsg);
 
-for (const p of warnings) console.warn(`⚠ ${p.file} : ${p.message}`);
+for (const p of otherWarnings) console.warn(`⚠ ${p.file} : ${p.message}`);
+if (allWarnings || provisionalWarnings.length <= 10) {
+  for (const p of provisionalWarnings) console.warn(`⚠ ${p.file} : ${p.message}`);
+} else {
+  console.warn(
+    `⚠ ${provisionalWarnings.length} fichier(s) contiennent une source provisoire (presse) à confirmer (--all-warnings pour tout lister)`,
+  );
+}
 for (const p of errors) console.error(`✗ ${p.file} : ${p.message}`);
 
 console.log(

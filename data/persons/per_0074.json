@@ -4,6 +4,12 @@
     "ar": "عزيز اللبار",
     "fr": "Aziz Lebbar"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96759022"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3638",

@@ -4,6 +4,12 @@
     "ar": "عبد الحق الشفيق",
     "fr": "Abdelhak Chafik"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758669"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4372",

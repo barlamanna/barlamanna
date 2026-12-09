@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "PJD"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q1255232"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/partis",

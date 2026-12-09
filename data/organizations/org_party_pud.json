@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "PUD"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q3366295"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/partis",

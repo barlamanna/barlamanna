@@ -4,6 +4,12 @@
     "ar": "مصطفى العمري",
     "fr": "Mustapha Elomari"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758824"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4604",

@@ -4,6 +4,12 @@
     "ar": "عبد الله بيلات",
     "fr": "Abdellah Baillat"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758836"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4975",

@@ -4,6 +4,12 @@
     "ar": "الحسين بوزحاي",
     "fr": "Lahoucine Bouzihay"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758880"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4816",

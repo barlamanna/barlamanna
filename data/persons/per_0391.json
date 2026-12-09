@@ -4,6 +4,12 @@
     "ar": "محمد بوبكر",
     "fr": "Mohammed Boubakr"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758699"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/5011",

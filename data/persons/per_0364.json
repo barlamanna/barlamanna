@@ -4,6 +4,12 @@
     "ar": "رشيد التامك",
     "fr": "Rachid Tamek"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758594"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4847",

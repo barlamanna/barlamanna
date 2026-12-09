@@ -17,9 +17,11 @@ const version = process.env.BARLAMANNA_VERSION ?? `${today.replaceAll('-', '.')}
 
 const dataset = await loadDataset();
 const validators = await loadValidators();
-const errors = [...checkSchemas(dataset, validators), ...checkConsistency(dataset)].filter(
-  (p) => p.level === 'error',
-);
+const schemaProblems = checkSchemas(dataset, validators);
+const problems = schemaProblems.some((p) => p.level === 'error')
+  ? schemaProblems
+  : [...schemaProblems, ...checkConsistency(dataset)];
+const errors = problems.filter((p) => p.level === 'error');
 if (errors.length > 0) {
   for (const p of errors) console.error(`✗ ${p.file} : ${p.message}`);
   console.error('Build annulé : corriger les erreurs (npm run validate).');

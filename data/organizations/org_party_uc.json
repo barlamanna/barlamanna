@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "UC"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q3550065"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/partis",

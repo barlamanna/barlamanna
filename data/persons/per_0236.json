@@ -4,6 +4,12 @@
     "ar": "صابر الكياف",
     "fr": "Saber Kiaf"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758738"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4157",

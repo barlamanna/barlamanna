@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "PI"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q477273"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/partis",
