@@ -24,6 +24,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758876"
+    },
+    {
       "scheme": "chambre",
       "identifier": "mbenattia20162021"
     }

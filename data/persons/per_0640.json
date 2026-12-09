@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758986"
+    },
+    {
       "scheme": "chambre",
       "identifier": "ablilamoulay20162021"
     }

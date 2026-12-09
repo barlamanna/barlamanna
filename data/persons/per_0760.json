@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758835"
+    },
+    {
       "scheme": "chambre",
       "identifier": "ebendriouich20162021"
     }

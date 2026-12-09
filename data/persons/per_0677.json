@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96759014"
+    },
+    {
       "scheme": "chambre",
       "identifier": "mezzahraoui20162021"
     }

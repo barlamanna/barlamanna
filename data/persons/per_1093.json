@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q3319000"
+    },
+    {
       "scheme": "chambre",
       "identifier": "mameur-2011-2016"
     }

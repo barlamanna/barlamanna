@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758675"
+    },
+    {
       "scheme": "chambre",
       "identifier": "saitbouali20162021"
     }

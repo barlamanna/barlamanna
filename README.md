@@ -41,6 +41,9 @@ Les fichiers sont publiés à chaque validation sur GitHub Pages :
 | `/v1/terms.json` | Liste des législatures avec nombre de députés et mandats actifs |
 | `/v1/terms/{id}/deputies.json` | Tous les députés d'une législature donnée (`term_9` … `term_12`) |
 | `/v1/terms/{id}/deputies.csv` | Export tableur (UTF-8 BOM) d'une législature donnée |
+| `/v1/insights/party-switches.json` | Changements de parti entre législatures (flux Sankey et fiches) |
+| `/v1/insights/tenure.json` | Renouvellement, ancienneté, parité et sièges par parti (2011–2031) |
+| `/v1/insights/constituencies.json` | Historique multi-législatures par circonscription |
 | `/v1/changes.json` | Fil chronologique inverse des vacances, remplacements et nominations |
 | `/v1/changes.xml` | Flux RSS 2.0 des changements institutionnels |
 | `/v1/areas.json` | Régions, provinces, circonscriptions, correspondance province → circonscription |

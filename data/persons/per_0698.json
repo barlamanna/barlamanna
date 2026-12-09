@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758924"
+    },
+    {
       "scheme": "chambre",
       "identifier": "melatmani20162021"
     }
