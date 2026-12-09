@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "MP"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q1471276"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/partis",

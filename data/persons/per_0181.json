@@ -4,6 +4,12 @@
     "ar": "نبيل صبري",
     "fr": "Nabil Sabri"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758757"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4057",

@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "ND"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q90573914"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/partis",

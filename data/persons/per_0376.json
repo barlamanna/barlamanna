@@ -5,6 +5,12 @@
     "fr": "Hassan Derham"
   },
   "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q3128131"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4943",

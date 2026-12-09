@@ -3,6 +3,12 @@
   "name": {
     "ar": "عبد العزيز باريك"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q141911689"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4654",

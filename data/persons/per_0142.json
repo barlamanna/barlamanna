@@ -4,6 +4,12 @@
     "ar": "محمد لحموش",
     "fr": "Mohamed Lahmouch"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758882"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3738",

@@ -5,6 +5,12 @@
     "fr": "Fatima Ezzahra El Mansouri"
   },
   "gender": "female",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q3067221"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4576",

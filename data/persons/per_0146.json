@@ -4,6 +4,12 @@
     "ar": "السعد ابن زروال",
     "fr": "Saad Ben Zeroual"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758591"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3926",

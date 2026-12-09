@@ -4,6 +4,12 @@
     "ar": "احمد بريجة",
     "fr": "Ahmed Brija"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758907"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4272",

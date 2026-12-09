@@ -5,6 +5,12 @@
     "fr": "Mohamed Chouki"
   },
   "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q138307248"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3558",

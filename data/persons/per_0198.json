@@ -3,6 +3,12 @@
   "name": {
     "ar": "نبيلة منيب"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q3334717"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4353",

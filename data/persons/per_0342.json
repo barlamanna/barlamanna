@@ -4,6 +4,12 @@
     "ar": "الحسين ازوكاغ",
     "fr": "Lahoucine Azougagh"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96954158"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4755",

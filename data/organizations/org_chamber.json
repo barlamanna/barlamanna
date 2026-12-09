@@ -6,6 +6,12 @@
     "fr": "Chambre des représentants"
   },
   "seats": 395,
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q1572773"
+    }
+  ],
   "sources": [
     {
       "url": "https://maroc.ma/fr/actualites/legislatives-2026-les-resultats-definitifs-correspondent-parfaitement-aux-resultats-generaux",

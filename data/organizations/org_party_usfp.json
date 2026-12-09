@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "USFP"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q2297130"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/partis",

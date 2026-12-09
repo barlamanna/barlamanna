@@ -152,3 +152,17 @@ test('schéma : une circonscription locale a covers ou part_of + territory, pas 
   delete c.territory;
   assert.ok(errorsOf(checkSchemas(toDataset(data), validators)).length > 0);
 });
+
+test('replaced_by ne peut pas désigner la même personne ni un mandat ouvert', () => {
+  const selfData = fixtureDataset();
+  Object.assign(selfData.memberships.per_0002[0], {
+    end_date: '2027-02-15',
+    end_reason: 'resignation',
+    replaced_by: 'per_0002',
+  });
+  assert.ok(errorsOf(checkConsistency(toDataset(selfData))).some((p) => /même personne/.test(p.message)));
+
+  const openData = fixtureDataset();
+  openData.memberships.per_0002[0].replaced_by = 'per_0003';
+  assert.ok(errorsOf(checkConsistency(toDataset(openData))).some((p) => /end_date/.test(p.message)));
+});

@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "PAM"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q784586"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/partis",

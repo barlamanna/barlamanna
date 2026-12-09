@@ -4,6 +4,12 @@
     "ar": "محمد ادموسى",
     "fr": "Mohamed IdMoussa"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758927"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4452",

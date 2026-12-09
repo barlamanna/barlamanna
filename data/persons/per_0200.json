@@ -5,6 +5,12 @@
     "fr": "Amina Maelainine"
   },
   "gender": "female",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q55686763"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4371",

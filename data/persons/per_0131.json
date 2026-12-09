@@ -4,6 +4,12 @@
     "ar": "حسن عاريف",
     "fr": "Hassan Arif"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q65499473"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/3812",

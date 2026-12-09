@@ -5,6 +5,12 @@
     "fr": "Zakia Driouch"
   },
   "gender": "female",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q141143898"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4830",

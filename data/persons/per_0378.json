@@ -4,6 +4,12 @@
     "ar": "عبد العزيز ابا",
     "fr": "Abdelaziz Abba"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758991"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4964",

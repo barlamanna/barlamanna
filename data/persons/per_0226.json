@@ -4,6 +4,12 @@
     "ar": "نور الدين رفيق",
     "fr": "Noureddine Rafik"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758756"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4136",

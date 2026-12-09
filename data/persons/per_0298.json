@@ -4,6 +4,12 @@
     "ar": "رشيد صابر",
     "fr": "Rachid Sabir"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q130419668"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4436",

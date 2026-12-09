@@ -5,6 +5,12 @@
     "fr": "Nabila Rmili"
   },
   "gender": "female",
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q108699304"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4411",

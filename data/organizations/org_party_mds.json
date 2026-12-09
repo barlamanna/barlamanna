@@ -8,6 +8,12 @@
   "abbreviation": {
     "fr": "MDS"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q3326668"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/partis",

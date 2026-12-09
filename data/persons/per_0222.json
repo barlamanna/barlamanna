@@ -4,6 +4,12 @@
     "ar": "سعيد التدلاوي",
     "fr": "Said Tadlaoui"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758687"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4112",

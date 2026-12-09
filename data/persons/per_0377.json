@@ -4,6 +4,12 @@
     "ar": "سيدي محمد سالم الجماني",
     "fr": "Sidi Mohammed Salem El Joumani"
   },
+  "identifiers": [
+    {
+      "scheme": "wikidata",
+      "identifier": "Q96758873"
+    }
+  ],
   "sources": [
     {
       "url": "https://elections.hespress.com/fr/elections/2026/candidats/4944",

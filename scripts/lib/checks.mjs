@@ -66,6 +66,14 @@ export function checkConsistency(dataset) {
     ref(entry, 'area_id', areas, 'zone');
     ref(entry, 'term_id', terms, 'législature');
     ref(entry, 'replaced_by', persons, 'personne');
+    if (entry.value.replaced_by !== undefined) {
+      if (entry.value.replaced_by === entry.value.person_id) {
+        problems.push(error(where(entry), 'replaced_by ne peut pas désigner la même personne'));
+      }
+      if (entry.value.end_date === null) {
+        problems.push(error(where(entry), 'replaced_by nécessite une date de fin (end_date)'));
+      }
+    }
   }
   for (const entry of dataset.organizations) ref(entry, 'parent_id', organizations, 'organisation');
   for (const entry of dataset.terms) ref(entry, 'organization_id', organizations, 'organisation');
@@ -120,12 +128,21 @@ export function checkConsistency(dataset) {
 
   // Sources provisoires.
   for (const f of dataset.files.filter((f) => f.json)) {
-    if (JSON.stringify(f.json).includes('"provisional":true')) {
+    if (hasProvisionalSource(f.json)) {
       problems.push(warning(f.file, 'contient une source provisoire (presse) à confirmer'));
     }
   }
 
   return problems;
+}
+
+function hasProvisionalSource(node) {
+  if (Array.isArray(node)) return node.some(hasProvisionalSource);
+  if (!node || typeof node !== 'object') return false;
+  if (Array.isArray(node.sources) && node.sources.some((s) => s && s.provisional === true)) {
+    return true;
+  }
+  return Object.entries(node).some(([key, value]) => key !== 'sources' && hasProvisionalSource(value));
 }
 
 /**
