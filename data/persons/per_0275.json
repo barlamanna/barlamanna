@@ -5,18 +5,26 @@
     "fr": "Ahmed Touizi"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/226.jpg?itok=qg_TG8CN",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/atouizi",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q141741566"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "atouizi"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4451",
-      "title": "Hespress – Élections 2026, Ahmed Touizi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/atouizi",
+      "title": "Chambre des représentants – Ahmed Touizi",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

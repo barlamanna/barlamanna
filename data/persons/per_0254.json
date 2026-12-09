@@ -5,12 +5,22 @@
     "fr": "Fatima Ouachay"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/349.jpg?itok=u55uw-KC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fouechay",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fouechay"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4409",
-      "title": "Hespress – Élections 2026, Fatima Ouachay",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fouechay",
+      "title": "Chambre des représentants – Fatima Ouechay",
+      "accessed": "2026-12-09"
     }
   ]
 }

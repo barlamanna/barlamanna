@@ -4,12 +4,23 @@
     "ar": "حمان باحسين",
     "fr": "Hammane Bahssaine"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/147.JPG?itok=wsNkgi_u",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hbahsine",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hbahsine"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4056",
-      "title": "Hespress – Élections 2026, Hammane Bahssaine",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hbahsine",
+      "title": "Chambre des représentants – Houmane Bahsine",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -1,15 +1,26 @@
 {
   "id": "per_0370",
   "name": {
-    "ar": "مارية ودمين"
+    "ar": "مارية ودمين",
+    "fr": "Maria Oudmine"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/384.JPG?itok=zOw57YAu",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/moudmine384",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "moudmine384"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4912",
-      "title": "Hespress – Élections 2026, مارية ودمين",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/moudmine384",
+      "title": "Chambre des représentants – Maria Oudmine",
+      "accessed": "2026-12-09"
     }
   ]
 }

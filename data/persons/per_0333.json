@@ -1,15 +1,26 @@
 {
   "id": "per_0333",
   "name": {
-    "ar": "للا نزهة الشرقاوي"
+    "ar": "للا نزهة الشرقاوي",
+    "fr": "Lalla Nezha Cherkaoui"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/370.jpg?itok=oiirf2jp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lcherkaoui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lcherkaoui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4701",
-      "title": "Hespress – Élections 2026, للا نزهة الشرقاوي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lcherkaoui",
+      "title": "Chambre des représentants – Lalla Nezha Cherkaoui",
+      "accessed": "2026-12-09"
     }
   ]
 }

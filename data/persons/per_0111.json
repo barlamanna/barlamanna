@@ -1,15 +1,26 @@
 {
   "id": "per_0111",
   "name": {
-    "ar": "رشيدة حاميدي"
+    "ar": "رشيدة حاميدي",
+    "fr": "Rachida Hamidi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/323_0.jpg?itok=qItxOSXM",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rhamidi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rhamidi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3721",
-      "title": "Hespress – Élections 2026, رشيدة حاميدي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rhamidi",
+      "title": "Chambre des représentants – Rachida Hamidi",
+      "accessed": "2026-12-09"
     }
   ]
 }

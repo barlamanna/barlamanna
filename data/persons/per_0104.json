@@ -5,18 +5,26 @@
     "fr": "Khalid El Boukarai"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/089.jpg?itok=1oHVL_hJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kel-boukarai",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q41671395"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "kel-boukarai"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3576",
-      "title": "Hespress – Élections 2026, Khalid El Boukarai",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kel-boukarai",
+      "title": "Chambre des représentants – Khalid El Boukarai",
+      "accessed": "2026-12-09"
     }
   ]
 }

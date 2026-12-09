@@ -4,18 +4,27 @@
     "ar": "حسن عاريف",
     "fr": "Hassan Arif"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/106.JPG?itok=DhmhVTZC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/harif",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q65499473"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "harif"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3812",
-      "title": "Hespress – Élections 2026, Hassan Arif",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/harif",
+      "title": "Chambre des représentants – Hassan Arif",
+      "accessed": "2026-12-09"
     }
   ]
 }

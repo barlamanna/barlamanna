@@ -5,12 +5,22 @@
     "fr": "Abdelhaq Saidi"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/068.jpg?itok=GSwUYvkK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/asaidi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "asaidi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3521",
-      "title": "Hespress – Élections 2026, Abdelhaq Saidi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/asaidi",
+      "title": "Chambre des représentants – Abdelhak Saidi",
+      "accessed": "2026-12-09"
     }
   ]
 }

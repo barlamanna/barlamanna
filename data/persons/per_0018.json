@@ -4,12 +4,23 @@
     "ar": "عبد الخالق بسينطي",
     "fr": "Abdelkhalek Bissenti"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/017.JPG?itok=cIjdfKQC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abessente",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abessente"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3236",
-      "title": "Hespress – Élections 2026, Abdelkhalek Bissenti",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abessente",
+      "title": "Chambre des représentants – Abdelkhalak Bessente",
+      "accessed": "2026-12-09"
     }
   ]
 }

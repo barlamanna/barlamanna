@@ -4,12 +4,23 @@
     "ar": "الحسين الفاريسي",
     "fr": "El Houssaine El Farsi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/271.JPG?itok=w8oBplgz",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lel-farissi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lel-farissi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4754",
-      "title": "Hespress – Élections 2026, El Houssaine El Farsi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lel-farissi",
+      "title": "Chambre des représentants – Lahoussine El-Farissi",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -1,15 +1,26 @@
 {
   "id": "per_0031",
   "name": {
-    "ar": "رميساء الحسيوتي"
+    "ar": "رميساء الحسيوتي",
+    "fr": "Remaissaa El Hsayouti"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/310.jpg?itok=A8lmBEUJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rel-hsayouti",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rel-hsayouti"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3353",
-      "title": "Hespress – Élections 2026, رميساء الحسيوتي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rel-hsayouti",
+      "title": "Chambre des représentants – Remaissaa El Hsayouti",
+      "accessed": "2026-12-09"
     }
   ]
 }

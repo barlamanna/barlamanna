@@ -4,12 +4,23 @@
     "ar": "عبد الرحيم بن الضو",
     "fr": "Abderrahim Bendaou"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/192.jpg?itok=WdECxRk_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abendaou",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abendaou"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4393",
-      "title": "Hespress – Élections 2026, Abderrahim Bendaou",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abendaou",
+      "title": "Chambre des représentants – Abderrahim Bendaou",
+      "accessed": "2026-12-09"
     }
   ]
 }

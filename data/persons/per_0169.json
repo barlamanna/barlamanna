@@ -4,12 +4,23 @@
     "ar": "رشيد مشيش",
     "fr": "Rachid Mchich"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/131.JPG?itok=KqhPP_x2",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rmachich",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rmachich"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4019",
-      "title": "Hespress – Élections 2026, Rachid Mchich",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rmachich",
+      "title": "Chambre des représentants – Rachid Machich",
+      "accessed": "2026-12-09"
     }
   ]
 }

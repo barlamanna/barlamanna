@@ -9,6 +9,11 @@
     "end_date": null,
     "sources": [
       {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/nmounib",
+        "title": "Chambre des représentants – Nabila Mounib",
+        "accessed": "2026-12-09"
+      },
+      {
         "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/casablanca-anfa",
         "title": "Hespress – Élections 2026, Casablanca-Anfa (résultats définitifs, Cour constitutionnelle)",
         "accessed": "2026-12-08",
@@ -18,16 +23,43 @@
   },
   {
     "person_id": "per_0198",
-    "organization_id": "org_party_fgd",
+    "organization_id": "org_party_psu",
     "role": "member",
     "start_date": "2026-09-23",
     "end_date": null,
     "sources": [
       {
-        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/casablanca-anfa",
-        "title": "Hespress – Élections 2026, Casablanca-Anfa (résultats définitifs, Cour constitutionnelle)",
-        "accessed": "2026-12-08",
-        "provisional": true
+        "url": "https://www.chambredesrepresentants.ma/fr/m/nmounib",
+        "title": "Chambre des représentants – Nabila Mounib",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0198",
+    "organization_id": "org_group_gauche",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/nmounib",
+        "title": "Chambre des représentants – Nabila Mounib",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0198",
+    "organization_id": "org_committee_finances",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/nmounib",
+        "title": "Chambre des représentants – Nabila Mounib",
+        "accessed": "2026-12-09"
       }
     ]
   }

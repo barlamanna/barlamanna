@@ -5,12 +5,22 @@
     "fr": "Fatima Ould Omar"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/395.JPG?itok=kcoJRwg9",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/foueld-omar",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "foueld-omar"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/5046",
-      "title": "Hespress – Élections 2026, Fatima Ould Omar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/foueld-omar",
+      "title": "Chambre des représentants – Fatma Oueld Omar",
+      "accessed": "2026-12-09"
     }
   ]
 }

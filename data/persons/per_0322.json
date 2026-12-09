@@ -4,12 +4,23 @@
     "ar": "محمد قشا",
     "fr": "Mohamed Kacha"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/260.JPG?itok=vHPDmrUA",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mkchcha",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mkchcha"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4624",
-      "title": "Hespress – Élections 2026, Mohamed Kacha",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mkchcha",
+      "title": "Chambre des représentants – Mohamed Kchcha",
+      "accessed": "2026-12-09"
     }
   ]
 }

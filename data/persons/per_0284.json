@@ -4,12 +4,23 @@
     "ar": "عبد الرحيم طوسي",
     "fr": "Abderrahim Tousi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/229.JPG?itok=kCF4jJg0",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ataoussi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ataoussi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4529",
-      "title": "Hespress – Élections 2026, Abderrahim Tousi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ataoussi",
+      "title": "Chambre des représentants – Abderrahim Taoussi",
+      "accessed": "2026-12-09"
     }
   ]
 }

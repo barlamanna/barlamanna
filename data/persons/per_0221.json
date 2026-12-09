@@ -4,12 +4,23 @@
     "ar": "هشام الحيد",
     "fr": "Hicham El Haid"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/171.JPG?itok=dJzXNfi2",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hel-haid",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hel-haid"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4273",
-      "title": "Hespress – Élections 2026, Hicham El Haid",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hel-haid",
+      "title": "Chambre des représentants – Hicham El Haid",
+      "accessed": "2026-12-09"
     }
   ]
 }

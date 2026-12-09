@@ -4,12 +4,23 @@
     "ar": "مروان شبعتو",
     "fr": "Marouane Chbaatou"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/255.JPG?itok=JX9P5zdq",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mchbaattou",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mchbaattou"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4656",
-      "title": "Hespress – Élections 2026, Marouane Chbaatou",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mchbaattou",
+      "title": "Chambre des représentants – Marouane Chbaattou",
+      "accessed": "2026-12-09"
     }
   ]
 }

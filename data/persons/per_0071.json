@@ -4,12 +4,23 @@
     "ar": "الحسن سليغوة",
     "fr": "Hassan Slighoua"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/055.jpg?itok=aNd6B3DV",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hslighoua",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hslighoua"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3659",
-      "title": "Hespress – Élections 2026, Hassan Slighoua",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hslighoua",
+      "title": "Chambre des représentants – Hassane Slighoua",
+      "accessed": "2026-12-09"
     }
   ]
 }

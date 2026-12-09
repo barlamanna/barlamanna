@@ -4,12 +4,23 @@
     "ar": "لحسن السعدي",
     "fr": "Lahcen Saadi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/279.JPG?itok=yW_4Nts9",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/les-saady",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "les-saady"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4789",
-      "title": "Hespress – Élections 2026, Lahcen Saadi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/les-saady",
+      "title": "Chambre des représentants – Lahcen Es-Saady",
+      "accessed": "2026-12-09"
     }
   ]
 }

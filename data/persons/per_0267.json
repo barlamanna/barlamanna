@@ -4,12 +4,23 @@
     "ar": "عبد الرزاق احلوش",
     "fr": "Abderrazzak Ahlouch"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/217.JPG?itok=ez9-i4y_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aahlouch",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aahlouch"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4545",
-      "title": "Hespress – Élections 2026, Abderrazzak Ahlouch",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aahlouch",
+      "title": "Chambre des représentants – Abderrazzak Ahlouch",
+      "accessed": "2026-12-09"
     }
   ]
 }

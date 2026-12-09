@@ -4,12 +4,23 @@
     "ar": "محمد صباري",
     "fr": "Mohamed Sabbari"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/214.jpg?itok=5bSH6IW8",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/msabbari",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "msabbari"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4563",
-      "title": "Hespress – Élections 2026, Mohamed Sabbari",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/msabbari",
+      "title": "Chambre des représentants – Mohamed Sabbari",
+      "accessed": "2026-12-09"
     }
   ]
 }

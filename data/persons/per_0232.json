@@ -5,6 +5,12 @@
     "fr": "Ryad Mezzour"
   },
   "gender": "male",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/China_Round_Table-_Day_2%2C_Signing_of_MoU%2C_25_February_2024_Ryad_Mezzour_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:China_Round_Table-_Day_2,_Signing_of_MoU,_25_February_2024_Ryad_Mezzour_(cropped).jpg",
+    "license": "CC-BY-SA-2.0",
+    "author": "World Trade Organization"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",

@@ -4,12 +4,23 @@
     "ar": "محمد غريب",
     "fr": "Mohamed Ghrib"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/114.jpg?itok=K4PpCZZY",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mghrib",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mghrib"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3850",
-      "title": "Hespress – Élections 2026, Mohamed Ghrib",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mghrib",
+      "title": "Chambre des représentants – Mohamed Ghrib",
+      "accessed": "2026-12-09"
     }
   ]
 }

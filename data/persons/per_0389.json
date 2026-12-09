@@ -5,12 +5,22 @@
     "fr": "M'barek Hmia"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/302.jpg?itok=zp2uZQ3v",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mhammia",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mhammia"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/5026",
-      "title": "Hespress – Élections 2026, M'barek Hmia",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mhammia",
+      "title": "Chambre des représentants – M'Barek Hammia",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

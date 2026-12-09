@@ -4,18 +4,27 @@
     "ar": "حسن بن عمر",
     "fr": "Hassan Benomar"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/161.jpg?itok=R9f_WMJZ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hbenomar",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758679"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "hbenomar"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4298",
-      "title": "Hespress – Élections 2026, Hassan Benomar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hbenomar",
+      "title": "Chambre des représentants – Hassan Benomar",
+      "accessed": "2026-12-09"
     }
   ]
 }

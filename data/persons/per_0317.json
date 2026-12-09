@@ -4,12 +4,23 @@
     "ar": "رشيد طيبي علوي",
     "fr": "Rachid Tayebi Alaoui"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/257.JPG?itok=gm1qGIsU",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rtayebi-alaoui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rtayebi-alaoui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4655",
-      "title": "Hespress – Élections 2026, Rachid Tayebi Alaoui",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rtayebi-alaoui",
+      "title": "Chambre des représentants – Rachid Tayebi Alaoui",
+      "accessed": "2026-12-09"
     }
   ]
 }

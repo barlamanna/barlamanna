@@ -5,12 +5,22 @@
     "fr": "Brahim Bensbih"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/009.JPG?itok=T5tuqXl3",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ebensabeh",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ebensabeh"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3269",
-      "title": "Hespress – Élections 2026, Brahim Bensbih",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ebensabeh",
+      "title": "Chambre des représentants – Ebrahim Bensabeh",
+      "accessed": "2026-12-09"
     }
   ]
 }

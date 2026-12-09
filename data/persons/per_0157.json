@@ -5,12 +5,22 @@
     "fr": "Rahma Taibi Ouazzani"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/333.jpg?itok=kKYef6Iv",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rouazzani-taibi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rouazzani-taibi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3948",
-      "title": "Hespress – Élections 2026, Rahma Taibi Ouazzani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rouazzani-taibi",
+      "title": "Chambre des représentants – Rahma Ouazzani Taibi",
+      "accessed": "2026-12-09"
     }
   ]
 }

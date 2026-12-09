@@ -4,18 +4,27 @@
     "ar": "احمد ادراق",
     "fr": "Ahmed Aderrak"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/270.JPG?itok=PrGK3Gna",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aaderrak",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758589"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "aaderrak"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4734",
-      "title": "Hespress – Élections 2026, Ahmed Aderrak",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aaderrak",
+      "title": "Chambre des représentants – Ahmed Aderrak",
+      "accessed": "2026-12-09"
     }
   ]
 }

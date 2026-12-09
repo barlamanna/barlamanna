@@ -5,12 +5,22 @@
     "fr": "Salma Ablahsain"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/306.jpg?itok=I1lLdTuy",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sabalhssain",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sabalhssain"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3352",
-      "title": "Hespress – Élections 2026, Salma Ablahsain",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sabalhssain",
+      "title": "Chambre des représentants – Salma Abalhssain",
+      "accessed": "2026-12-09"
     }
   ]
 }

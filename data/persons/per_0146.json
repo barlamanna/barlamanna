@@ -4,18 +4,27 @@
     "ar": "السعد ابن زروال",
     "fr": "Saad Ben Zeroual"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/121.JPG?itok=kHBdoaKt",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sbenzeroual",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758591"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "sbenzeroual"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3926",
-      "title": "Hespress – Élections 2026, Saad Ben Zeroual",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sbenzeroual",
+      "title": "Chambre des représentants – Saad Benzeroual",
+      "accessed": "2026-12-09"
     }
   ]
 }

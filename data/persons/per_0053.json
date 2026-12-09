@@ -5,12 +5,22 @@
     "fr": "Abderrahmane Sahli"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/046.JPG?itok=TsBC2Nk_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/asahli",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "asahli"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3416",
-      "title": "Hespress – Élections 2026, Abderrahmane Sahli",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/asahli",
+      "title": "Chambre des représentants – Abderrahmane Sahli",
+      "accessed": "2026-12-09"
     }
   ]
 }

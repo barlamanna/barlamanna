@@ -4,18 +4,27 @@
     "ar": "مولاي زبير حبدي",
     "fr": "Moulay Zoubir Habaddi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/301.JPG?itok=VAzg8dYX",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mhabaddi",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758940"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mhabaddi"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4929",
-      "title": "Hespress – Élections 2026, Moulay Zoubir Habaddi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mhabaddi",
+      "title": "Chambre des représentants – Moulay Zoubir Habaddi",
+      "accessed": "2026-12-09"
     }
   ]
 }

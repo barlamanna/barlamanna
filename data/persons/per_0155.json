@@ -5,12 +5,22 @@
     "fr": "Hind El Biki"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/338.jpg?itok=iUExuMxo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hel-biki",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hel-biki"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3946",
-      "title": "Hespress – Élections 2026, Hind El Biki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hel-biki",
+      "title": "Chambre des représentants – Hind El Biki",
+      "accessed": "2026-12-09"
     }
   ]
 }

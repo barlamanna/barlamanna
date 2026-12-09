@@ -1,15 +1,26 @@
 {
   "id": "per_0034",
   "name": {
-    "ar": "دعاء احيدار"
+    "ar": "دعاء احيدار",
+    "fr": "Douaa Ahidar"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/311.jpg?itok=-hDU6Glf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/dahidar",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "dahidar"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3356",
-      "title": "Hespress – Élections 2026, دعاء احيدار",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dahidar",
+      "title": "Chambre des représentants – Douaa Ahidar",
+      "accessed": "2026-12-09"
     }
   ]
 }

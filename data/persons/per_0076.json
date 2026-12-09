@@ -5,18 +5,26 @@
     "fr": "Abdellah Bouanou"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/064.JPG?itok=CpGWApWI",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abouanou",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q65499770"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "abouanou"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3677",
-      "title": "Hespress – Élections 2026, Abdellah Bouanou",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abouanou",
+      "title": "Chambre des représentants – Abdellah Bouanou",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

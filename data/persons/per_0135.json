@@ -4,12 +4,23 @@
     "ar": "حاتم بن رقية",
     "fr": "Hatim Ben Rkia"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/108.JPG?itok=aDUfVrkG",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hbenrkia",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hbenrkia"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3832",
-      "title": "Hespress – Élections 2026, Hatim Ben Rkia",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hbenrkia",
+      "title": "Chambre des représentants – Hatim Benrkia",
+      "accessed": "2026-12-09"
     }
   ]
 }

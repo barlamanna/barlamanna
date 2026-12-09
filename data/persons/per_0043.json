@@ -5,12 +5,22 @@
     "fr": "Abdelkader Akoudad"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/036.jpg?itok=5Xvo70As",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/akoudad",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "akoudad"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3384",
-      "title": "Hespress – Élections 2026, Abdelkader Akoudad",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/akoudad",
+      "title": "Chambre des représentants – Abdelkader Koudad",
+      "accessed": "2026-12-09"
     }
   ]
 }

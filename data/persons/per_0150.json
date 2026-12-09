@@ -4,12 +4,23 @@
     "ar": "هشام لعسل",
     "fr": "Hicham Laassel"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/125.jpg?itok=BhjrB7cp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hlaassal",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hlaassal"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3930",
-      "title": "Hespress – Élections 2026, Hicham Laassel",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hlaassal",
+      "title": "Chambre des représentants – Hicham Laassal",
+      "accessed": "2026-12-09"
     }
   ]
 }

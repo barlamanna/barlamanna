@@ -4,12 +4,23 @@
     "ar": "حميد وهبي",
     "fr": "Hamid Ouahbi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/265.JPG?itok=HAwgxbVb",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/houahbi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "houahbi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4716",
-      "title": "Hespress – Élections 2026, Hamid Ouahbi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/houahbi",
+      "title": "Chambre des représentants – Hamid Ouahbi",
+      "accessed": "2026-12-09"
     }
   ]
 }

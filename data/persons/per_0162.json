@@ -5,12 +5,22 @@
     "fr": "Soumaya Moncef"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/332.jpg?itok=usH2zOiP",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/smounsif",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "smounsif"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3953",
-      "title": "Hespress – Élections 2026, Soumaya Moncef",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/smounsif",
+      "title": "Chambre des représentants – Soumaya Mounsif",
+      "accessed": "2026-12-09"
     }
   ]
 }

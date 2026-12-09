@@ -4,18 +4,27 @@
     "ar": "نور الدين رفيق",
     "fr": "Noureddine Rafik"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/189.jpg?itok=u6jfS6cn",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nrafik",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758756"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "nrafik"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4136",
-      "title": "Hespress – Élections 2026, Noureddine Rafik",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nrafik",
+      "title": "Chambre des représentants – Noureddine Rafik",
+      "accessed": "2026-12-09"
     }
   ]
 }

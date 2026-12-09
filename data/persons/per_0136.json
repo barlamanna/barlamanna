@@ -4,12 +4,23 @@
     "ar": "الحسين الرحوية",
     "fr": "El Houcain Rahouia"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/109.jpg?itok=0laD3Hj1",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/erahouia",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "erahouia"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3833",
-      "title": "Hespress – Élections 2026, El Houcain Rahouia",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/erahouia",
+      "title": "Chambre des représentants – El Houcain Rahouia",
+      "accessed": "2026-12-09"
     }
   ]
 }

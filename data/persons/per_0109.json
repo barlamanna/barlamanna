@@ -5,12 +5,22 @@
     "fr": "Zohra Barhioui"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/327.JPG?itok=En_Prkxm",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/zbarahioui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "zbarahioui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3719",
-      "title": "Hespress – Élections 2026, Zohra Barhioui",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/zbarahioui",
+      "title": "Chambre des représentants – Zahra Barahioui",
+      "accessed": "2026-12-09"
     }
   ]
 }

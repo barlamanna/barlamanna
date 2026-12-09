@@ -1,15 +1,26 @@
 {
   "id": "per_0264",
   "name": {
-    "ar": "نادية نوعم"
+    "ar": "نادية نوعم",
+    "fr": "Nadia Nouam"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/358.jpg?itok=e1Fdc735",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nnouam",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nnouam"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4419",
-      "title": "Hespress – Élections 2026, نادية نوعم",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nnouam",
+      "title": "Chambre des représentants – Nadia Nouam",
+      "accessed": "2026-12-09"
     }
   ]
 }

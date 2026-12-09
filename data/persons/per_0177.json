@@ -4,12 +4,23 @@
     "ar": "صالح حنين",
     "fr": "Salah Hanine"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/142.JPG?itok=HRfYXYW5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/shanine",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "shanine"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3996",
-      "title": "Hespress – Élections 2026, Salah Hanine",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/shanine",
+      "title": "Chambre des représentants – Salah Hanine",
+      "accessed": "2026-12-09"
     }
   ]
 }

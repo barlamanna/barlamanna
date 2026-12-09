@@ -5,12 +5,22 @@
     "fr": "Monssef Toub"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/008.jpg?itok=IItHFhes",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mtoub",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mtoub"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3270",
-      "title": "Hespress – Élections 2026, Monssef Toub",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mtoub",
+      "title": "Chambre des représentants – Monssef Toub",
+      "accessed": "2026-12-09"
     }
   ]
 }

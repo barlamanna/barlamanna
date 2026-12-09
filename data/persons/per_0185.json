@@ -4,12 +4,23 @@
     "ar": "عبد الاله العلافي",
     "fr": "Abdelilah El Allafi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/148.JPG?itok=OXPricwl",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-allafi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ael-allafi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4036",
-      "title": "Hespress – Élections 2026, Abdelilah El Allafi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-allafi",
+      "title": "Chambre des représentants – Abdelillah El Allafi",
+      "accessed": "2026-12-09"
     }
   ]
 }

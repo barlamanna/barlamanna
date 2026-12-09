@@ -4,12 +4,23 @@
     "ar": "صلاح الدين بلحسن",
     "fr": "Salah Eddine Belhassan"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/099.JPG?itok=puGK2Awk",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sbelahcen",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sbelahcen"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3867",
-      "title": "Hespress – Élections 2026, Salah Eddine Belhassan",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sbelahcen",
+      "title": "Chambre des représentants – Salaheddine Belahcen",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "حميد زاتني",
     "fr": "Abdelhamid Zatni"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/200.jpg?itok=s0gFxUMc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hzatni",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hzatni"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4156",
-      "title": "Hespress – Élections 2026, Abdelhamid Zatni",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hzatni",
+      "title": "Chambre des représentants – Hamid Zatni",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,18 +4,27 @@
     "ar": "احمد بريجة",
     "fr": "Ahmed Brija"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/173.JPG?itok=AoSgE09-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abrija",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758907"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "abrija"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4272",
-      "title": "Hespress – Élections 2026, Ahmed Brija",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abrija",
+      "title": "Chambre des représentants – Ahmed Brija",
+      "accessed": "2026-12-09"
     }
   ]
 }

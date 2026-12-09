@@ -1,15 +1,26 @@
 {
   "id": "per_0163",
   "name": {
-    "ar": "سعاد فريقش"
+    "ar": "سعاد فريقش",
+    "fr": "Soad Frikech"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/340.jpg?itok=DPM9kWJy",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sfrikech",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sfrikech"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3954",
-      "title": "Hespress – Élections 2026, سعاد فريقش",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sfrikech",
+      "title": "Chambre des représentants – Soad Frikech",
+      "accessed": "2026-12-09"
     }
   ]
 }

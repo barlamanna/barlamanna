@@ -5,12 +5,22 @@
     "fr": "Driss Echchbchali"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/074.jpg?itok=qi9ApjQC",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/dechchbchali",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "dechchbchali"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3621",
-      "title": "Hespress – Élections 2026, Driss Echchbchali",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dechchbchali",
+      "title": "Chambre des représentants – Driss Echchbchali",
+      "accessed": "2026-12-09"
     }
   ]
 }

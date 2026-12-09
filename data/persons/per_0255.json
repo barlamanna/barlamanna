@@ -5,12 +5,22 @@
     "fr": "Salma El Alami"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/356.jpg?itok=IYnzYS0X",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sel-alami",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sel-alami"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4410",
-      "title": "Hespress – Élections 2026, Salma El Alami",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sel-alami",
+      "title": "Chambre des représentants – Selma El Alami",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,12 +4,23 @@
     "ar": "محمد السالماني",
     "fr": "Mohamed Salmani"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/191.JPG?itok=XRLixIZZ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mselmani",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mselmani"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4137",
-      "title": "Hespress – Élections 2026, Mohamed Salmani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mselmani",
+      "title": "Chambre des représentants – Mohamed Selmani",
+      "accessed": "2026-12-09"
     }
   ]
 }

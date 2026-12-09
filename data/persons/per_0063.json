@@ -5,12 +5,22 @@
     "fr": "Latifa Taibi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/319.jpg?itok=xKFoAJjG",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lattayebi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lattayebi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3502",
-      "title": "Hespress – Élections 2026, Latifa Taibi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lattayebi",
+      "title": "Chambre des représentants – Latifa Attayebi",
+      "accessed": "2026-12-09"
     }
   ]
 }

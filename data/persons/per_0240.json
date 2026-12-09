@@ -4,12 +4,23 @@
     "ar": "محمد المخنتر",
     "fr": "Mohammed El Mkhanter"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/185.jpg?itok=RBF40CsJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-mkhanter",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mel-mkhanter"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4097",
-      "title": "Hespress – Élections 2026, Mohammed El Mkhanter",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-mkhanter",
+      "title": "Chambre des représentants – Mohammed El Mkhanter",
+      "accessed": "2026-12-09"
     }
   ]
 }

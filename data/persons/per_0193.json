@@ -1,15 +1,26 @@
 {
   "id": "per_0193",
   "name": {
-    "ar": "فاطمة الزهراء بوجنان"
+    "ar": "فاطمة الزهراء بوجنان",
+    "fr": "Fatima Ezzahra Boujnan"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/342.jpg?itok=EaByXmK0",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fboujnan",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fboujnan"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4079",
-      "title": "Hespress – Élections 2026, فاطمة الزهراء بوجنان",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fboujnan",
+      "title": "Chambre des représentants – Fatima Ezzahra Boujnan",
+      "accessed": "2026-12-09"
     }
   ]
 }

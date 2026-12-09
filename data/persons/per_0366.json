@@ -4,12 +4,23 @@
     "ar": "ابراهيم الوعبان",
     "fr": "Brahim El Oiaabane"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/289.JPG?itok=aL6BO_KD",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/bel-oiaabane",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "bel-oiaabane"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4870",
-      "title": "Hespress – Élections 2026, Brahim El Oiaabane",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/bel-oiaabane",
+      "title": "Chambre des représentants – Brahim El Oiaabane",
+      "accessed": "2026-12-09"
     }
   ]
 }

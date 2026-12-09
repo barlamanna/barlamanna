@@ -4,18 +4,27 @@
     "ar": "توفيق كميل",
     "fr": "Taoufik Kamil"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/176.jpg?itok=CPkgYBw0",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/tkamil",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758923"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "tkamil"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4237",
-      "title": "Hespress – Élections 2026, Taoufik Kamil",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/tkamil",
+      "title": "Chambre des représentants – Taoufik Kamil",
+      "accessed": "2026-12-09"
     }
   ]
 }

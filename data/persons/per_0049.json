@@ -5,18 +5,26 @@
     "fr": "Mohammed Ibrahimi"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/043.JPG?itok=MheR3pX1",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mibrahimi",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758875"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mibrahimi"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3400",
-      "title": "Hespress – Élections 2026, Mohammed Ibrahimi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mibrahimi",
+      "title": "Chambre des représentants – Mohammed Ibrahimi",
+      "accessed": "2026-12-09"
     }
   ]
 }

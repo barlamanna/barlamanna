@@ -4,12 +4,23 @@
     "ar": "زينة شاهيم",
     "fr": "Zaina Chahim"
   },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/058.JPG?itok=vPYY_Dqc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/zchahim",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "zchahim"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3639",
-      "title": "Hespress – Élections 2026, Zaina Chahim",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/zchahim",
+      "title": "Chambre des représentants – Zaina Chahim",
+      "accessed": "2026-12-09"
     }
   ]
 }

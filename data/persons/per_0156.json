@@ -1,15 +1,26 @@
 {
   "id": "per_0156",
   "name": {
-    "ar": "اعتماد الزهيدي"
+    "ar": "اعتماد الزهيدي",
+    "fr": "Aatimad Zahidi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/335.jpg?itok=5rbiRMVK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/azahidi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "azahidi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3947",
-      "title": "Hespress – Élections 2026, اعتماد الزهيدي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/azahidi",
+      "title": "Chambre des représentants – Aatimad Zahidi",
+      "accessed": "2026-12-09"
     }
   ]
 }

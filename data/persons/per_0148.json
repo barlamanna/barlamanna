@@ -1,14 +1,26 @@
 {
   "id": "per_0148",
   "name": {
-    "ar": "عبد النبي عيدودي"
+    "ar": "عبد النبي عيدودي",
+    "fr": "Abdenabi El Aidoudi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/122.JPG?itok=QwSsa_BK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-aidoudi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ael-aidoudi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3928",
-      "title": "Hespress – Élections 2026, عبد النبي عيدودي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-aidoudi",
+      "title": "Chambre des représentants – Abdenabi El Aidoudi",
+      "accessed": "2026-12-09"
     }
   ]
 }

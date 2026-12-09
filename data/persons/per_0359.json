@@ -5,12 +5,22 @@
     "fr": "Khadija El Baz"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/379.JPG?itok=SgW81BoT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/klbaze",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "klbaze"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4833",
-      "title": "Hespress – Élections 2026, Khadija El Baz",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/klbaze",
+      "title": "Chambre des représentants – Khadija Lbaze",
+      "accessed": "2026-12-09"
     }
   ]
 }

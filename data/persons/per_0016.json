@@ -5,6 +5,12 @@
     "fr": "Nizar Baraka"
   },
   "gender": "male",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Nizar_Baraka_-_World_Economic_Forum_on_the_Middle_East%2C_North_Africa_and_Eurasia_2012.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nizar_Baraka_-_World_Economic_Forum_on_the_Middle_East,_North_Africa_and_Eurasia_2012.jpg",
+    "license": "CC-BY-SA-2.0",
+    "author": "World Economic Forum from Cologny, Switzerland"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",

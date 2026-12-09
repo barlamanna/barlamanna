@@ -4,12 +4,23 @@
     "ar": "عبد المجيد بن شنوف",
     "fr": "Abdelmajid Ben Chnouf"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/056.jpg?itok=cpQxUpl0",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abenchanouf",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "abenchanouf"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3656",
-      "title": "Hespress – Élections 2026, Abdelmajid Ben Chnouf",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abenchanouf",
+      "title": "Chambre des représentants – Abdelmjid Benchanouf",
+      "accessed": "2026-12-09"
     }
   ]
 }

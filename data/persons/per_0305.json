@@ -1,15 +1,26 @@
 {
   "id": "per_0305",
   "name": {
-    "ar": "خديجة العكرود"
+    "ar": "خديجة العكرود",
+    "fr": "Khadija Elaakroud"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/360.JPG?itok=uUT7XhqO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kelaakroud",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kelaakroud"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4590",
-      "title": "Hespress – Élections 2026, خديجة العكرود",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kelaakroud",
+      "title": "Chambre des représentants – Khadija Elaakroud",
+      "accessed": "2026-12-09"
     }
   ]
 }

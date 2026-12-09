@@ -5,12 +5,22 @@
     "fr": "Mohamed Larbi Merabet"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/006.jpg?itok=On8_oPCe",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmerabet",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mmerabet"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3252",
-      "title": "Hespress – Élections 2026, Mohamed Larbi Merabet",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmerabet",
+      "title": "Chambre des représentants – Mohamed Larbi Merabet",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,18 +5,26 @@
     "fr": "Meryem Ou-hssata"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/129.jpg?itok=gjn9_vpD",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mou-hssata",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758861"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mou-hssata"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4016",
-      "title": "Hespress – Élections 2026, Meryem Ou-hssata",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mou-hssata",
+      "title": "Chambre des représentants – Meryem Ou-Hssata",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

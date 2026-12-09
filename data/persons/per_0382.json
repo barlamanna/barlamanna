@@ -4,12 +4,23 @@
     "ar": "محمدسالم بهيا",
     "fr": "Mohamed Salem Bahia"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/298.JPG?itok=8V6AuMh5",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mbehiya",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mbehiya"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4974",
-      "title": "Hespress – Élections 2026, Mohamed Salem Bahia",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mbehiya",
+      "title": "Chambre des représentants – Mohamed Salem Behiya",
+      "accessed": "2026-12-09"
     }
   ]
 }

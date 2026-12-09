@@ -4,18 +4,27 @@
     "ar": "الشرقاوي الزنايدي",
     "fr": "Cherkaoui Znaydi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/144.JPG?itok=_L5OqST-",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/cznaydi",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758605"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "cznaydi"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3997",
-      "title": "Hespress – Élections 2026, Cherkaoui Znaydi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/cznaydi",
+      "title": "Chambre des représentants – Cherkaoui Znaydi",
+      "accessed": "2026-12-09"
     }
   ]
 }

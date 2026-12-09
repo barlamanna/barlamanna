@@ -5,12 +5,22 @@
     "fr": "Mohamed H'mami"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/005.JPG?itok=lDB6iava",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mhmami",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mhmami"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3303",
-      "title": "Hespress – Élections 2026, Mohamed H'mami",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mhmami",
+      "title": "Chambre des représentants – Mohamed H'Mami",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -39,6 +39,18 @@
     },
     "founding_date": { "$ref": "common.schema.json#/$defs/date" },
     "dissolution_date": { "$ref": "common.schema.json#/$defs/date" },
+    "image": {
+      "description": "Lien vers le logo ou l'emblème et sa source. Le dépôt ne stocke pas les fichiers image.",
+      "type": "object",
+      "required": ["url", "source", "license"],
+      "additionalProperties": false,
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+        "source": { "type": "string", "format": "uri", "pattern": "^https?://" },
+        "license": { "type": "string", "minLength": 1 },
+        "author": { "type": "string", "minLength": 1 }
+      }
+    },
     "identifiers": {
       "type": "array",
       "items": {

@@ -9,6 +9,11 @@
     "end_date": null,
     "sources": [
       {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/rjkini",
+        "title": "Chambre des représentants – Rachid Jkini",
+        "accessed": "2026-12-09"
+      },
+      {
         "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/ain-sebaa-hay-mohammadi",
         "title": "Hespress – Élections 2026, Aïn Sebaâ-Hay Mohammadi (résultats définitifs, Cour constitutionnelle)",
         "accessed": "2026-12-08",
@@ -24,10 +29,37 @@
     "end_date": null,
     "sources": [
       {
-        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/ain-sebaa-hay-mohammadi",
-        "title": "Hespress – Élections 2026, Aïn Sebaâ-Hay Mohammadi (résultats définitifs, Cour constitutionnelle)",
-        "accessed": "2026-12-08",
-        "provisional": true
+        "url": "https://www.chambredesrepresentants.ma/fr/m/rjkini",
+        "title": "Chambre des représentants – Rachid Jkini",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0207",
+    "organization_id": "org_group_pjd",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/rjkini",
+        "title": "Chambre des représentants – Rachid Jkini",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0207",
+    "organization_id": "org_committee_secteurs_productifs",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/rjkini",
+        "title": "Chambre des représentants – Rachid Jkini",
+        "accessed": "2026-12-09"
       }
     ]
   }

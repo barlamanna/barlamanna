@@ -4,12 +4,23 @@
     "ar": "صالح نجمي",
     "fr": "Saleh Najmi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/227.jpg?itok=_DTkpk3k",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/snajmi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "snajmi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4453",
-      "title": "Hespress – Élections 2026, Saleh Najmi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/snajmi",
+      "title": "Chambre des représentants – Salah Najmi",
+      "accessed": "2026-12-09"
     }
   ]
 }

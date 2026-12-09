@@ -5,12 +5,22 @@
     "fr": "Amina Essalek"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/355.JPG?itok=pkxOoqyX",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/asalik",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "asalik"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4412",
-      "title": "Hespress – Élections 2026, Amina Essalek",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/asalik",
+      "title": "Chambre des représentants – Amina Salik",
+      "accessed": "2026-12-09"
     }
   ]
 }

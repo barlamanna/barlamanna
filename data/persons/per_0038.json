@@ -5,12 +5,22 @@
     "fr": "Abdelkader Hadouri"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-11/33.jpg?itok=AaVarojG",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ahdouri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ahdouri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3476",
-      "title": "Hespress – Élections 2026, Abdelkader Hadouri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ahdouri",
+      "title": "Chambre des représentants – Abdelkader Hdouri",
+      "accessed": "2026-12-09"
     }
   ]
 }

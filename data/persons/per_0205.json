@@ -4,12 +4,23 @@
     "ar": "محمد الركاني",
     "fr": "Mohammed Raggani"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/165.JPG?itok=t8ybylvr",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mraggani",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mraggani"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4338",
-      "title": "Hespress – Élections 2026, Mohammed Raggani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mraggani",
+      "title": "Chambre des représentants – Mohammed Raggani",
+      "accessed": "2026-12-09"
     }
   ]
 }

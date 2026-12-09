@@ -5,12 +5,22 @@
     "fr": "Mounir Chantir"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/085.jpg?itok=oT3njq0A",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mchantir",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mchantir"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3575",
-      "title": "Hespress – Élections 2026, Mounir Chantir",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mchantir",
+      "title": "Chambre des représentants – Mounir Chantir",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,12 +5,22 @@
     "fr": "Fadoua Rajouani"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/381.jpg?itok=HX99TjAY",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/frajouani",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "frajouani"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4834",
-      "title": "Hespress – Élections 2026, Fadoua Rajouani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/frajouani",
+      "title": "Chambre des représentants – Fadwa Rajouani",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -1,15 +1,26 @@
 {
   "id": "per_0307",
   "name": {
-    "ar": "لطيفة بوسكري"
+    "ar": "لطيفة بوسكري",
+    "fr": "Latifa Bou-Sokri"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/363.jpg?itok=DG_wcbP2",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lbou-sokri",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lbou-sokri"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4592",
-      "title": "Hespress – Élections 2026, لطيفة بوسكري",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lbou-sokri",
+      "title": "Chambre des représentants – Latifa Bou-Sokri",
+      "accessed": "2026-12-09"
     }
   ]
 }

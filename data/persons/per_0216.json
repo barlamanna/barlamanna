@@ -4,18 +4,27 @@
     "ar": "محسن موفيدي",
     "fr": "Mohssen Moufidi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/179.JPG?itok=e-R5oyQZ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmoufidi",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758718"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mmoufidi"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4316",
-      "title": "Hespress – Élections 2026, Mohssen Moufidi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmoufidi",
+      "title": "Chambre des représentants – Mohssen Moufidi",
+      "accessed": "2026-12-09"
     }
   ]
 }

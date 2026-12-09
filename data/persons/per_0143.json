@@ -4,12 +4,23 @@
     "ar": "بوشرى الوردي",
     "fr": "Bouchra Ouardi"
   },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/118.jpg?itok=qWA2EH5w",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/belouardi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "belouardi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3756",
-      "title": "Hespress – Élections 2026, Bouchra Ouardi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/belouardi",
+      "title": "Chambre des représentants – Bouchra Elouardi",
+      "accessed": "2026-12-09"
     }
   ]
 }

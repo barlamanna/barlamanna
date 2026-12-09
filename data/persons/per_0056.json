@@ -5,12 +5,22 @@
     "fr": "Hmida Chayet"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/051.JPG?itok=rq6YXxWv",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hchayet",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hchayet"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3461",
-      "title": "Hespress – Élections 2026, Hmida Chayet",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hchayet",
+      "title": "Chambre des représentants – Hmida Chayet",
+      "accessed": "2026-12-09"
     }
   ]
 }

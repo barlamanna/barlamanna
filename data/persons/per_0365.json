@@ -4,12 +4,23 @@
     "ar": "محمود عبا",
     "fr": "Mahmoud Aba"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/picture-288.jpg?itok=PCBXpXmf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/maba",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "maba"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4848",
-      "title": "Hespress – Élections 2026, Mahmoud Aba",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/maba",
+      "title": "Chambre des représentants – Mahmoud Aba",
+      "accessed": "2026-12-09"
     }
   ]
 }

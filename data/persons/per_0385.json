@@ -1,15 +1,26 @@
 {
   "id": "per_0385",
   "name": {
-    "ar": "للارقية شريف"
+    "ar": "للارقية شريف",
+    "fr": "Lalla Rakia Chrif"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/389.JPG?itok=BNgTxVWU",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/lchrif",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "lchrif"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4991",
-      "title": "Hespress – Élections 2026, للارقية شريف",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/lchrif",
+      "title": "Chambre des représentants – Lalla Rakia Chrif",
+      "accessed": "2026-12-09"
     }
   ]
 }

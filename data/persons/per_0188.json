@@ -4,12 +4,23 @@
     "ar": "سعيد سرار",
     "fr": "Said Serrar"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/151.jpg?itok=jglpK2Jx",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sserrar",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sserrar"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4039",
-      "title": "Hespress – Élections 2026, Said Serrar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sserrar",
+      "title": "Chambre des représentants – Said Serrar",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -4,18 +4,27 @@
     "ar": "عبد العزيز الوادكي",
     "fr": "Abdelaziz El Ouadgui"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/018.JPG?itok=dxmvF-gF",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-ouadgui",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758658"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "ael-ouadgui"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3235",
-      "title": "Hespress – Élections 2026, Abdelaziz El Ouadgui",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-ouadgui",
+      "title": "Chambre des représentants – Abdelaziz El Ouadgui",
+      "accessed": "2026-12-09"
     }
   ]
 }

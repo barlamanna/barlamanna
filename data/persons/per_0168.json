@@ -4,12 +4,23 @@
     "ar": "محمد لبرديا غازي",
     "fr": "Mohamed Lbridia Ghazi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/130.jpg?itok=I4sMH4Co",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mlebridiaghazi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mlebridiaghazi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4018",
-      "title": "Hespress – Élections 2026, Mohamed Lbridia Ghazi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mlebridiaghazi",
+      "title": "Chambre des représentants – Mohamed Lebridiaghazi",
+      "accessed": "2026-12-09"
     }
   ]
 }

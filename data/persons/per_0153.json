@@ -4,12 +4,23 @@
     "ar": "امجيد الناكة",
     "fr": "M'jid En-Naka"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/127.JPG?itok=mJKqE2TT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mennaga",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mennaga"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3908",
-      "title": "Hespress – Élections 2026, M'jid En-Naka",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mennaga",
+      "title": "Chambre des représentants – M'Jid Ennaga",
+      "accessed": "2026-12-09"
     }
   ]
 }

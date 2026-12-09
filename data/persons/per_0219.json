@@ -4,12 +4,23 @@
     "ar": "عمر بلاطيف",
     "fr": "Omar Blatif"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/172.JPG?itok=YhyONQzo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/obalatif",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "obalatif"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4271",
-      "title": "Hespress – Élections 2026, Omar Blatif",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/obalatif",
+      "title": "Chambre des représentants – Omar Balatif",
+      "accessed": "2026-12-09"
     }
   ]
 }

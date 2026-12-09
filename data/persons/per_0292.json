@@ -4,12 +4,23 @@
     "ar": "حميد العكرود",
     "fr": "Hamid Laakroud"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/238.jpg?itok=QRHQ-qns",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hlaakroud",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hlaakroud"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4466",
-      "title": "Hespress – Élections 2026, Hamid Laakroud",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hlaakroud",
+      "title": "Chambre des représentants – Hamid Laakroud",
+      "accessed": "2026-12-09"
     }
   ]
 }

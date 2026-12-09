@@ -6,6 +6,11 @@
     "fr": "Chambre des représentants"
   },
   "seats": 395,
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/logo_2.png",
+    "source": "https://www.chambredesrepresentants.ma/fr",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",

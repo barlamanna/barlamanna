@@ -4,12 +4,23 @@
     "ar": "عبد الكريم امين",
     "fr": "Abdelkrim Amine"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/207.JPG?itok=HvJdOyVo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aamine",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aamine"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4216",
-      "title": "Hespress – Élections 2026, Abdelkrim Amine",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aamine",
+      "title": "Chambre des représentants – Abdlakrim Amine",
+      "accessed": "2026-12-09"
     }
   ]
 }

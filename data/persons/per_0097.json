@@ -5,12 +5,22 @@
     "fr": "Abderrahmane Maisouri"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/084.JPG?itok=XmWHZcPA",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-missori",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ael-missori"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3606",
-      "title": "Hespress – Élections 2026, Abderrahmane Maisouri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-missori",
+      "title": "Chambre des représentants – Abderrahman El-Missori",
+      "accessed": "2026-12-09"
     }
   ]
 }

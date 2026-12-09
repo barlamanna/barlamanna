@@ -4,12 +4,23 @@
     "ar": "يوسف امنزو",
     "fr": "Youssef Amenzou"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/263.jpg?itok=wBCZcwcs",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/youmanzou",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "youmanzou"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4642",
-      "title": "Hespress – Élections 2026, Youssef Amenzou",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/youmanzou",
+      "title": "Chambre des représentants – Youssef Oumanzou",
+      "accessed": "2026-12-09"
     }
   ]
 }

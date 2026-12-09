@@ -4,12 +4,23 @@
     "ar": "عاطف التجاني",
     "fr": "Atef Tijani"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/252.JPG?itok=4HGieyop",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/atijani",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "atijani"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4678",
-      "title": "Hespress – Élections 2026, Atef Tijani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/atijani",
+      "title": "Chambre des représentants – Atif Tijani",
+      "accessed": "2026-12-09"
     }
   ]
 }

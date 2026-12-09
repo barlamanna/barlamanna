@@ -5,18 +5,26 @@
     "fr": "Nabila Rmili"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/359.JPG?itok=jKuqrOSM",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nrmili",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q108699304"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "nrmili"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4411",
-      "title": "Hespress – Élections 2026, Nabila Rmili",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nrmili",
+      "title": "Chambre des représentants – Nabila Rmili",
+      "accessed": "2026-12-09"
     }
   ]
 }

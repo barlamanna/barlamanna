@@ -5,12 +5,22 @@
     "fr": "Salma Ahlouch"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/364.jpg?itok=3bt7qCIo",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sahlouch",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sahlouch"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4588",
-      "title": "Hespress – Élections 2026, Salma Ahlouch",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sahlouch",
+      "title": "Chambre des représentants – Salma Ahlouch",
+      "accessed": "2026-12-09"
     }
   ]
 }

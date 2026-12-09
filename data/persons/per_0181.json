@@ -4,18 +4,27 @@
     "ar": "نبيل صبري",
     "fr": "Nabil Sabri"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/146.jpg?itok=Vbd7tQzr",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nsabri",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758757"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "nsabri"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4057",
-      "title": "Hespress – Élections 2026, Nabil Sabri",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nsabri",
+      "title": "Chambre des représentants – Nabil Sabri",
+      "accessed": "2026-12-09"
     }
   ]
 }

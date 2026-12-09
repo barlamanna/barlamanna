@@ -1,15 +1,26 @@
 {
   "id": "per_0112",
   "name": {
-    "ar": "منية رشاشي"
+    "ar": "منية رشاشي",
+    "fr": "Mounia Rechachi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/330.jpg?itok=ZALwWb9b",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mrechachi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mrechachi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3722",
-      "title": "Hespress – Élections 2026, منية رشاشي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mrechachi",
+      "title": "Chambre des représentants – Mounia Rechachi",
+      "accessed": "2026-12-09"
     }
   ]
 }

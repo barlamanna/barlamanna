@@ -5,18 +5,26 @@
     "fr": "Mohamed Elhamouti"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/picture-22.jpg?itok=JPm05fPt",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-hamouti",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758887"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mel-hamouti"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3221",
-      "title": "Hespress – Élections 2026, Mohamed Elhamouti",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-hamouti",
+      "title": "Chambre des représentants – Mohamed El Hamouti",
+      "accessed": "2026-12-09"
     }
   ]
 }

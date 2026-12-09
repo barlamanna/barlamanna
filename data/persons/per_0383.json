@@ -4,18 +4,27 @@
     "ar": "عبد الله بيلات",
     "fr": "Abdellah Baillat"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/299.jpg?itok=ful0n3dH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abaillat",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758836"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "abaillat"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4975",
-      "title": "Hespress – Élections 2026, Abdellah Baillat",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abaillat",
+      "title": "Chambre des représentants – Abdellah Baillat",
+      "accessed": "2026-12-09"
     }
   ]
 }

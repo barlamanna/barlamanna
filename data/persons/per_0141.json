@@ -4,12 +4,23 @@
     "ar": "فؤاد كريم",
     "fr": "Fouad Karim"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/116.JPG?itok=8iUQjxQg",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fkarim",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fkarim"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3737",
-      "title": "Hespress – Élections 2026, Fouad Karim",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fkarim",
+      "title": "Chambre des représentants – Fouad Karim",
+      "accessed": "2026-12-09"
     }
   ]
 }

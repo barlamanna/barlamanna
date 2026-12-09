@@ -5,12 +5,22 @@
     "fr": "Madiha Khayr"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/134.JPG?itok=u4G06qJw",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mkhayr",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mkhayr"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4014",
-      "title": "Hespress – Élections 2026, Madiha Khayr",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mkhayr",
+      "title": "Chambre des représentants – Madiha Khayr",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://www.cour-constitutionnelle.ma/Decision?id=2158&Page=Decision",

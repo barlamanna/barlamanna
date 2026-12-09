@@ -5,12 +5,22 @@
     "fr": "Ali Jaghaoui"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/049.jpg?itok=8SvZnqY3",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-jaghaoui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ael-jaghaoui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3446",
-      "title": "Hespress – Élections 2026, Ali Jaghaoui",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-jaghaoui",
+      "title": "Chambre des représentants – Ali El Jaghaoui",
+      "accessed": "2026-12-09"
     }
   ]
 }

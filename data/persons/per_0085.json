@@ -5,12 +5,22 @@
     "fr": "Mohamed Achkik"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/070.jpg?itok=bx52aa9P",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/machkik",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "machkik"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3540",
-      "title": "Hespress – Élections 2026, Mohamed Achkik",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/machkik",
+      "title": "Chambre des représentants – Mohamed Achkik",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,12 +5,22 @@
     "fr": "Khadija Hajjoubi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/326.jpg?itok=0hdbtlv3",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/khajjoubi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "khajjoubi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3715",
-      "title": "Hespress – Élections 2026, Khadija Hajjoubi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/khajjoubi",
+      "title": "Chambre des représentants – Khadija Hajjoubi",
+      "accessed": "2026-12-09"
     }
   ]
 }

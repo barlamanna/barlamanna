@@ -5,18 +5,26 @@
     "fr": "Zakia Driouch"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/380.jpg?itok=cEBzNTJg",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/zdriouich",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q141143898"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "zdriouich"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4830",
-      "title": "Hespress – Élections 2026, Zakia Driouch",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/zdriouich",
+      "title": "Chambre des représentants – Zakia Driouich",
+      "accessed": "2026-12-09"
     }
   ]
 }

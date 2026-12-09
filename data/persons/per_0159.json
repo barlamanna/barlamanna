@@ -5,12 +5,22 @@
     "fr": "Kamar Eidoudi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/334.jpg?itok=rEjP7Rrs",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/kel-aidoudi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "kel-aidoudi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3950",
-      "title": "Hespress – Élections 2026, Kamar Eidoudi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/kel-aidoudi",
+      "title": "Chambre des représentants – Kamar El Aidoudi",
+      "accessed": "2026-12-09"
     }
   ]
 }

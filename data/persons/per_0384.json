@@ -5,12 +5,22 @@
     "fr": "Moufida Ouidad"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/388.jpg?itok=mGIQwEH_",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mouiddad",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mouiddad"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4990",
-      "title": "Hespress – Élections 2026, Moufida Ouidad",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mouiddad",
+      "title": "Chambre des représentants – Moufida Ouiddad",
+      "accessed": "2026-12-09"
     }
   ]
 }

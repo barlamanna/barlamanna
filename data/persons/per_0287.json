@@ -5,18 +5,26 @@
     "fr": "Mohamed Malal"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/234.jpg?itok=Si_v3RkD",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mmalal",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758867"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mmalal"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4482",
-      "title": "Hespress – Élections 2026, Mohamed Malal",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mmalal",
+      "title": "Chambre des représentants – Mohamed Malal",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

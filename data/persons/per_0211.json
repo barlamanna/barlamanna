@@ -4,18 +4,27 @@
     "ar": "محمد التويمي بن جلون",
     "fr": "Mohammed Touimi Ben Jelloun"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/158.JPG?itok=NZ2KEI4D",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mtouimi-benjelloun",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758592"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mtouimi-benjelloun"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4253",
-      "title": "Hespress – Élections 2026, Mohammed Touimi Ben Jelloun",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mtouimi-benjelloun",
+      "title": "Chambre des représentants – Mohammed Touimi Benjelloun",
+      "accessed": "2026-12-09"
     }
   ]
 }

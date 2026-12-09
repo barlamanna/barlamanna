@@ -4,12 +4,23 @@
     "ar": "محمد منير ورزازي",
     "fr": "Mounir Ouarzazi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/216.jpg?itok=y4bIFyIQ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mouarzazi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mouarzazi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4564",
-      "title": "Hespress – Élections 2026, Mounir Ouarzazi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mouarzazi",
+      "title": "Chambre des représentants – Mohamed Mounir Ouarzazi",
+      "accessed": "2026-12-09"
     }
   ]
 }

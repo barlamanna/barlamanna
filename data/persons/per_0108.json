@@ -1,15 +1,26 @@
 {
   "id": "per_0108",
   "name": {
-    "ar": "الهام الحسني علوي"
+    "ar": "الهام الحسني علوي",
+    "fr": "Ilham El Hassani Alaoui"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/321.JPG?itok=WIpyZ1Ll",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/iel-hassani-alaoui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "iel-hassani-alaoui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3718",
-      "title": "Hespress – Élections 2026, الهام الحسني علوي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/iel-hassani-alaoui",
+      "title": "Chambre des représentants – Ilham El Hassani Alaoui",
+      "accessed": "2026-12-09"
     }
   ]
 }

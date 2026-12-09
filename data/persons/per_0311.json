@@ -4,12 +4,23 @@
     "ar": "محمد التايكي",
     "fr": "Mohamed Taiki"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/251.jpg?itok=2Eqo1jvH",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mettayki",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mettayki"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4603",
-      "title": "Hespress – Élections 2026, Mohamed Taiki",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mettayki",
+      "title": "Chambre des représentants – Mohamed Ettayki",
+      "accessed": "2026-12-09"
     }
   ]
 }

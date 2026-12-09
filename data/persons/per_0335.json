@@ -4,12 +4,23 @@
     "ar": "زينة ادحلي",
     "fr": "Zaina Id Hali"
   },
+  "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/264.JPG?itok=tVG3nADO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/zid-hali",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "zid-hali"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4715",
-      "title": "Hespress – Élections 2026, Zaina Id Hali",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/zid-hali",
+      "title": "Chambre des représentants – Zaina Id Hali",
+      "accessed": "2026-12-09"
     }
   ]
 }

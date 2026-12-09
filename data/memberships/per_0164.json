@@ -9,6 +9,11 @@
     "end_date": null,
     "sources": [
       {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mkhayr",
+        "title": "Chambre des représentants – Madiha Khayr",
+        "accessed": "2026-12-09"
+      },
+      {
         "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/beni-mellal",
         "title": "Hespress – Élections 2026, Béni Mellal (résultats définitifs, Cour constitutionnelle)",
         "accessed": "2026-12-08",
@@ -24,10 +29,9 @@
     "end_date": null,
     "sources": [
       {
-        "url": "https://elections.hespress.com/fr/elections/2026/circonscriptions/beni-mellal",
-        "title": "Hespress – Élections 2026, Béni Mellal (résultats définitifs, Cour constitutionnelle)",
-        "accessed": "2026-12-08",
-        "provisional": true
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mkhayr",
+        "title": "Chambre des représentants – Madiha Khayr",
+        "accessed": "2026-12-09"
       }
     ]
   },
@@ -58,8 +62,27 @@
     "end_date": null,
     "sources": [
       {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mkhayr",
+        "title": "Chambre des représentants – Madiha Khayr",
+        "accessed": "2026-12-09"
+      },
+      {
         "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",
         "title": "La Chambre des représentants parachève la composition de ses organes (maroc.ma)",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "person_id": "per_0164",
+    "organization_id": "org_committee_justice",
+    "role": "member",
+    "start_date": "2026-10-14",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mkhayr",
+        "title": "Chambre des représentants – Madiha Khayr",
         "accessed": "2026-12-09"
       }
     ]

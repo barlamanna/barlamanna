@@ -5,12 +5,22 @@
     "fr": "Sanae El Badaoui"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/353.JPG?itok=8mludEKK",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sbadaoui",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sbadaoui"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4413",
-      "title": "Hespress – Élections 2026, Sanae El Badaoui",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sbadaoui",
+      "title": "Chambre des représentants – Sanae Badaoui",
+      "accessed": "2026-12-09"
     }
   ]
 }

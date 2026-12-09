@@ -4,18 +4,27 @@
     "ar": "يوسف الرويجل",
     "fr": "Youssef Rouijel"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/245.jpg?itok=9Q_7T_pp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/yrouijel",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758690"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "yrouijel"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4499",
-      "title": "Hespress – Élections 2026, Youssef Rouijel",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/yrouijel",
+      "title": "Chambre des représentants – Youssef Rouijel",
+      "accessed": "2026-12-09"
     }
   ]
 }

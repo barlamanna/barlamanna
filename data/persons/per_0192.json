@@ -5,12 +5,22 @@
     "fr": "Fouzia Qarfad"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/341.jpg?itok=Nc0BbUye",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fel-qarfad",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fel-qarfad"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4078",
-      "title": "Hespress – Élections 2026, Fouzia Qarfad",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fel-qarfad",
+      "title": "Chambre des représentants – Fouzia El Qarfad",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,12 +5,22 @@
     "fr": "Rim Chabbat"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/53.jpg?itok=7lPSxOVx",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/rchabat",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "rchabat"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3657",
-      "title": "Hespress – Élections 2026, Rim Chabbat",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/rchabat",
+      "title": "Chambre des représentants – Rime Chabat",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

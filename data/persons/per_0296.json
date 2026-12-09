@@ -4,18 +4,27 @@
     "ar": "هشام سعنان",
     "fr": "Hicham Saanane"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/242.JPG?itok=_pyD4tVy",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hsaanane",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758689"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "hsaanane"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4434",
-      "title": "Hespress – Élections 2026, Hicham Saanane",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hsaanane",
+      "title": "Chambre des représentants – Hicham Saanane",
+      "accessed": "2026-12-09"
     }
   ]
 }

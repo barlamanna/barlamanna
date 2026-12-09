@@ -5,18 +5,26 @@
     "fr": "Mohamed Elarbi Ahnin"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/012.jpg?itok=WruuCdPE",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mahnin",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758945"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mahnin"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3268",
-      "title": "Hespress – Élections 2026, Mohamed Elarbi Ahnin",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mahnin",
+      "title": "Chambre des représentants – Mohamed El Arbi Ahnin",
+      "accessed": "2026-12-09"
     }
   ]
 }

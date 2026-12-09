@@ -4,18 +4,27 @@
     "ar": "مولاي حمدي ولد الرشيد",
     "fr": "Moulay Hamdi Ould Errachid"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/293.jpeg?itok=aoB6fP-1",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mould-errachid",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q29340412"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mould-errachid"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4942",
-      "title": "Hespress – Élections 2026, Moulay Hamdi Ould Errachid",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mould-errachid",
+      "title": "Chambre des représentants – Moulay Hamdi Ould Errachid",
+      "accessed": "2026-12-09"
     }
   ]
 }

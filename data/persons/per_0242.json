@@ -4,12 +4,23 @@
     "ar": "بناصر رفيق",
     "fr": "Bennacer Rafik"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/188.jpg?itok=R-BEY4Jw",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/brafik",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "brafik"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4099",
-      "title": "Hespress – Élections 2026, Bennacer Rafik",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/brafik",
+      "title": "Chambre des représentants – Rafik Bennacer",
+      "accessed": "2026-12-09"
     }
   ]
 }

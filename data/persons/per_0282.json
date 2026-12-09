@@ -4,12 +4,23 @@
     "ar": "العياشي الفرفار",
     "fr": "El Ayachi El Farfar"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/231.jpg?itok=LOExBfSp",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/eel-farfar",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "eel-farfar"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4527",
-      "title": "Hespress – Élections 2026, El Ayachi El Farfar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/eel-farfar",
+      "title": "Chambre des représentants – El Ayachi El Farfar",
+      "accessed": "2026-12-09"
     }
   ]
 }

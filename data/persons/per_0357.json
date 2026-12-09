@@ -5,12 +5,22 @@
     "fr": "Sanae Zahid"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/376.jpg?itok=G24RQz1Z",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/szahid",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "szahid"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4831",
-      "title": "Hespress – Élections 2026, Sanae Zahid",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/szahid",
+      "title": "Chambre des représentants – Sana Zahid",
+      "accessed": "2026-12-09"
     }
   ]
 }

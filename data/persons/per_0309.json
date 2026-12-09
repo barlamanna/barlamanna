@@ -1,15 +1,26 @@
 {
   "id": "per_0309",
   "name": {
-    "ar": "فاطمة الزهراء المسقي"
+    "ar": "فاطمة الزهراء المسقي",
+    "fr": "Fatima Zahra El Masqi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-11/365.jpg?itok=G3ikRbjc",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/fel-masqi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "fel-masqi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4594",
-      "title": "Hespress – Élections 2026, فاطمة الزهراء المسقي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/fel-masqi",
+      "title": "Chambre des représentants – Fatima Zahra El Masqi",
+      "accessed": "2026-12-09"
     }
   ]
 }

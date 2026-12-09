@@ -4,12 +4,18 @@
     "ar": "الحاج ابراهيم نعناعي",
     "fr": "Brahim Naanaai"
   },
+  "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hnaanai"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4254",
-      "title": "Hespress – Élections 2026, Brahim Naanaai",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hnaanai",
+      "title": "Chambre des représentants – Haj Brahim Naanai",
+      "accessed": "2026-12-09"
     }
   ]
 }

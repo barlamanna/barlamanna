@@ -1,15 +1,26 @@
 {
   "id": "per_0361",
   "name": {
-    "ar": "سناء فوزي"
+    "ar": "سناء فوزي",
+    "fr": "Sanaa Faouzi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/382.JPG?itok=QSUjm3Eg",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/sfaouzi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "sfaouzi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4835",
-      "title": "Hespress – Élections 2026, سناء فوزي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/sfaouzi",
+      "title": "Chambre des représentants – Sanaa Faouzi",
+      "accessed": "2026-12-09"
     }
   ]
 }

@@ -5,12 +5,22 @@
     "fr": "Ahmed Boukhobza"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/010.JPG?itok=qshP6d3E",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/aboukhobza",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "aboukhobza"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3267",
-      "title": "Hespress – Élections 2026, Ahmed Boukhobza",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/aboukhobza",
+      "title": "Chambre des représentants – Ahmed Boukhobza",
+      "accessed": "2026-12-09"
     }
   ]
 }

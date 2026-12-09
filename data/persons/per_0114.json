@@ -1,15 +1,26 @@
 {
   "id": "per_0114",
   "name": {
-    "ar": "دنيا الزاهر"
+    "ar": "دنيا الزاهر",
+    "fr": "Dounia Ez-Zaher"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/322.JPG?itok=WoWnVpNh",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/dzaher",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "dzaher"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3724",
-      "title": "Hespress – Élections 2026, دنيا الزاهر",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/dzaher",
+      "title": "Chambre des représentants – Dounia Ez-Zaher",
+      "accessed": "2026-12-09"
     }
   ]
 }

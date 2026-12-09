@@ -4,12 +4,23 @@
     "ar": "حسن اليمني",
     "fr": "Hassane Elyamani"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/063.jpg?itok=tzZD9UbO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/helyamani",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "helyamani"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3680",
-      "title": "Hespress – Élections 2026, Hassane Elyamani",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/helyamani",
+      "title": "Chambre des représentants – Hassane Elyamani",
+      "accessed": "2026-12-09"
     }
   ]
 }

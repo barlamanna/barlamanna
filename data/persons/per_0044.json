@@ -5,12 +5,22 @@
     "fr": "Halim Foutat"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/035.jpg?itok=tD29ook7",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/afoutat",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "afoutat"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3385",
-      "title": "Hespress – Élections 2026, Halim Foutat",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/afoutat",
+      "title": "Chambre des représentants – Abdelhalim Foutat",
+      "accessed": "2026-12-09"
     }
   ]
 }

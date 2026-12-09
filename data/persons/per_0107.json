@@ -5,12 +5,22 @@
     "fr": "Halima Zoumi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/325.jpg?itok=4n6ZSBT7",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hezzoumi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hezzoumi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3717",
-      "title": "Hespress – Élections 2026, Halima Zoumi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hezzoumi",
+      "title": "Chambre des représentants – Halima Ezzoumi",
+      "accessed": "2026-12-09"
     }
   ]
 }

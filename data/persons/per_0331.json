@@ -1,15 +1,26 @@
 {
   "id": "per_0331",
   "name": {
-    "ar": "حكيمة القرطبي"
+    "ar": "حكيمة القرطبي",
+    "fr": "Haquima El Quortobi"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/375.jpg?itok=gEy2hCEb",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/hel-quortobi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "hel-quortobi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4699",
-      "title": "Hespress – Élections 2026, حكيمة القرطبي",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/hel-quortobi",
+      "title": "Chambre des représentants – Haquima El Quortobi",
+      "accessed": "2026-12-09"
     }
   ]
 }

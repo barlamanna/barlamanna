@@ -5,12 +5,22 @@
     "fr": "Samira Outaleb"
   },
   "gender": "female",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/328.JPG?itok=40JaNzWj",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/soutaleb",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "soutaleb"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3716",
-      "title": "Hespress – Élections 2026, Samira Outaleb",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/soutaleb",
+      "title": "Chambre des représentants – Samira Outaleb",
+      "accessed": "2026-12-09"
     }
   ]
 }

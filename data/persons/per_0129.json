@@ -5,18 +5,26 @@
     "fr": "Driss El Azami El Idrissi"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/104.jpg?itok=zyDY-Bz1",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/del-azami-el-idrissi",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q3039499"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "del-azami-el-idrissi"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3810",
-      "title": "Hespress – Élections 2026, Driss El Azami El Idrissi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/del-azami-el-idrissi",
+      "title": "Chambre des représentants – Driss El Azami El Idrissi",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

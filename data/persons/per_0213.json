@@ -5,18 +5,26 @@
     "fr": "Mohamed Joudar"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/175.jpg?itok=QaD0tl3f",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mjoudar",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96759019"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mjoudar"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4235",
-      "title": "Hespress – Élections 2026, Mohamed Joudar",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mjoudar",
+      "title": "Chambre des représentants – Mohamed Joudar",
+      "accessed": "2026-12-09"
     },
     {
       "url": "https://maroc.ma/fr/actualites/la-chambre-des-representants-paracheve-la-composition-de-ses-organes",

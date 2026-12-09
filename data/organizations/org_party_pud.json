@@ -8,6 +8,11 @@
   "abbreviation": {
     "fr": "PUD"
   },
+  "image": {
+    "url": "https://elections.hespress.com/storage/16/conversions/pud-square.webp",
+    "source": "https://elections.hespress.com/fr/elections/2026/partis",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
@@ -16,10 +21,9 @@
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/partis",
-      "title": "Hespress – Élections 2026, partis",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/%D8%AF%D9%84%D9%8A%D9%84-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8/2026-2031",
+      "title": "Chambre des représentants – Annuaire des parlementaires (2026-2031)",
+      "accessed": "2026-12-09"
     }
   ]
 }

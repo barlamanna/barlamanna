@@ -4,18 +4,27 @@
     "ar": "محمد الحافظ",
     "fr": "Mohamed El Hafed"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/124.jpg?itok=zMIS9nRu",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-hafed",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758865"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mel-hafed"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3929",
-      "title": "Hespress – Élections 2026, Mohamed El Hafed",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-hafed",
+      "title": "Chambre des représentants – Mohamed El Hafed",
+      "accessed": "2026-12-09"
     }
   ]
 }

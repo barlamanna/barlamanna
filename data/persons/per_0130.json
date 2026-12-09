@@ -4,18 +4,27 @@
     "ar": "محمد الهلالي",
     "fr": "Mohammed El Hilali"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/105.JPG?itok=YtNSy-4f",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-hilali",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q96758826"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "mel-hilali"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3811",
-      "title": "Hespress – Élections 2026, Mohammed El Hilali",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-hilali",
+      "title": "Chambre des représentants – Mohammed El Hilali",
+      "accessed": "2026-12-09"
     }
   ]
 }

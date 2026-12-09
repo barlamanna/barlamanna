@@ -4,12 +4,23 @@
     "ar": "نبيل الدخش",
     "fr": "Nabil Eddakhche"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/090.jpg?itok=imrIm4nY",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/neddakhche",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "neddakhche"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3776",
-      "title": "Hespress – Élections 2026, Nabil Eddakhche",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/neddakhche",
+      "title": "Chambre des représentants – Nabil Eddakhche",
+      "accessed": "2026-12-09"
     }
   ]
 }

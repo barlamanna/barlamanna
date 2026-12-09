@@ -4,12 +4,23 @@
     "ar": "عثمان المرسي",
     "fr": "Othmane Morsi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/232.JPG?itok=snvsSYyO",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/oel-marsi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "oel-marsi"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4484",
-      "title": "Hespress – Élections 2026, Othmane Morsi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/oel-marsi",
+      "title": "Chambre des représentants – Othmane El Marsi",
+      "accessed": "2026-12-09"
     }
   ]
 }

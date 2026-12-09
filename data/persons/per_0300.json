@@ -4,12 +4,23 @@
     "ar": "مولاي رشيد هاشمي",
     "fr": "Rachid Hachimi"
   },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/246.jpg?itok=20Ab_Imf",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mhachami",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mhachami"
+    }
+  ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4500",
-      "title": "Hespress – Élections 2026, Rachid Hachimi",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mhachami",
+      "title": "Chambre des représentants – Moulay Rachid Hachami",
+      "accessed": "2026-12-09"
     }
   ]
 }

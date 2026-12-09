@@ -5,18 +5,26 @@
     "fr": "Ahmed Bouari"
   },
   "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/27.jpg?itok=TPk8Uti2",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-bouari",
+    "license": "unknown"
+  },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q137855934"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "ael-bouari"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/3337",
-      "title": "Hespress – Élections 2026, Ahmed Bouari",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-bouari",
+      "title": "Chambre des représentants – Ahmed El Bouari",
+      "accessed": "2026-12-09"
     }
   ]
 }

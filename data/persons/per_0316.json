@@ -1,20 +1,30 @@
 {
   "id": "per_0316",
   "name": {
-    "ar": "عبد العزيز باريك"
+    "ar": "عبد العزيز باريك",
+    "fr": "Abdelaziz Barik"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/2026-10/256.jpg?itok=WT_u1xzg",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/abarik",
+    "license": "unknown"
   },
   "identifiers": [
     {
       "scheme": "wikidata",
       "identifier": "Q141911689"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "abarik"
     }
   ],
   "sources": [
     {
-      "url": "https://elections.hespress.com/fr/elections/2026/candidats/4654",
-      "title": "Hespress – Élections 2026, عبد العزيز باريك",
-      "accessed": "2026-12-08",
-      "provisional": true
+      "url": "https://www.chambredesrepresentants.ma/fr/m/abarik",
+      "title": "Chambre des représentants – Abdelaziz Barik",
+      "accessed": "2026-12-09"
     }
   ]
 }
