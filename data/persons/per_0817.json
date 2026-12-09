@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758913"
+    },
+    {
       "scheme": "chambre",
       "identifier": "mustapha-salama20162021"
     }

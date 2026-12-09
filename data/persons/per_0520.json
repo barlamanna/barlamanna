@@ -24,6 +24,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758635"
+    },
+    {
       "scheme": "chambre",
       "identifier": "telmasqi20162021"
     }
