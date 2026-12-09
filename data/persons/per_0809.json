@@ -12,6 +12,10 @@
   },
   "identifiers": [
     {
+      "scheme": "wikidata",
+      "identifier": "Q96758585"
+    },
+    {
       "scheme": "chambre",
       "identifier": "el-mustapha-zahouani20162021"
     }
