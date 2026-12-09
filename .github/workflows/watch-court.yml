@@ -1,0 +1,58 @@
+name: Veille Cour constitutionnelle
+
+on:
+  schedule:
+    # Chaque lundi à 08h00 UTC
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    name: Nouvelles décisions (cour-constitutionnelle.ma)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Vérifier les nouvelles décisions publiées
+        id: court
+        run: |
+          node scripts/check-court-decisions.mjs --json > /tmp/court_uncited.json
+          cat /tmp/court_uncited.json
+      - name: Ouvrir une issue pour chaque décision non suivie
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node -e '
+          const fs = require("fs");
+          const { execFileSync } = require("child_process");
+          const { uncited } = JSON.parse(fs.readFileSync("/tmp/court_uncited.json", "utf8"));
+          if (!uncited.length) { console.log("Nothing new."); process.exit(0); }
+
+          const existingRaw = execFileSync("gh", ["issue", "list", "--state", "all", "--limit", "100", "--json", "title"], { encoding: "utf8" });
+          const existingTitles = new Set(JSON.parse(existingRaw).map(i => i.title));
+
+          for (const d of uncited) {
+            const title = `Cour constitutionnelle : décision ${d.number || d.id} (${d.date})`;
+            if (existingTitles.has(title)) {
+              console.log("Already tracked:", title);
+              continue;
+            }
+            const body = [
+              `Une nouvelle décision de la Cour constitutionnelle n’est pas encore citée dans \`data/\` :`,
+              ``,
+              `- **Décision** : ${d.number || d.id}`,
+              `- **Date** : ${d.date}`,
+              `- **Dossiers** : ${d.dossiers || "—"}`,
+              `- **Lien officiel** : ${d.url}`,
+              ``,
+              `À vérifier : si cette décision concerne un siège de la Chambre des représentants (vacance, annulation, remplacement), mettre à jour \`data/memberships/\` et \`CHANGELOG.md\`.`,
+            ].join("\n");
+            execFileSync("gh", ["issue", "create", "--title", title, "--body", body], { stdio: "inherit" });
+          }
+          '
