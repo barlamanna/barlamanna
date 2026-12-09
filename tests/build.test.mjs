@@ -19,6 +19,8 @@ test('les fichiers attendus sont produits', () => {
     'insights/party-switches.json',
     'insights/tenure.json',
     'insights/constituencies.json',
+    'changes.json',
+    'changes.xml',
     'areas.json',
     'all.csv',
     'persons/per_0001.json',

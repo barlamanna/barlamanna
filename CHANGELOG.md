@@ -4,6 +4,7 @@ Le plus récent d'abord. Les changements de données sont aussi visibles dans l'
 
 | Date | Changement | Source |
 | --- | --- | --- |
+| 2026-12-09 | Ajout du fil des changements institutionnels (`/v1/changes.json` et flux RSS 2.0 `/v1/changes.xml`) recensant vacances de sièges, remplacements et nominations aux organes de la Chambre, avec tests unitaires (`tests/changes.test.mjs`). | [changes.mjs](scripts/lib/changes.mjs) |
 | 2026-12-09 | Ajout de l'API d'indicateurs précalculés (`/v1/insights/party-switches.json`, `/v1/insights/tenure.json`, `/v1/insights/constituencies.json`) couvrant les 4 législatures (2011–2031), avec tests unitaires (`tests/insights.test.mjs`) et documentation. | [insights.mjs](scripts/lib/insights.mjs) |
 | 2026-12-09 | Enrichissement Wikidata (`P39=Q21328583`) : ajout de **321 identifiants Wikidata** vérifiés sur les députés historiques et réélus (total **424** députés liés) et des **4 partis historiques** restants (`org_party_ahd`, `org_party_pedd`, `org_party_pgvm`, `org_party_pljs` — 20/20 partis couverts). | [Wikidata](https://www.wikidata.org/) |
 | 2026-12-09 | Ajout des endpoints publiés par législature : `/v1/terms.json`, `/v1/terms/{id}/deputies.json` et `/v1/terms/{id}/deputies.csv` pour les 4 législatures (`term_9` à `term_12`), avec tests unitaires et mise à jour du `README.md`. | [build.mjs](scripts/lib/build.mjs) |

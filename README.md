@@ -44,6 +44,8 @@ Les fichiers sont publiés à chaque validation sur GitHub Pages :
 | `/v1/insights/party-switches.json` | Changements de parti entre législatures (flux Sankey et fiches) |
 | `/v1/insights/tenure.json` | Renouvellement, ancienneté, parité et sièges par parti (2011–2031) |
 | `/v1/insights/constituencies.json` | Historique multi-législatures par circonscription |
+| `/v1/changes.json` | Fil chronologique inverse des vacances, remplacements et nominations |
+| `/v1/changes.xml` | Flux RSS 2.0 des changements institutionnels |
 | `/v1/areas.json` | Régions, provinces, circonscriptions, correspondance province → circonscription |
 | `/v1/persons/{id}.json` | Une fiche avec tout son historique |
 | `/v1/all.json` | Tout le registre (format [Popolo](https://www.popoloproject.com/)) |
