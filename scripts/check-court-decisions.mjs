@@ -10,19 +10,33 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const API_URL = 'https://www.cour-constitutionnelle.ma/Decision/GetDecisions';
 const DECISION_URL = (id) => `https://www.cour-constitutionnelle.ma/Decision?id=${id}&Page=Decision`;
+const USER_AGENT = 'BarlamannaWatchdog/1.0 (+https://github.com/barlamanna/barlamanna)';
 
-const args = process.argv.slice(2);
-const asJson = args.includes('--json');
-const flagValue = (name) => {
-  const idx = args.indexOf(name);
-  return idx >= 0 ? args[idx + 1] : null;
-};
+export function stripTags(html) {
+  return String(html ?? '')
+    .replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
 
-const year = flagValue('--year') ?? String(new Date().getUTCFullYear());
-const since = flagValue('--since') ?? '2026-09-23';
+/**
+ * Classifie la chambre concernée par le texte HTML d'une décision de la Cour constitutionnelle.
+ * Retourne 'representatives', 'councillors', 'both' ou 'unknown'.
+ */
+export function classifyDecisionChamber(html) {
+  const text = stripTags(html);
+  const hasRep = /مجلس\s+النواب/.test(text);
+  const hasCounc = /مجلس\s+المستشارين/.test(text);
+  if (hasRep && hasCounc) return 'both';
+  if (hasRep) return 'representatives';
+  if (hasCounc) return 'councillors';
+  return 'unknown';
+}
 
 function collectCitedDecisionIds(dir, out = new Set()) {
   if (!fs.existsSync(dir)) return out;
@@ -52,7 +66,7 @@ async function fetchDecisions({ targetYear, limit = 50 }) {
     method: 'POST',
     headers: {
       'Content-Type': 'application/x-www-form-urlencoded',
-      'User-Agent': 'BarlamannaWatchdog/1.0 (+https://github.com/barlamanna/barlamanna)',
+      'User-Agent': USER_AGENT,
     },
     body: body.toString(),
   });
@@ -63,34 +77,81 @@ async function fetchDecisions({ targetYear, limit = 50 }) {
   return payload.data ?? [];
 }
 
-function stripTags(html) {
-  return String(html ?? '')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
+async function fetchDecisionChamber(url) {
+  try {
+    const res = await fetch(url, {
+      headers: { 'User-Agent': USER_AGENT },
+      signal: AbortSignal.timeout(15_000),
+    });
+    if (!res.ok) return 'unknown';
+    const html = await res.text();
+    return classifyDecisionChamber(html);
+  } catch {
+    return 'unknown';
+  }
 }
 
-const citedIds = collectCitedDecisionIds(path.resolve('data'));
-const rows = await fetchDecisions({ targetYear: year });
+async function main() {
+  const args = process.argv.slice(2);
+  const asJson = args.includes('--json');
+  const flagValue = (name) => {
+    const idx = args.indexOf(name);
+    return idx >= 0 ? args[idx + 1] : null;
+  };
 
-const uncited = rows
-  .map((row) => ({
-    id: Number(row.iddecision),
-    number: row.numerodecision ?? null,
-    date: String(row.datedecision ?? '').slice(0, 10),
-    dossiers: stripTags(row.dossiers),
-    url: DECISION_URL(row.iddecision),
-  }))
-  .filter((d) => d.date >= since && !citedIds.has(d.id))
-  .sort((a, b) => b.date.localeCompare(a.date) || b.id - a.id);
+  const year = flagValue('--year') ?? String(new Date().getUTCFullYear());
+  const since = flagValue('--since') ?? '2026-09-23';
 
-if (asJson) {
-  process.stdout.write(`${JSON.stringify({ year, since, cited_count: citedIds.size, uncited }, null, 2)}\n`);
-} else if (uncited.length === 0) {
-  console.log(`Aucune nouvelle décision non citée depuis ${since} (${citedIds.size} déjà citées dans data/).`);
-} else {
-  console.log(`${uncited.length} décision(s) publiée(s) depuis ${since} non encore citée(s) dans data/ :`);
-  for (const d of uncited) {
-    console.log(`- [${d.date}] Décision ${d.number ?? d.id} (${d.dossiers}) — ${d.url}`);
+  const citedIds = collectCitedDecisionIds(path.resolve('data'));
+  const rows = await fetchDecisions({ targetYear: year });
+
+  const candidates = rows
+    .map((row) => ({
+      id: Number(row.iddecision),
+      number: row.numerodecision ?? null,
+      date: String(row.datedecision ?? '').slice(0, 10),
+      dossiers: stripTags(row.dossiers),
+      url: DECISION_URL(row.iddecision),
+    }))
+    .filter((d) => d.date >= since && !citedIds.has(d.id))
+    .sort((a, b) => b.date.localeCompare(a.date) || b.id - a.id);
+
+  const uncited = [];
+  const ignored_councillors = [];
+
+  for (const d of candidates) {
+    const chamber = await fetchDecisionChamber(d.url);
+    if (chamber === 'councillors') {
+      ignored_councillors.push({ ...d, chamber });
+    } else {
+      uncited.push({ ...d, chamber });
+    }
   }
+
+  if (asJson) {
+    process.stdout.write(
+      `${JSON.stringify({ year, since, cited_count: citedIds.size, uncited, ignored_councillors }, null, 2)}\n`,
+    );
+  } else if (uncited.length === 0) {
+    const ignoredNote =
+      ignored_councillors.length > 0
+        ? ` (${ignored_councillors.length} décision(s) de la Chambre des conseillers ignorée(s))`
+        : '';
+    console.log(`Aucune nouvelle décision non citée depuis ${since} (${citedIds.size} déjà citées dans data/)${ignoredNote}.`);
+  } else {
+    console.log(`${uncited.length} décision(s) publiée(s) depuis ${since} non encore citée(s) dans data/ :`);
+    for (const d of uncited) {
+      console.log(`- [${d.date}] Décision ${d.number ?? d.id} (${d.dossiers}) [${d.chamber}] — ${d.url}`);
+    }
+    if (ignored_councillors.length > 0) {
+      console.log(`${ignored_councillors.length} décision(s) ignorée(s) (Chambre des conseillers uniquement) :`);
+      for (const d of ignored_councillors) {
+        console.log(`- [${d.date}] Décision ${d.number ?? d.id} (${d.dossiers}) — ${d.url}`);
+      }
+    }
+  }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+  await main();
 }
