@@ -1,0 +1,21 @@
+{
+  "id": "per_1144",
+  "name": {
+    "ar": "عبد الرحمان لونيسي",
+    "fr": "Abderrahman Lounaissi"
+  },
+  "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "alounaissi"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/alounaissi",
+      "title": "Chambre des représentants – Abderrahman Lounaissi",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

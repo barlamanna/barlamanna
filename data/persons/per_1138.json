@@ -1,0 +1,26 @@
+{
+  "id": "per_1138",
+  "name": {
+    "ar": "عبد العالم الهنا",
+    "fr": "Abdelalem El Hana"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/photo_parlementaire_home/public/pictures/2026-12/397.jpg?itok=rTv-fe4x",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/ael-hana",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ael-hana"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ael-hana",
+      "title": "Chambre des représentants – Abdelalem El Hana",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_1145",
+  "name": {
+    "ar": "محمد الحسن ينجا",
+    "fr": "Mohemed El Hassane Yanja"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/photo_parlementaire_home/public/pictures/2026-12/408.jpg?itok=VPRw6R3k",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/myanja",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "myanja"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/myanja",
+      "title": "Chambre des représentants – Mohemed El Hassane Yanja",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "person_id": "per_1135",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_marrakech_medina",
+    "term_id": "term_12",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mel-idrissi",
+        "title": "Chambre des représentants – Mohamed El Idrissi",
+        "accessed": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "person_id": "per_1135",
+    "organization_id": "org_party_pam",
+    "role": "member",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mel-idrissi",
+        "title": "Chambre des représentants – Mohamed El Idrissi",
+        "accessed": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "person_id": "per_1135",
+    "organization_id": "org_group_pam",
+    "role": "member",
+    "term_id": "term_12",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mel-idrissi",
+        "title": "Chambre des représentants – Mohamed El Idrissi",
+        "accessed": "2026-12-27"
+      }
+    ]
+  }
+]

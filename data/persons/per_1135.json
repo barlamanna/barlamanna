@@ -1,0 +1,26 @@
+{
+  "id": "per_1135",
+  "name": {
+    "ar": "محمد الإدريسي",
+    "fr": "Mohamed El Idrissi"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/photo_parlementaire_home/public/pictures/2026-12/403.jpg?itok=BSQCRD42",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-idrissi",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mel-idrissi"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-idrissi",
+      "title": "Chambre des représentants – Mohamed El Idrissi",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

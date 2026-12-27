@@ -1,0 +1,21 @@
+{
+  "id": "per_1142",
+  "name": {
+    "ar": "ياسين طريقي",
+    "fr": "Yassine Tariqui"
+  },
+  "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "ytariqui"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/ytariqui",
+      "title": "Chambre des représentants – Yassine Tariqui",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

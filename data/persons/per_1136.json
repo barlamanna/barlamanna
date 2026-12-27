@@ -1,0 +1,21 @@
+{
+  "id": "per_1136",
+  "name": {
+    "ar": "مريم العباس",
+    "fr": "Meriem Laab-Bas"
+  },
+  "gender": "female",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mlaab-bas"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mlaab-bas",
+      "title": "Chambre des représentants – Meriem Laab-Bas",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

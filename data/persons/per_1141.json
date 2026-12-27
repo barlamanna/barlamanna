@@ -1,0 +1,21 @@
+{
+  "id": "per_1141",
+  "name": {
+    "ar": "المداني شيخي",
+    "fr": "Madani Cheikhi"
+  },
+  "gender": "male",
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mcheikhi"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mcheikhi",
+      "title": "Chambre des représentants – Madani Cheikhi",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

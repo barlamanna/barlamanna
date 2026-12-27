@@ -1,0 +1,26 @@
+{
+  "id": "per_1134",
+  "name": {
+    "ar": "المهدي أودال",
+    "fr": "Elmahdi Aoudal"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/photo_parlementaire_home/public/pictures/2026-12/407.jpg?itok=F590bqO8",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/eaoudal",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "eaoudal"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/eaoudal",
+      "title": "Chambre des représentants – Elmahdi Aoudal",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

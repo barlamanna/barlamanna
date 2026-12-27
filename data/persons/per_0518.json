@@ -6,8 +6,8 @@
   },
   "gender": "male",
   "image": {
-    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/thumbnail/public/pictures/236_new_s_0.jpg?itok=GVEI3l6L",
-    "source": "https://www.chambredesrepresentants.ma/m/azaim20212026",
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/photo_parlementaire_home/public/pictures/2026-12/404.jpg?itok=igWkQtOi",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/azaime",
     "license": "unknown"
   },
   "identifiers": [
@@ -18,6 +18,10 @@
     {
       "scheme": "chambre",
       "identifier": "azaim20212026"
+    },
+    {
+      "scheme": "chambre",
+      "identifier": "azaime"
     }
   ],
   "sources": [
@@ -35,6 +39,16 @@
       "url": "https://www.chambredesrepresentants.ma/fr/m/azaim20162021",
       "title": "Chambre des représentants – Abdellatif zaim (2016-2021)",
       "accessed": "2026-12-09"
+    },
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/azaime",
+      "title": "Chambre des représentants – Abdellatif Zaime",
+      "accessed": "2026-12-27"
+    }
+  ],
+  "other_names": [
+    {
+      "fr": "Abdellatif Zaime"
     }
   ]
 }

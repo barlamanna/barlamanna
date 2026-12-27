@@ -1,0 +1,47 @@
+[
+  {
+    "person_id": "per_1141",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_zagora",
+    "term_id": "term_12",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mcheikhi",
+        "title": "Chambre des représentants – Madani Cheikhi",
+        "accessed": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "person_id": "per_1141",
+    "organization_id": "org_party_usfp",
+    "role": "member",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mcheikhi",
+        "title": "Chambre des représentants – Madani Cheikhi",
+        "accessed": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "person_id": "per_1141",
+    "organization_id": "org_group_usfp",
+    "role": "member",
+    "term_id": "term_12",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/mcheikhi",
+        "title": "Chambre des représentants – Madani Cheikhi",
+        "accessed": "2026-12-27"
+      }
+    ]
+  }
+]

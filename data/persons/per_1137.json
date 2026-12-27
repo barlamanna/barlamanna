@@ -1,0 +1,26 @@
+{
+  "id": "per_1137",
+  "name": {
+    "ar": "مولاي يوسف العلوي المحمدي",
+    "fr": "My Youssef El Alaoui Mhamdy"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/photo_parlementaire_home/public/pictures/2026-12/401.jpg?itok=MThrZV8D",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mel-alaoui-mhamdy",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mel-alaoui-mhamdy"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mel-alaoui-mhamdy",
+      "title": "Chambre des représentants – My Youssef El Alaoui Mhamdy",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

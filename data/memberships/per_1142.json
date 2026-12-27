@@ -1,0 +1,62 @@
+[
+  {
+    "person_id": "per_1142",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_benslimane",
+    "term_id": "term_12",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/ytariqui",
+        "title": "Chambre des représentants – Yassine Tariqui",
+        "accessed": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "person_id": "per_1142",
+    "organization_id": "org_party_istiqlal",
+    "role": "member",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/ytariqui",
+        "title": "Chambre des représentants – Yassine Tariqui",
+        "accessed": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "person_id": "per_1142",
+    "organization_id": "org_group_istiqlal",
+    "role": "member",
+    "term_id": "term_12",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/ytariqui",
+        "title": "Chambre des représentants – Yassine Tariqui",
+        "accessed": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "person_id": "per_1142",
+    "organization_id": "org_committee_controle_finances",
+    "role": "member",
+    "term_id": "term_12",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/ytariqui",
+        "title": "Chambre des représentants – Yassine Tariqui",
+        "accessed": "2026-12-27"
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "id": "per_1140",
+  "name": {
+    "ar": "محمد زين",
+    "fr": "Mohammed Zine"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/photo_parlementaire_home/public/pictures/2026-12/398.jpg?itok=LLy8akiJ",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mzine",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mzine"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mzine",
+      "title": "Chambre des représentants – Mohammed Zine",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_1139",
+  "name": {
+    "ar": "محمد مجيد خلوة",
+    "fr": "Mohammed Majid Khaloua"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/photo_parlementaire_home/public/pictures/2026-12/400.jpg?itok=j-DRfsiT",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/mkhaloua",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "mkhaloua"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/mkhaloua",
+      "title": "Chambre des représentants – Mohammed Majid Khaloua",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_1143",
+  "name": {
+    "ar": "نور الدين لوكيل",
+    "fr": "Noureddine Laoukil"
+  },
+  "gender": "male",
+  "image": {
+    "url": "https://www.chambredesrepresentants.ma/sites/default/files/styles/photo_parlementaire_home/public/pictures/2026-12/399.jpg?itok=amYN7nKl",
+    "source": "https://www.chambredesrepresentants.ma/fr/m/nlaoukil",
+    "license": "unknown"
+  },
+  "identifiers": [
+    {
+      "scheme": "chambre",
+      "identifier": "nlaoukil"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.chambredesrepresentants.ma/fr/m/nlaoukil",
+      "title": "Chambre des représentants – Noureddine Laoukil",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

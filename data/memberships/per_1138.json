@@ -1,0 +1,47 @@
+[
+  {
+    "person_id": "per_1138",
+    "organization_id": "org_chamber",
+    "role": "member",
+    "area_id": "area_circ_larache",
+    "term_id": "term_12",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/ael-hana",
+        "title": "Chambre des représentants – Abdelalem El Hana",
+        "accessed": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "person_id": "per_1138",
+    "organization_id": "org_party_istiqlal",
+    "role": "member",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/ael-hana",
+        "title": "Chambre des représentants – Abdelalem El Hana",
+        "accessed": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "person_id": "per_1138",
+    "organization_id": "org_group_istiqlal",
+    "role": "member",
+    "term_id": "term_12",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "sources": [
+      {
+        "url": "https://www.chambredesrepresentants.ma/fr/m/ael-hana",
+        "title": "Chambre des représentants – Abdelalem El Hana",
+        "accessed": "2026-12-27"
+      }
+    ]
+  }
+]
